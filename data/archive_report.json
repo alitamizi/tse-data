@@ -1,0 +1,1904 @@
+{
+ "checked_at_utc": "2026-12-03T11:41:02Z",
+ "backup_dir": "C:\\Users\\Ali\\Desktop\\New folder\\tse_bot\\backup_data",
+ "archive_sync": {
+  "last_try_utc": "2026-12-03T11:47:47Z",
+  "pending_days": [
+   "2026-12-01"
+  ],
+  "last_files": {
+   "archive/2026-12-01.csv.xz": 7564716,
+   "archive/2026-12-01_alerts.csv.xz": 2084,
+   "archive/2026-12-01_codal.csv.xz": 21360,
+   "archive/2026-12-01_indices.csv.xz": 34120,
+   "archive/2026-12-01_macro.csv.xz": 14008,
+   "archive/2026-12-01_news.csv.xz": 123868
+  },
+  "last_publish_ok": true,
+  "publisher_error": null,
+  "last_error": null,
+  "last_seconds": 112.9
+ },
+ "files": {
+  "2026-10-03.csv.xz": {
+   "bytes": 6672940,
+   "state": "ok"
+  },
+  "2026-10-03_alerts.csv.xz": {
+   "bytes": 2328,
+   "state": ""
+  },
+  "2026-10-03_codal.csv.gz": {
+   "bytes": 3683,
+   "state": ""
+  },
+  "2026-10-03_codal.csv.xz": {
+   "bytes": 6424,
+   "state": ""
+  },
+  "2026-10-03_indices.csv.xz": {
+   "bytes": 29668,
+   "state": ""
+  },
+  "2026-10-03_macro.csv.gz": {
+   "bytes": 3165,
+   "state": ""
+  },
+  "2026-10-03_macro.csv.xz": {
+   "bytes": 1368,
+   "state": ""
+  },
+  "2026-10-03_news.csv.gz": {
+   "bytes": 8458,
+   "state": ""
+  },
+  "2026-10-03_news.csv.xz": {
+   "bytes": 48960,
+   "state": ""
+  },
+  "2026-10-03_static.csv.xz": {
+   "bytes": 90320,
+   "state": ""
+  },
+  "2026-10-03_verdicts.csv.xz": {
+   "bytes": 404,
+   "state": ""
+  },
+  "2026-10-04.csv.xz": {
+   "bytes": 7384448,
+   "state": "ok"
+  },
+  "2026-10-04_alerts.csv.xz": {
+   "bytes": 1492,
+   "state": ""
+  },
+  "2026-10-04_codal.csv.gz": {
+   "bytes": 14148,
+   "state": ""
+  },
+  "2026-10-04_codal.csv.xz": {
+   "bytes": 7348,
+   "state": ""
+  },
+  "2026-10-04_indices.csv.xz": {
+   "bytes": 34740,
+   "state": ""
+  },
+  "2026-10-04_macro.csv.gz": {
+   "bytes": 17925,
+   "state": ""
+  },
+  "2026-10-04_macro.csv.xz": {
+   "bytes": 2676,
+   "state": ""
+  },
+  "2026-10-04_news.csv.gz": {
+   "bytes": 42221,
+   "state": ""
+  },
+  "2026-10-04_news.csv.xz": {
+   "bytes": 83100,
+   "state": ""
+  },
+  "2026-10-04_static.csv.xz": {
+   "bytes": 89312,
+   "state": ""
+  },
+  "2026-10-05.csv.xz": {
+   "bytes": 7512788,
+   "state": "ok"
+  },
+  "2026-10-05_alerts.csv.xz": {
+   "bytes": 1460,
+   "state": ""
+  },
+  "2026-10-05_codal.csv.gz": {
+   "bytes": 7913,
+   "state": ""
+  },
+  "2026-10-05_codal.csv.xz": {
+   "bytes": 5912,
+   "state": ""
+  },
+  "2026-10-05_indices.csv.xz": {
+   "bytes": 34532,
+   "state": ""
+  },
+  "2026-10-05_macro.csv.gz": {
+   "bytes": 21845,
+   "state": ""
+  },
+  "2026-10-05_macro.csv.xz": {
+   "bytes": 2280,
+   "state": ""
+  },
+  "2026-10-05_news.csv.gz": {
+   "bytes": 73136,
+   "state": ""
+  },
+  "2026-10-05_news.csv.xz": {
+   "bytes": 73720,
+   "state": ""
+  },
+  "2026-10-05_static.csv.xz": {
+   "bytes": 88852,
+   "state": ""
+  },
+  "2026-10-06.csv.xz": {
+   "bytes": 6591588,
+   "state": "ok"
+  },
+  "2026-10-06_alerts.csv.xz": {
+   "bytes": 1328,
+   "state": ""
+  },
+  "2026-10-06_codal.csv.gz": {
+   "bytes": 12846,
+   "state": ""
+  },
+  "2026-10-06_codal.csv.xz": {
+   "bytes": 4844,
+   "state": ""
+  },
+  "2026-10-06_indices.csv.xz": {
+   "bytes": 32176,
+   "state": ""
+  },
+  "2026-10-06_macro.csv.gz": {
+   "bytes": 35013,
+   "state": ""
+  },
+  "2026-10-06_macro.csv.xz": {
+   "bytes": 4396,
+   "state": ""
+  },
+  "2026-10-06_news.csv.gz": {
+   "bytes": 114474,
+   "state": ""
+  },
+  "2026-10-06_news.csv.xz": {
+   "bytes": 73584,
+   "state": ""
+  },
+  "2026-10-06_static.csv.xz": {
+   "bytes": 89752,
+   "state": ""
+  },
+  "2026-10-07.csv.xz": {
+   "bytes": 7830724,
+   "state": "ok"
+  },
+  "2026-10-07_alerts.csv.xz": {
+   "bytes": 1504,
+   "state": ""
+  },
+  "2026-10-07_codal.csv.gz": {
+   "bytes": 3312,
+   "state": ""
+  },
+  "2026-10-07_codal.csv.xz": {
+   "bytes": 6220,
+   "state": ""
+  },
+  "2026-10-07_indices.csv.xz": {
+   "bytes": 35276,
+   "state": ""
+  },
+  "2026-10-07_macro.csv.gz": {
+   "bytes": 5474,
+   "state": ""
+  },
+  "2026-10-07_macro.csv.xz": {
+   "bytes": 4540,
+   "state": ""
+  },
+  "2026-10-07_news.csv.gz": {
+   "bytes": 17965,
+   "state": ""
+  },
+  "2026-10-07_news.csv.xz": {
+   "bytes": 74908,
+   "state": ""
+  },
+  "2026-10-07_static.csv.xz": {
+   "bytes": 90752,
+   "state": ""
+  },
+  "2026-10-10.csv.xz": {
+   "bytes": 7855632,
+   "state": "ok"
+  },
+  "2026-10-10_alerts.csv.xz": {
+   "bytes": 1740,
+   "state": ""
+  },
+  "2026-10-10_codal.csv.gz": {
+   "bytes": 19712,
+   "state": ""
+  },
+  "2026-10-10_codal.csv.xz": {
+   "bytes": 6060,
+   "state": ""
+  },
+  "2026-10-10_indices.csv.xz": {
+   "bytes": 33332,
+   "state": ""
+  },
+  "2026-10-10_macro.csv.gz": {
+   "bytes": 34233,
+   "state": ""
+  },
+  "2026-10-10_macro.csv.xz": {
+   "bytes": 2708,
+   "state": ""
+  },
+  "2026-10-10_news.csv.gz": {
+   "bytes": 101884,
+   "state": ""
+  },
+  "2026-10-10_news.csv.xz": {
+   "bytes": 75988,
+   "state": ""
+  },
+  "2026-10-10_static.csv.xz": {
+   "bytes": 92432,
+   "state": ""
+  },
+  "2026-10-11.csv.xz": {
+   "bytes": 7153944,
+   "state": "ok"
+  },
+  "2026-10-11_alerts.csv.xz": {
+   "bytes": 1776,
+   "state": ""
+  },
+  "2026-10-11_codal.csv.gz": {
+   "bytes": 21994,
+   "state": ""
+  },
+  "2026-10-11_codal.csv.xz": {
+   "bytes": 5436,
+   "state": ""
+  },
+  "2026-10-11_indices.csv.xz": {
+   "bytes": 31892,
+   "state": ""
+  },
+  "2026-10-11_macro.csv.gz": {
+   "bytes": 37505,
+   "state": ""
+  },
+  "2026-10-11_macro.csv.xz": {
+   "bytes": 4580,
+   "state": ""
+  },
+  "2026-10-11_news.csv.gz": {
+   "bytes": 112623,
+   "state": ""
+  },
+  "2026-10-11_news.csv.xz": {
+   "bytes": 79524,
+   "state": ""
+  },
+  "2026-10-11_static.csv.xz": {
+   "bytes": 90908,
+   "state": ""
+  },
+  "2026-10-12.csv.xz": {
+   "bytes": 6390460,
+   "state": "ok"
+  },
+  "2026-10-12_alerts.csv.xz": {
+   "bytes": 1208,
+   "state": ""
+  },
+  "2026-10-12_codal.csv.gz": {
+   "bytes": 24909,
+   "state": ""
+  },
+  "2026-10-12_codal.csv.xz": {
+   "bytes": 4652,
+   "state": ""
+  },
+  "2026-10-12_indices.csv.xz": {
+   "bytes": 31032,
+   "state": ""
+  },
+  "2026-10-12_macro.csv.gz": {
+   "bytes": 25684,
+   "state": ""
+  },
+  "2026-10-12_macro.csv.xz": {
+   "bytes": 4720,
+   "state": ""
+  },
+  "2026-10-12_news.csv.gz": {
+   "bytes": 64689,
+   "state": ""
+  },
+  "2026-10-12_news.csv.xz": {
+   "bytes": 59396,
+   "state": ""
+  },
+  "2026-10-12_static.csv.xz": {
+   "bytes": 89356,
+   "state": ""
+  },
+  "2026-10-13.csv.xz": {
+   "bytes": 7600008,
+   "state": "ok"
+  },
+  "2026-10-13_alerts.csv.xz": {
+   "bytes": 1656,
+   "state": ""
+  },
+  "2026-10-13_codal.csv.gz": {
+   "bytes": 6989,
+   "state": ""
+  },
+  "2026-10-13_codal.csv.xz": {
+   "bytes": 6496,
+   "state": ""
+  },
+  "2026-10-13_indices.csv.xz": {
+   "bytes": 34584,
+   "state": ""
+  },
+  "2026-10-13_macro.csv.gz": {
+   "bytes": 8426,
+   "state": ""
+  },
+  "2026-10-13_macro.csv.xz": {
+   "bytes": 2800,
+   "state": ""
+  },
+  "2026-10-13_news.csv.gz": {
+   "bytes": 88094,
+   "state": ""
+  },
+  "2026-10-13_news.csv.xz": {
+   "bytes": 84656,
+   "state": ""
+  },
+  "2026-10-13_static.csv.xz": {
+   "bytes": 92196,
+   "state": ""
+  },
+  "2026-10-14_codal.csv.gz": {
+   "bytes": 5728,
+   "state": ""
+  },
+  "2026-10-14_codal.csv.xz": {
+   "bytes": 2360,
+   "state": ""
+  },
+  "2026-10-14_macro.csv.gz": {
+   "bytes": 2503,
+   "state": ""
+  },
+  "2026-10-14_macro.csv.xz": {
+   "bytes": 3572,
+   "state": ""
+  },
+  "2026-10-14_news.csv.gz": {
+   "bytes": 42075,
+   "state": ""
+  },
+  "2026-10-14_news.csv.xz": {
+   "bytes": 39540,
+   "state": ""
+  },
+  "2026-10-14_static.csv.xz": {
+   "bytes": 92552,
+   "state": ""
+  },
+  "2026-10-17.csv.xz": {
+   "bytes": 5293072,
+   "state": "ok"
+  },
+  "2026-10-17_alerts.csv.xz": {
+   "bytes": 1344,
+   "state": ""
+  },
+  "2026-10-17_codal.csv.gz": {
+   "bytes": 16440,
+   "state": ""
+  },
+  "2026-10-17_codal.csv.xz": {
+   "bytes": 8716,
+   "state": ""
+  },
+  "2026-10-17_indices.csv.xz": {
+   "bytes": 30420,
+   "state": ""
+  },
+  "2026-10-17_macro.csv.gz": {
+   "bytes": 29653,
+   "state": ""
+  },
+  "2026-10-17_macro.csv.xz": {
+   "bytes": 2464,
+   "state": ""
+  },
+  "2026-10-17_news.csv.gz": {
+   "bytes": 88635,
+   "state": ""
+  },
+  "2026-10-17_news.csv.xz": {
+   "bytes": 78472,
+   "state": ""
+  },
+  "2026-10-17_static.csv.xz": {
+   "bytes": 87284,
+   "state": ""
+  },
+  "2026-10-18.csv.xz": {
+   "bytes": 5727716,
+   "state": "ok"
+  },
+  "2026-10-18_alerts.csv.xz": {
+   "bytes": 1444,
+   "state": ""
+  },
+  "2026-10-18_codal.csv.gz": {
+   "bytes": 37414,
+   "state": ""
+  },
+  "2026-10-18_codal.csv.xz": {
+   "bytes": 6524,
+   "state": ""
+  },
+  "2026-10-18_indices.csv.xz": {
+   "bytes": 28732,
+   "state": ""
+  },
+  "2026-10-18_macro.csv.gz": {
+   "bytes": 75732,
+   "state": ""
+  },
+  "2026-10-18_macro.csv.xz": {
+   "bytes": 4504,
+   "state": ""
+  },
+  "2026-10-18_news.csv.gz": {
+   "bytes": 152182,
+   "state": ""
+  },
+  "2026-10-18_news.csv.xz": {
+   "bytes": 79044,
+   "state": ""
+  },
+  "2026-10-18_static.csv.xz": {
+   "bytes": 88996,
+   "state": ""
+  },
+  "2026-10-19.csv.xz": {
+   "bytes": 6984176,
+   "state": "ok"
+  },
+  "2026-10-19_alerts.csv.xz": {
+   "bytes": 1396,
+   "state": ""
+  },
+  "2026-10-19_codal.csv.gz": {
+   "bytes": 11099,
+   "state": ""
+  },
+  "2026-10-19_codal.csv.xz": {
+   "bytes": 7528,
+   "state": ""
+  },
+  "2026-10-19_indices.csv.xz": {
+   "bytes": 34336,
+   "state": ""
+  },
+  "2026-10-19_macro.csv.gz": {
+   "bytes": 25882,
+   "state": ""
+  },
+  "2026-10-19_macro.csv.xz": {
+   "bytes": 4836,
+   "state": ""
+  },
+  "2026-10-19_news.csv.gz": {
+   "bytes": 85727,
+   "state": ""
+  },
+  "2026-10-19_news.csv.xz": {
+   "bytes": 77148,
+   "state": ""
+  },
+  "2026-10-19_static.csv.xz": {
+   "bytes": 86452,
+   "state": ""
+  },
+  "2026-10-20.csv.xz": {
+   "bytes": 6090072,
+   "state": "ok"
+  },
+  "2026-10-20_alerts.csv.xz": {
+   "bytes": 1220,
+   "state": ""
+  },
+  "2026-10-20_codal.csv.gz": {
+   "bytes": 22388,
+   "state": ""
+  },
+  "2026-10-20_codal.csv.xz": {
+   "bytes": 9084,
+   "state": ""
+  },
+  "2026-10-20_indices.csv.xz": {
+   "bytes": 31744,
+   "state": ""
+  },
+  "2026-10-20_macro.csv.gz": {
+   "bytes": 17628,
+   "state": ""
+  },
+  "2026-10-20_macro.csv.xz": {
+   "bytes": 4520,
+   "state": ""
+  },
+  "2026-10-20_news.csv.gz": {
+   "bytes": 80150,
+   "state": ""
+  },
+  "2026-10-20_news.csv.xz": {
+   "bytes": 82132,
+   "state": ""
+  },
+  "2026-10-20_static.csv.xz": {
+   "bytes": 86780,
+   "state": ""
+  },
+  "2026-10-21.csv.xz": {
+   "bytes": 6250172,
+   "state": "ok"
+  },
+  "2026-10-21_alerts.csv.xz": {
+   "bytes": 1644,
+   "state": ""
+  },
+  "2026-10-21_codal.csv.gz": {
+   "bytes": 42057,
+   "state": ""
+  },
+  "2026-10-21_codal.csv.xz": {
+   "bytes": 8564,
+   "state": ""
+  },
+  "2026-10-21_indices.csv.xz": {
+   "bytes": 31304,
+   "state": ""
+  },
+  "2026-10-21_macro.csv.gz": {
+   "bytes": 26577,
+   "state": ""
+  },
+  "2026-10-21_macro.csv.xz": {
+   "bytes": 4852,
+   "state": ""
+  },
+  "2026-10-21_news.csv.gz": {
+   "bytes": 76859,
+   "state": ""
+  },
+  "2026-10-21_news.csv.xz": {
+   "bytes": 62588,
+   "state": ""
+  },
+  "2026-10-21_static.csv.xz": {
+   "bytes": 87604,
+   "state": ""
+  },
+  "2026-10-22_codal.csv.gz": {
+   "bytes": 53355,
+   "state": ""
+  },
+  "2026-10-22_codal.csv.xz": {
+   "bytes": 8696,
+   "state": ""
+  },
+  "2026-10-22_macro.csv.gz": {
+   "bytes": 78049,
+   "state": ""
+  },
+  "2026-10-22_macro.csv.xz": {
+   "bytes": 4428,
+   "state": ""
+  },
+  "2026-10-22_news.csv.gz": {
+   "bytes": 101644,
+   "state": ""
+  },
+  "2026-10-22_news.csv.xz": {
+   "bytes": 68452,
+   "state": ""
+  },
+  "2026-10-22_static.csv.xz": {
+   "bytes": 87872,
+   "state": ""
+  },
+  "2026-10-23_codal.csv.gz": {
+   "bytes": 5006,
+   "state": ""
+  },
+  "2026-10-23_codal.csv.xz": {
+   "bytes": 2744,
+   "state": ""
+  },
+  "2026-10-23_macro.csv.gz": {
+   "bytes": 66548,
+   "state": ""
+  },
+  "2026-10-23_macro.csv.xz": {
+   "bytes": 4480,
+   "state": ""
+  },
+  "2026-10-23_news.csv.gz": {
+   "bytes": 112027,
+   "state": ""
+  },
+  "2026-10-23_news.csv.xz": {
+   "bytes": 44944,
+   "state": ""
+  },
+  "2026-10-23_static.csv.xz": {
+   "bytes": 87864,
+   "state": ""
+  },
+  "2026-10-24.csv.xz": {
+   "bytes": 5298848,
+   "state": "ok"
+  },
+  "2026-10-24_alerts.csv.xz": {
+   "bytes": 1856,
+   "state": ""
+  },
+  "2026-10-24_codal.csv.gz": {
+   "bytes": 41168,
+   "state": ""
+  },
+  "2026-10-24_codal.csv.xz": {
+   "bytes": 8136,
+   "state": ""
+  },
+  "2026-10-24_indices.csv.xz": {
+   "bytes": 29408,
+   "state": ""
+  },
+  "2026-10-24_macro.csv.gz": {
+   "bytes": 74121,
+   "state": ""
+  },
+  "2026-10-24_macro.csv.xz": {
+   "bytes": 4256,
+   "state": ""
+  },
+  "2026-10-24_news.csv.gz": {
+   "bytes": 251323,
+   "state": ""
+  },
+  "2026-10-24_news.csv.xz": {
+   "bytes": 73328,
+   "state": ""
+  },
+  "2026-10-24_static.csv.xz": {
+   "bytes": 82176,
+   "state": ""
+  },
+  "2026-10-25.csv.xz": {
+   "bytes": 5154428,
+   "state": "ok"
+  },
+  "2026-10-25_alerts.csv.xz": {
+   "bytes": 1384,
+   "state": ""
+  },
+  "2026-10-25_codal.csv.gz": {
+   "bytes": 51463,
+   "state": ""
+  },
+  "2026-10-25_codal.csv.xz": {
+   "bytes": 9108,
+   "state": ""
+  },
+  "2026-10-25_indices.csv.xz": {
+   "bytes": 28800,
+   "state": ""
+  },
+  "2026-10-25_macro.csv.gz": {
+   "bytes": 75666,
+   "state": ""
+  },
+  "2026-10-25_macro.csv.xz": {
+   "bytes": 4684,
+   "state": ""
+  },
+  "2026-10-25_news.csv.gz": {
+   "bytes": 150370,
+   "state": ""
+  },
+  "2026-10-25_news.csv.xz": {
+   "bytes": 63680,
+   "state": ""
+  },
+  "2026-10-25_static.csv.xz": {
+   "bytes": 87080,
+   "state": ""
+  },
+  "2026-10-26.csv.xz": {
+   "bytes": 5252932,
+   "state": "ok"
+  },
+  "2026-10-26_alerts.csv.xz": {
+   "bytes": 1708,
+   "state": ""
+  },
+  "2026-10-26_codal.csv.gz": {
+   "bytes": 49114,
+   "state": ""
+  },
+  "2026-10-26_codal.csv.xz": {
+   "bytes": 9516,
+   "state": ""
+  },
+  "2026-10-26_indices.csv.xz": {
+   "bytes": 26552,
+   "state": ""
+  },
+  "2026-10-26_macro.csv.gz": {
+   "bytes": 75760,
+   "state": ""
+  },
+  "2026-10-26_macro.csv.xz": {
+   "bytes": 6308,
+   "state": ""
+  },
+  "2026-10-26_news.csv.gz": {
+   "bytes": 150717,
+   "state": ""
+  },
+  "2026-10-26_news.csv.xz": {
+   "bytes": 60304,
+   "state": ""
+  },
+  "2026-10-26_static.csv.xz": {
+   "bytes": 86372,
+   "state": ""
+  },
+  "2026-10-27.csv.xz": {
+   "bytes": 4694344,
+   "state": "ok"
+  },
+  "2026-10-27_alerts.csv.xz": {
+   "bytes": 1736,
+   "state": ""
+  },
+  "2026-10-27_codal.csv.gz": {
+   "bytes": 65194,
+   "state": ""
+  },
+  "2026-10-27_codal.csv.xz": {
+   "bytes": 11760,
+   "state": ""
+  },
+  "2026-10-27_indices.csv.xz": {
+   "bytes": 25988,
+   "state": ""
+  },
+  "2026-10-27_macro.csv.gz": {
+   "bytes": 72831,
+   "state": ""
+  },
+  "2026-10-27_macro.csv.xz": {
+   "bytes": 7152,
+   "state": ""
+  },
+  "2026-10-27_news.csv.gz": {
+   "bytes": 156318,
+   "state": ""
+  },
+  "2026-10-27_news.csv.xz": {
+   "bytes": 62488,
+   "state": ""
+  },
+  "2026-10-27_static.csv.xz": {
+   "bytes": 86944,
+   "state": ""
+  },
+  "2026-10-28.csv.xz": {
+   "bytes": 7490660,
+   "state": "ok"
+  },
+  "2026-10-28_alerts.csv.xz": {
+   "bytes": 1524,
+   "state": ""
+  },
+  "2026-10-28_codal.csv.gz": {
+   "bytes": 79109,
+   "state": ""
+  },
+  "2026-10-28_codal.csv.xz": {
+   "bytes": 12384,
+   "state": ""
+  },
+  "2026-10-28_indices.csv.xz": {
+   "bytes": 36168,
+   "state": ""
+  },
+  "2026-10-28_macro.csv.gz": {
+   "bytes": 77184,
+   "state": ""
+  },
+  "2026-10-28_macro.csv.xz": {
+   "bytes": 7172,
+   "state": ""
+  },
+  "2026-10-28_news.csv.gz": {
+   "bytes": 150387,
+   "state": ""
+  },
+  "2026-10-28_news.csv.xz": {
+   "bytes": 61404,
+   "state": ""
+  },
+  "2026-10-28_static.csv.xz": {
+   "bytes": 88248,
+   "state": ""
+  },
+  "2026-10-29_codal.csv.gz": {
+   "bytes": 6279,
+   "state": ""
+  },
+  "2026-10-29_codal.csv.xz": {
+   "bytes": 2500,
+   "state": ""
+  },
+  "2026-10-29_macro.csv.gz": {
+   "bytes": 78252,
+   "state": ""
+  },
+  "2026-10-29_macro.csv.xz": {
+   "bytes": 5856,
+   "state": ""
+  },
+  "2026-10-29_news.csv.gz": {
+   "bytes": 106891,
+   "state": ""
+  },
+  "2026-10-29_news.csv.xz": {
+   "bytes": 44872,
+   "state": ""
+  },
+  "2026-10-29_static.csv.xz": {
+   "bytes": 89216,
+   "state": ""
+  },
+  "2026-10-30_codal.csv.gz": {
+   "bytes": 1071,
+   "state": ""
+  },
+  "2026-10-30_macro.csv.gz": {
+   "bytes": 67173,
+   "state": ""
+  },
+  "2026-10-30_macro.csv.xz": {
+   "bytes": 6016,
+   "state": ""
+  },
+  "2026-10-30_news.csv.gz": {
+   "bytes": 110349,
+   "state": ""
+  },
+  "2026-10-30_news.csv.xz": {
+   "bytes": 37872,
+   "state": ""
+  },
+  "2026-10-30_static.csv.xz": {
+   "bytes": 88724,
+   "state": ""
+  },
+  "2026-10-31.csv.xz": {
+   "bytes": 6403300,
+   "state": "ok"
+  },
+  "2026-10-31_alerts.csv.xz": {
+   "bytes": 1236,
+   "state": ""
+  },
+  "2026-10-31_codal.csv.gz": {
+   "bytes": 55728,
+   "state": ""
+  },
+  "2026-10-31_codal.csv.xz": {
+   "bytes": 9204,
+   "state": ""
+  },
+  "2026-10-31_indices.csv.xz": {
+   "bytes": 33896,
+   "state": ""
+  },
+  "2026-10-31_macro.csv.gz": {
+   "bytes": 77910,
+   "state": ""
+  },
+  "2026-10-31_macro.csv.xz": {
+   "bytes": 5712,
+   "state": ""
+  },
+  "2026-10-31_news.csv.gz": {
+   "bytes": 144364,
+   "state": ""
+  },
+  "2026-10-31_news.csv.xz": {
+   "bytes": 61744,
+   "state": ""
+  },
+  "2026-10-31_static.csv.xz": {
+   "bytes": 87668,
+   "state": ""
+  },
+  "2026-11-01.csv.xz": {
+   "bytes": 6145896,
+   "state": "ok"
+  },
+  "2026-11-01_alerts.csv.xz": {
+   "bytes": 1328,
+   "state": ""
+  },
+  "2026-11-01_codal.csv.gz": {
+   "bytes": 55914,
+   "state": ""
+  },
+  "2026-11-01_codal.csv.xz": {
+   "bytes": 9672,
+   "state": ""
+  },
+  "2026-11-01_indices.csv.xz": {
+   "bytes": 33616,
+   "state": ""
+  },
+  "2026-11-01_macro.csv.gz": {
+   "bytes": 76707,
+   "state": ""
+  },
+  "2026-11-01_macro.csv.xz": {
+   "bytes": 5728,
+   "state": ""
+  },
+  "2026-11-01_news.csv.gz": {
+   "bytes": 147425,
+   "state": ""
+  },
+  "2026-11-01_news.csv.xz": {
+   "bytes": 55648,
+   "state": ""
+  },
+  "2026-11-01_static.csv.xz": {
+   "bytes": 87716,
+   "state": ""
+  },
+  "2026-11-02.csv.xz": {
+   "bytes": 6229116,
+   "state": "ok"
+  },
+  "2026-11-02_alerts.csv.xz": {
+   "bytes": 1552,
+   "state": ""
+  },
+  "2026-11-02_codal.csv.gz": {
+   "bytes": 31516,
+   "state": ""
+  },
+  "2026-11-02_codal.csv.xz": {
+   "bytes": 6324,
+   "state": ""
+  },
+  "2026-11-02_indices.csv.xz": {
+   "bytes": 33408,
+   "state": ""
+  },
+  "2026-11-02_macro.csv.gz": {
+   "bytes": 76512,
+   "state": ""
+  },
+  "2026-11-02_macro.csv.xz": {
+   "bytes": 6984,
+   "state": ""
+  },
+  "2026-11-02_news.csv.gz": {
+   "bytes": 163174,
+   "state": ""
+  },
+  "2026-11-02_news.csv.xz": {
+   "bytes": 59424,
+   "state": ""
+  },
+  "2026-11-02_static.csv.xz": {
+   "bytes": 88716,
+   "state": ""
+  },
+  "2026-11-03.csv.xz": {
+   "bytes": 6303092,
+   "state": "ok"
+  },
+  "2026-11-03_alerts.csv.xz": {
+   "bytes": 1868,
+   "state": ""
+  },
+  "2026-11-03_codal.csv.gz": {
+   "bytes": 45191,
+   "state": ""
+  },
+  "2026-11-03_codal.csv.xz": {
+   "bytes": 6180,
+   "state": ""
+  },
+  "2026-11-03_indices.csv.xz": {
+   "bytes": 32700,
+   "state": ""
+  },
+  "2026-11-03_macro.csv.gz": {
+   "bytes": 74258,
+   "state": ""
+  },
+  "2026-11-03_macro.csv.xz": {
+   "bytes": 7236,
+   "state": ""
+  },
+  "2026-11-03_news.csv.gz": {
+   "bytes": 161250,
+   "state": ""
+  },
+  "2026-11-03_news.csv.xz": {
+   "bytes": 77128,
+   "state": ""
+  },
+  "2026-11-03_static.csv.xz": {
+   "bytes": 89592,
+   "state": ""
+  },
+  "2026-11-04.csv.xz": {
+   "bytes": 6841072,
+   "state": "ok"
+  },
+  "2026-11-04_alerts.csv.xz": {
+   "bytes": 1272,
+   "state": ""
+  },
+  "2026-11-04_codal.csv.gz": {
+   "bytes": 38169,
+   "state": ""
+  },
+  "2026-11-04_codal.csv.xz": {
+   "bytes": 6668,
+   "state": ""
+  },
+  "2026-11-04_indices.csv.xz": {
+   "bytes": 33228,
+   "state": ""
+  },
+  "2026-11-04_macro.csv.gz": {
+   "bytes": 77768,
+   "state": ""
+  },
+  "2026-11-04_macro.csv.xz": {
+   "bytes": 7232,
+   "state": ""
+  },
+  "2026-11-04_news.csv.gz": {
+   "bytes": 161957,
+   "state": ""
+  },
+  "2026-11-04_news.csv.xz": {
+   "bytes": 61012,
+   "state": ""
+  },
+  "2026-11-04_static.csv.xz": {
+   "bytes": 89828,
+   "state": ""
+  },
+  "2026-11-05_codal.csv.gz": {
+   "bytes": 1439,
+   "state": ""
+  },
+  "2026-11-05_codal.csv.xz": {
+   "bytes": 420,
+   "state": ""
+  },
+  "2026-11-05_macro.csv.gz": {
+   "bytes": 50128,
+   "state": ""
+  },
+  "2026-11-05_macro.csv.xz": {
+   "bytes": 648,
+   "state": ""
+  },
+  "2026-11-05_news.csv.gz": {
+   "bytes": 52539,
+   "state": ""
+  },
+  "2026-11-05_news.csv.xz": {
+   "bytes": 632,
+   "state": ""
+  },
+  "2026-11-05_static.csv.xz": {
+   "bytes": 90292,
+   "state": ""
+  },
+  "2026-11-06_codal.csv.gz": {
+   "bytes": 375,
+   "state": ""
+  },
+  "2026-11-06_codal.csv.xz": {
+   "bytes": 460,
+   "state": ""
+  },
+  "2026-11-06_macro.csv.gz": {
+   "bytes": 36966,
+   "state": ""
+  },
+  "2026-11-06_macro.csv.xz": {
+   "bytes": 572,
+   "state": ""
+  },
+  "2026-11-06_news.csv.gz": {
+   "bytes": 59395,
+   "state": ""
+  },
+  "2026-11-06_news.csv.xz": {
+   "bytes": 920,
+   "state": ""
+  },
+  "2026-11-06_static.csv.xz": {
+   "bytes": 90248,
+   "state": ""
+  },
+  "2026-11-07.csv.xz": {
+   "bytes": 5940312,
+   "state": "ok"
+  },
+  "2026-11-07_alerts.csv.xz": {
+   "bytes": 1640,
+   "state": ""
+  },
+  "2026-11-07_codal.csv.gz": {
+   "bytes": 28577,
+   "state": ""
+  },
+  "2026-11-07_codal.csv.xz": {
+   "bytes": 396,
+   "state": ""
+  },
+  "2026-11-07_indices.csv.xz": {
+   "bytes": 29988,
+   "state": ""
+  },
+  "2026-11-07_macro.csv.gz": {
+   "bytes": 74123,
+   "state": ""
+  },
+  "2026-11-07_macro.csv.xz": {
+   "bytes": 652,
+   "state": ""
+  },
+  "2026-11-07_news.csv.gz": {
+   "bytes": 156315,
+   "state": ""
+  },
+  "2026-11-07_news.csv.xz": {
+   "bytes": 60712,
+   "state": ""
+  },
+  "2026-11-07_static.csv.xz": {
+   "bytes": 89496,
+   "state": ""
+  },
+  "2026-11-08.csv.xz": {
+   "bytes": 7593056,
+   "state": "ok"
+  },
+  "2026-11-08_alerts.csv.xz": {
+   "bytes": 1596,
+   "state": ""
+  },
+  "2026-11-08_codal.csv.gz": {
+   "bytes": 27058,
+   "state": ""
+  },
+  "2026-11-08_codal.csv.xz": {
+   "bytes": 5824,
+   "state": ""
+  },
+  "2026-11-08_indices.csv.xz": {
+   "bytes": 35020,
+   "state": ""
+  },
+  "2026-11-08_macro.csv.gz": {
+   "bytes": 76159,
+   "state": ""
+  },
+  "2026-11-08_macro.csv.xz": {
+   "bytes": 5820,
+   "state": ""
+  },
+  "2026-11-08_news.csv.gz": {
+   "bytes": 156544,
+   "state": ""
+  },
+  "2026-11-08_news.csv.xz": {
+   "bytes": 65780,
+   "state": ""
+  },
+  "2026-11-08_static.csv.xz": {
+   "bytes": 88964,
+   "state": ""
+  },
+  "2026-11-09.csv.xz": {
+   "bytes": 6407852,
+   "state": "ok"
+  },
+  "2026-11-09_alerts.csv.xz": {
+   "bytes": 1740,
+   "state": ""
+  },
+  "2026-11-09_codal.csv.gz": {
+   "bytes": 35429,
+   "state": ""
+  },
+  "2026-11-09_codal.csv.xz": {
+   "bytes": 5860,
+   "state": ""
+  },
+  "2026-11-09_indices.csv.xz": {
+   "bytes": 32876,
+   "state": ""
+  },
+  "2026-11-09_macro.csv.gz": {
+   "bytes": 77489,
+   "state": ""
+  },
+  "2026-11-09_macro.csv.xz": {
+   "bytes": 5544,
+   "state": ""
+  },
+  "2026-11-09_news.csv.gz": {
+   "bytes": 153327,
+   "state": ""
+  },
+  "2026-11-09_news.csv.xz": {
+   "bytes": 60744,
+   "state": ""
+  },
+  "2026-11-09_static.csv.xz": {
+   "bytes": 91196,
+   "state": ""
+  },
+  "2026-11-10.csv.xz": {
+   "bytes": 6147572,
+   "state": "ok"
+  },
+  "2026-11-10_alerts.csv.xz": {
+   "bytes": 1780,
+   "state": ""
+  },
+  "2026-11-10_codal.csv.gz": {
+   "bytes": 28353,
+   "state": ""
+  },
+  "2026-11-10_codal.csv.xz": {
+   "bytes": 5780,
+   "state": ""
+  },
+  "2026-11-10_indices.csv.xz": {
+   "bytes": 32536,
+   "state": ""
+  },
+  "2026-11-10_macro.csv.gz": {
+   "bytes": 77436,
+   "state": ""
+  },
+  "2026-11-10_macro.csv.xz": {
+   "bytes": 7448,
+   "state": ""
+  },
+  "2026-11-10_news.csv.gz": {
+   "bytes": 145935,
+   "state": ""
+  },
+  "2026-11-10_news.csv.xz": {
+   "bytes": 66928,
+   "state": ""
+  },
+  "2026-11-10_static.csv.xz": {
+   "bytes": 89020,
+   "state": ""
+  },
+  "2026-11-11.csv.xz": {
+   "bytes": 7490644,
+   "state": "ok"
+  },
+  "2026-11-11_alerts.csv.xz": {
+   "bytes": 1592,
+   "state": ""
+  },
+  "2026-11-11_codal.csv.gz": {
+   "bytes": 45496,
+   "state": ""
+  },
+  "2026-11-11_codal.csv.xz": {
+   "bytes": 6700,
+   "state": ""
+  },
+  "2026-11-11_indices.csv.xz": {
+   "bytes": 34528,
+   "state": ""
+  },
+  "2026-11-11_macro.csv.gz": {
+   "bytes": 121936,
+   "state": ""
+  },
+  "2026-11-11_macro.csv.xz": {
+   "bytes": 7320,
+   "state": ""
+  },
+  "2026-11-11_news.csv.gz": {
+   "bytes": 384411,
+   "state": ""
+  },
+  "2026-11-11_news.csv.xz": {
+   "bytes": 76588,
+   "state": ""
+  },
+  "2026-11-11_static.csv.xz": {
+   "bytes": 93848,
+   "state": ""
+  },
+  "2026-11-12_codal.csv.xz": {
+   "bytes": 464,
+   "state": ""
+  },
+  "2026-11-12_macro.csv.xz": {
+   "bytes": 660,
+   "state": ""
+  },
+  "2026-11-12_news.csv.xz": {
+   "bytes": 404,
+   "state": ""
+  },
+  "2026-11-12_static.csv.xz": {
+   "bytes": 94676,
+   "state": ""
+  },
+  "2026-11-13_macro.csv.xz": {
+   "bytes": 620,
+   "state": ""
+  },
+  "2026-11-13_news.csv.xz": {
+   "bytes": 1000,
+   "state": ""
+  },
+  "2026-11-13_static.csv.xz": {
+   "bytes": 94620,
+   "state": ""
+  },
+  "2026-11-14.csv.xz": {
+   "bytes": 7500500,
+   "state": "ok"
+  },
+  "2026-11-14_alerts.csv.xz": {
+   "bytes": 2028,
+   "state": ""
+  },
+  "2026-11-14_codal.csv.gz": {
+   "bytes": 31610,
+   "state": ""
+  },
+  "2026-11-14_codal.csv.xz": {
+   "bytes": 6192,
+   "state": ""
+  },
+  "2026-11-14_indices.csv.xz": {
+   "bytes": 36588,
+   "state": ""
+  },
+  "2026-11-14_macro.csv.gz": {
+   "bytes": 74206,
+   "state": ""
+  },
+  "2026-11-14_macro.csv.xz": {
+   "bytes": 7476,
+   "state": ""
+  },
+  "2026-11-14_news.csv.gz": {
+   "bytes": 147844,
+   "state": ""
+  },
+  "2026-11-14_news.csv.xz": {
+   "bytes": 74152,
+   "state": ""
+  },
+  "2026-11-14_static.csv.xz": {
+   "bytes": 91432,
+   "state": ""
+  },
+  "2026-11-15.csv.xz": {
+   "bytes": 6610308,
+   "state": "ok"
+  },
+  "2026-11-15_alerts.csv.xz": {
+   "bytes": 1364,
+   "state": ""
+  },
+  "2026-11-15_codal.csv.gz": {
+   "bytes": 39799,
+   "state": ""
+  },
+  "2026-11-15_codal.csv.xz": {
+   "bytes": 5232,
+   "state": ""
+  },
+  "2026-11-15_indices.csv.xz": {
+   "bytes": 32436,
+   "state": ""
+  },
+  "2026-11-15_macro.csv.gz": {
+   "bytes": 74568,
+   "state": ""
+  },
+  "2026-11-15_macro.csv.xz": {
+   "bytes": 5544,
+   "state": ""
+  },
+  "2026-11-15_news.csv.gz": {
+   "bytes": 146053,
+   "state": ""
+  },
+  "2026-11-15_news.csv.xz": {
+   "bytes": 62420,
+   "state": ""
+  },
+  "2026-11-15_static.csv.xz": {
+   "bytes": 90024,
+   "state": ""
+  },
+  "2026-11-16.csv.xz": {
+   "bytes": 7424472,
+   "state": "ok"
+  },
+  "2026-11-16_alerts.csv.xz": {
+   "bytes": 1680,
+   "state": ""
+  },
+  "2026-11-16_codal.csv.gz": {
+   "bytes": 45110,
+   "state": ""
+  },
+  "2026-11-16_codal.csv.xz": {
+   "bytes": 5540,
+   "state": ""
+  },
+  "2026-11-16_indices.csv.xz": {
+   "bytes": 34760,
+   "state": ""
+  },
+  "2026-11-16_macro.csv.gz": {
+   "bytes": 75219,
+   "state": ""
+  },
+  "2026-11-16_macro.csv.xz": {
+   "bytes": 5720,
+   "state": ""
+  },
+  "2026-11-16_news.csv.gz": {
+   "bytes": 195945,
+   "state": ""
+  },
+  "2026-11-16_news.csv.xz": {
+   "bytes": 68880,
+   "state": ""
+  },
+  "2026-11-16_static.csv.xz": {
+   "bytes": 93148,
+   "state": ""
+  },
+  "2026-11-17.csv.xz": {
+   "bytes": 8925528,
+   "state": "ok"
+  },
+  "2026-11-17_alerts.csv.xz": {
+   "bytes": 1864,
+   "state": ""
+  },
+  "2026-11-17_codal.csv.xz": {
+   "bytes": 420,
+   "state": ""
+  },
+  "2026-11-17_indices.csv.xz": {
+   "bytes": 47176,
+   "state": ""
+  },
+  "2026-11-17_macro.csv.xz": {
+   "bytes": 696,
+   "state": ""
+  },
+  "2026-11-17_news.csv.xz": {
+   "bytes": 664,
+   "state": ""
+  },
+  "2026-11-17_static.csv.xz": {
+   "bytes": 93708,
+   "state": ""
+  },
+  "2026-11-18.csv.xz": {
+   "bytes": 9335580,
+   "state": "ok"
+  },
+  "2026-11-18_alerts.csv.xz": {
+   "bytes": 1720,
+   "state": ""
+  },
+  "2026-11-18_codal.csv.xz": {
+   "bytes": 424,
+   "state": ""
+  },
+  "2026-11-18_indices.csv.xz": {
+   "bytes": 48424,
+   "state": ""
+  },
+  "2026-11-18_macro.csv.xz": {
+   "bytes": 656,
+   "state": ""
+  },
+  "2026-11-18_news.csv.xz": {
+   "bytes": 392,
+   "state": ""
+  },
+  "2026-11-18_static.csv.xz": {
+   "bytes": 92668,
+   "state": ""
+  },
+  "2026-11-19_codal.csv.xz": {
+   "bytes": 440,
+   "state": ""
+  },
+  "2026-11-19_macro.csv.xz": {
+   "bytes": 696,
+   "state": ""
+  },
+  "2026-11-19_news.csv.xz": {
+   "bytes": 560,
+   "state": ""
+  },
+  "2026-11-19_static.csv.xz": {
+   "bytes": 91780,
+   "state": ""
+  },
+  "2026-11-20_codal.csv.xz": {
+   "bytes": 488,
+   "state": ""
+  },
+  "2026-11-20_macro.csv.xz": {
+   "bytes": 576,
+   "state": ""
+  },
+  "2026-11-20_news.csv.xz": {
+   "bytes": 976,
+   "state": ""
+  },
+  "2026-11-20_static.csv.xz": {
+   "bytes": 91724,
+   "state": ""
+  },
+  "2026-11-21.csv.gz.damaged": {
+   "bytes": 34782869,
+   "state": ""
+  },
+  "2026-11-21.csv.xz": {
+   "bytes": 8317228,
+   "state": "ok"
+  },
+  "2026-11-21_alerts.csv.xz": {
+   "bytes": 1408,
+   "state": ""
+  },
+  "2026-11-21_codal.csv.xz": {
+   "bytes": 34612,
+   "state": ""
+  },
+  "2026-11-21_indices.csv.xz": {
+   "bytes": 44392,
+   "state": ""
+  },
+  "2026-11-21_macro.csv.xz": {
+   "bytes": 20432,
+   "state": ""
+  },
+  "2026-11-21_news.csv.xz": {
+   "bytes": 133268,
+   "state": ""
+  },
+  "2026-11-21_static.csv.xz": {
+   "bytes": 91868,
+   "state": ""
+  },
+  "2026-11-22.csv.xz": {
+   "bytes": 8120788,
+   "state": "ok"
+  },
+  "2026-11-22_alerts.csv.xz": {
+   "bytes": 1788,
+   "state": ""
+  },
+  "2026-11-22_codal.csv.xz": {
+   "bytes": 18128,
+   "state": ""
+  },
+  "2026-11-22_indices.csv.xz": {
+   "bytes": 45628,
+   "state": ""
+  },
+  "2026-11-22_macro.csv.xz": {
+   "bytes": 19884,
+   "state": ""
+  },
+  "2026-11-22_news.csv.xz": {
+   "bytes": 129028,
+   "state": ""
+  },
+  "2026-11-23.csv.xz": {
+   "bytes": 9720256,
+   "state": "ok"
+  },
+  "2026-11-23_alerts.csv.xz": {
+   "bytes": 1652,
+   "state": ""
+  },
+  "2026-11-23_codal.csv.xz": {
+   "bytes": 19160,
+   "state": ""
+  },
+  "2026-11-23_indices.csv.xz": {
+   "bytes": 54944,
+   "state": ""
+  },
+  "2026-11-23_macro.csv.xz": {
+   "bytes": 21276,
+   "state": ""
+  },
+  "2026-11-23_news.csv.xz": {
+   "bytes": 134536,
+   "state": ""
+  },
+  "2026-11-24.csv.xz": {
+   "bytes": 9027740,
+   "state": "ok"
+  },
+  "2026-11-24_alerts.csv.xz": {
+   "bytes": 1760,
+   "state": ""
+  },
+  "2026-11-24_codal.csv.xz": {
+   "bytes": 21700,
+   "state": ""
+  },
+  "2026-11-24_indices.csv.xz": {
+   "bytes": 51980,
+   "state": ""
+  },
+  "2026-11-24_macro.csv.xz": {
+   "bytes": 25376,
+   "state": ""
+  },
+  "2026-11-24_news.csv.xz": {
+   "bytes": 136864,
+   "state": ""
+  },
+  "2026-11-25.csv.xz": {
+   "bytes": 8711404,
+   "state": "ok"
+  },
+  "2026-11-25_alerts.csv.xz": {
+   "bytes": 1840,
+   "state": ""
+  },
+  "2026-11-25_codal.csv.xz": {
+   "bytes": 29728,
+   "state": ""
+  },
+  "2026-11-25_indices.csv.xz": {
+   "bytes": 40908,
+   "state": ""
+  },
+  "2026-11-25_macro.csv.xz": {
+   "bytes": 25152,
+   "state": ""
+  },
+  "2026-11-25_news.csv.xz": {
+   "bytes": 129936,
+   "state": ""
+  },
+  "2026-11-26_codal.csv.xz": {
+   "bytes": 9516,
+   "state": ""
+  },
+  "2026-11-26_macro.csv.xz": {
+   "bytes": 23980,
+   "state": ""
+  },
+  "2026-11-26_news.csv.xz": {
+   "bytes": 93604,
+   "state": ""
+  },
+  "2026-11-27_codal.csv.xz": {
+   "bytes": 944,
+   "state": ""
+  },
+  "2026-11-27_macro.csv.xz": {
+   "bytes": 17008,
+   "state": ""
+  },
+  "2026-11-27_news.csv.xz": {
+   "bytes": 79512,
+   "state": ""
+  },
+  "2026-11-28.csv.gz": {
+   "bytes": 20613322,
+   "state": "ok"
+  },
+  "2026-11-28_alerts.csv.gz": {
+   "bytes": 5938,
+   "state": ""
+  },
+  "2026-11-28_codal.csv.gz": {
+   "bytes": 102224,
+   "state": ""
+  },
+  "2026-11-28_indices.csv.gz": {
+   "bytes": 334857,
+   "state": ""
+  },
+  "2026-11-28_macro.csv.gz": {
+   "bytes": 202828,
+   "state": ""
+  },
+  "2026-11-28_news.csv.gz": {
+   "bytes": 332408,
+   "state": ""
+  },
+  "2026-11-29.csv.gz": {
+   "bytes": 17475631,
+   "state": "ok"
+  },
+  "2026-11-29_alerts.csv.gz": {
+   "bytes": 6227,
+   "state": ""
+  },
+  "2026-11-29_codal.csv.gz": {
+   "bytes": 73837,
+   "state": ""
+  },
+  "2026-11-29_indices.csv.gz": {
+   "bytes": 269066,
+   "state": ""
+  },
+  "2026-11-29_macro.csv.gz": {
+   "bytes": 135784,
+   "state": ""
+  },
+  "2026-11-29_news.csv.gz": {
+   "bytes": 264302,
+   "state": ""
+  },
+  "2026-11-30.csv.gz": {
+   "bytes": 20055565,
+   "state": "ok"
+  },
+  "2026-11-30_alerts.csv.gz": {
+   "bytes": 7789,
+   "state": ""
+  },
+  "2026-11-30_codal.csv.gz": {
+   "bytes": 65560,
+   "state": ""
+  },
+  "2026-11-30_indices.csv.gz": {
+   "bytes": 304651,
+   "state": ""
+  },
+  "2026-11-30_macro.csv.gz": {
+   "bytes": 152415,
+   "state": ""
+  },
+  "2026-11-30_news.csv.gz": {
+   "bytes": 312314,
+   "state": ""
+  },
+  "2026-12-01.csv.gz": {
+   "bytes": 23200063,
+   "state": "ok"
+  },
+  "2026-12-01_alerts.csv.gz": {
+   "bytes": 8482,
+   "state": ""
+  },
+  "2026-12-01_codal.csv.gz": {
+   "bytes": 88831,
+   "state": ""
+  },
+  "2026-12-01_indices.csv.gz": {
+   "bytes": 357554,
+   "state": ""
+  },
+  "2026-12-01_macro.csv.gz": {
+   "bytes": 149370,
+   "state": ""
+  },
+  "2026-12-01_news.csv.gz": {
+   "bytes": 287477,
+   "state": ""
+  },
+  "2026-12-02.csv.gz": {
+   "bytes": 24695095,
+   "state": "ok"
+  },
+  "2026-12-02_alerts.csv.gz": {
+   "bytes": 5960,
+   "state": ""
+  },
+  "2026-12-02_codal.csv.gz": {
+   "bytes": 55151,
+   "state": ""
+  },
+  "2026-12-02_indices.csv.gz": {
+   "bytes": 409539,
+   "state": ""
+  },
+  "2026-12-02_macro.csv.gz": {
+   "bytes": 156697,
+   "state": ""
+  },
+  "2026-12-02_news.csv.gz": {
+   "bytes": 271980,
+   "state": ""
+  },
+  "2026-12-03_codal.csv.gz": {
+   "bytes": 13354,
+   "state": ""
+  },
+  "2026-12-03_macro.csv.gz": {
+   "bytes": 97169,
+   "state": ""
+  },
+  "2026-12-03_news.csv.gz": {
+   "bytes": 274654,
+   "state": ""
+  },
+  "published.json": {
+   "bytes": 10798,
+   "state": ""
+  }
+ }
+}

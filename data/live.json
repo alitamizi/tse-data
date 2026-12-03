@@ -1,0 +1,42 @@
+{
+ "published_at_utc": "2026-12-03T11:50:10Z",
+ "endpoints": [
+  {
+   "name": "serveo",
+   "url": "https://bae85924a180cb0a-80-210-48-94.serveousercontent.com",
+   "priority": 3,
+   "verified_recently": true,
+   "connected_since_utc": "2026-12-03T11:42:36Z",
+   "last_check_ok_utc": "2026-12-03T11:50:01Z",
+   "last_check_passed": true
+  },
+  {
+   "name": "cloudflared",
+   "url": "https://titans-angeles-performance-tube.trycloudflare.com",
+   "priority": 4,
+   "verified_recently": true,
+   "connected_since_utc": "2026-12-03T11:40:38Z",
+   "last_check_ok_utc": "2026-12-03T11:50:02Z",
+   "last_check_passed": true
+  },
+  {
+   "name": "localhost.run",
+   "url": null,
+   "priority": 1,
+   "verified_recently": false,
+   "connected_since_utc": null,
+   "last_check_ok_utc": null,
+   "last_check_passed": null
+  },
+  {
+   "name": "pinggy",
+   "url": null,
+   "priority": 2,
+   "verified_recently": false,
+   "connected_since_utc": null,
+   "last_check_ok_utc": null,
+   "last_check_passed": null
+  }
+ ],
+ "bot_version": "4.9.6"
+}

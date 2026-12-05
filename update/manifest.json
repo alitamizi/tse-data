@@ -1,0 +1,6 @@
+{
+ "version": "4.9.6",
+ "url": "https://raw.githubusercontent.com/alitamizi/tse-data/main/update/tse_bot.py",
+ "sha256": "70c812e7a5de53811471559418089898810297be9e11adaa3d5ca6486efbbc64",
+ "notes": "رفع گیرکردن آپلود آرشیو (حذف مسیرهای ناموجود باعث خطا می‌شد)، ثبت خطای GitHub در گزارش، و بررسی آپدیت هر ۱۰ دقیقه"
+}

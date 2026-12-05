@@ -1,0 +1,42 @@
+{
+ "published_at_utc": "2026-12-05T22:55:49Z",
+ "endpoints": [
+  {
+   "name": "serveo",
+   "url": "https://c50571f97bda01cc-80-210-48-94.serveousercontent.com",
+   "priority": 3,
+   "verified_recently": true,
+   "connected_since_utc": "2026-12-05T22:53:22Z",
+   "last_check_ok_utc": "2026-12-05T22:55:41Z",
+   "last_check_passed": true
+  },
+  {
+   "name": "cloudflared",
+   "url": "https://cure-harder-vat-ips.trycloudflare.com",
+   "priority": 4,
+   "verified_recently": true,
+   "connected_since_utc": "2026-12-05T22:44:22Z",
+   "last_check_ok_utc": "2026-12-05T22:55:41Z",
+   "last_check_passed": true
+  },
+  {
+   "name": "localhost.run",
+   "url": null,
+   "priority": 1,
+   "verified_recently": false,
+   "connected_since_utc": null,
+   "last_check_ok_utc": null,
+   "last_check_passed": null
+  },
+  {
+   "name": "pinggy",
+   "url": null,
+   "priority": 2,
+   "verified_recently": false,
+   "connected_since_utc": null,
+   "last_check_ok_utc": null,
+   "last_check_passed": null
+  }
+ ],
+ "bot_version": "4.9.6"
+}

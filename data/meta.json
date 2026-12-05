@@ -1,0 +1,23 @@
+{
+ "fetched_at_utc": "2026-12-05T22:55:44Z",
+ "fetched_at_tehran": "2026-12-06T02:25:44+03:30",
+ "fetched_at_unix": 1796511344,
+ "clock_synced_with_server": true,
+ "bot_version": "4.9.6",
+ "instance": {
+  "pid": 8148,
+  "started_at_utc": "2026-12-03T11:06:17Z",
+  "dir_id": "0bf8a2b9"
+ },
+ "nav": {
+  "funds": 458,
+  "with_nav": 343,
+  "last_pass_utc": "2026-12-05T09:34:58Z",
+  "last_pass_ok": 342,
+  "last_error": null
+ },
+ "published_at_utc": "2026-12-05T22:55:49Z",
+ "last_error": null,
+ "status_note": null,
+ "symbols": 2340
+}

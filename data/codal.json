@@ -1,0 +1,3821 @@
+{
+ "fetched_at_utc": "2026-12-12T12:10:59Z",
+ "last_success_utc": {
+  "codal": "2026-12-12T12:10:59Z"
+ },
+ "errors": {
+  "_": "2026-12-12T12:03:06Z ConnectTimeout: HTTPSConnectionPool(host='search.codal.ir', port=443): Max retries exceeded with url: /api/search/v2/q?&Audited=true&AuditorRef=-1&Category=-1&Childs=true&CompanyState=-1&CompanyType=-1&Consolidatable"
+ },
+ "items": [
+  {
+   "id": "codal-1654461",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:40:08+03:30",
+   "fetched_at_utc": "2026-12-12T12:10:59Z",
+   "نماد": "کزغال",
+   "نام شرکت": "زغال سنگ پروده طبس",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654461,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=sOOObOOO0U53aT6lVkaG1VnsNvvw%3d%3d&rt=0&let=261&ct=0&ft=-1",
+   "symbols": [
+    "کزغال"
+   ]
+  },
+  {
+   "id": "codal-1654807",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:35:09+03:30",
+   "fetched_at_utc": "2026-12-12T12:06:55Z",
+   "نماد": "خط ارزش بخشی",
+   "نام شرکت": "بخشی صنایع خط ارزش",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654807,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ydkhWPy5EHN4c8sWEuVS1A%3d%3d&rt=2&let=122&ct=5&ft=4",
+   "symbols": [
+    "خط ارزش بخشی"
+   ]
+  },
+  {
+   "id": "codal-1654817",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:32:23+03:30",
+   "fetched_at_utc": "2026-12-12T12:04:55Z",
+   "نماد": "سودبان",
+   "نام شرکت": "با تقسیم سود آبان",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۱۰/۰۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654817,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=g3kReQQQaQQQRTsAU8UZOOObOOOZRafcSg%3d%3d&rt=2&let=121&ct=5&ft=4",
+   "symbols": [
+    "سودبان"
+   ]
+  },
+  {
+   "id": "codal-1654782",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:32:43+03:30",
+   "fetched_at_utc": "2026-12-12T12:04:55Z",
+   "نماد": "ثعمرا",
+   "نام شرکت": "عمران و توسعه شاهد",
+   "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654782,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=nOOObOOOJBp0yASlr8gZbBl9D5kg%3d%3d&rt=1&let=11&ct=0&ft=-1",
+   "symbols": [
+    "ثعمرا"
+   ]
+  },
+  {
+   "id": "codal-1654812",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:28:33+03:30",
+   "fetched_at_utc": "2026-12-12T12:00:42Z",
+   "نماد": "افتخار بازار",
+   "نام شرکت": "اختصاصی بازارگردانی افتخار حافظ",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۲",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654812,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=1DoVuYk69RTLc0Mfe2azJQ%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "افتخار بازار"
+   ]
+  },
+  {
+   "id": "codal-1654746",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:27:58+03:30",
+   "fetched_at_utc": "2026-12-12T12:00:42Z",
+   "نماد": "شفق",
+   "نام شرکت": "در اوراق بهادار با درآمد ثابت آروین",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654746,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=RXOOObOOOW2X9z9FVLIWZ2MLZwWw%3d%3d&rt=2&let=122&ct=5&ft=2",
+   "symbols": [
+    "شفق"
+   ]
+  },
+  {
+   "id": "codal-1654760",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:23:03+03:30",
+   "fetched_at_utc": "2026-12-12T11:54:37Z",
+   "نماد": "خط ارزش بخشی",
+   "نام شرکت": "بخشی صنایع خط ارزش",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۳۰",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654760,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=JMOhJVQQQaQQQCJRpQQQaQQQQQQaQQQZp4OlGRHQ%3d%3d&rt=2&let=121&ct=5&ft=4",
+   "symbols": [
+    "خط ارزش بخشی"
+   ]
+  },
+  {
+   "id": "codal-1654638",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:17:29+03:30",
+   "fetched_at_utc": "2026-12-12T11:48:26Z",
+   "نماد": "لپیام",
+   "نام شرکت": "گسترش صنایع پیام",
+   "title": "گزارش فعالیت ماهانه دوره ۱ ماهه منتهی به ۱۴۰۵/۰۷/۳۰(اصلاحیه)",
+   "نوع": "گزارش فعالیت ماهانه",
+   "شمارهٔ پیگیری": 1654638,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=XIDKoNxUHsNyhFzuFNPwoA%3d%3d&rt=2&let=8&ct=0&ft=-1",
+   "symbols": [
+    "لپیام"
+   ]
+  },
+  {
+   "id": "codal-1654748",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:16:11+03:30",
+   "fetched_at_utc": "2026-12-12T11:46:22Z",
+   "نماد": "شاروم",
+   "نام شرکت": "پتروشیمی ارومیه",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654748,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QsBt3sMfyRIUFWsGwZB6ZA%3d%3d&rt=0&let=261&ct=0&ft=-1",
+   "symbols": [
+    "شاروم"
+   ]
+  },
+  {
+   "id": "codal-1650558",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:07:25+03:30",
+   "fetched_at_utc": "2026-12-12T11:44:22Z",
+   "نماد": "وغدیر",
+   "نام شرکت": "سرمایه گذاری غدیر",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) (شرکت بازرگانی کاسپین فولاد غدیر)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1650558,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=psJSG4Lca8vQ2ig09l5WyA%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "وغدیر"
+   ]
+  },
+  {
+   "id": "codal-1654721",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:03:45+03:30",
+   "fetched_at_utc": "2026-12-12T11:34:06Z",
+   "نماد": "چنوپا",
+   "نام شرکت": "نئوپان 22 بهمن",
+   "title": "افشای اطلاعات بااهمیت - (تغییر در مفاد هر نوع اطلاعیه بااهمیتی که قبلاً منتشر شده است - گروه ب) منتهی به سال مالی ۱۴۰۶/۰۶/۳۱",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654721,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OOObOOOkRZP72eZwNP9NQQQaQQQVzoxcQA%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "چنوپا"
+   ]
+  },
+  {
+   "id": "codal-1650563",
+   "source": "کدال",
+   "published_at": "2026-12-12T15:03:28+03:30",
+   "fetched_at_utc": "2026-12-12T11:34:06Z",
+   "نماد": "وغدیر",
+   "نام شرکت": "سرمایه گذاری غدیر",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) (شرکت سپهر پارس پایا)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1650563,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Li9zOy0nK5NSUlf0I0yC0g%3d%3d&rt=5&let=6&ct=0&ft=-1",
+   "symbols": [
+    "وغدیر"
+   ]
+  },
+  {
+   "id": "codal-1648774",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:58:49+03:30",
+   "fetched_at_utc": "2026-12-12T11:32:04Z",
+   "نماد": "فجر",
+   "نام شرکت": "فولاد امیر کبیر کاشان",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1648774,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=BfDkphx0G1pcnzcxzwT2QQQaQQQw%3d%3d&rt=0&let=261&ct=0&ft=-1",
+   "symbols": [
+    "فجر"
+   ]
+  },
+  {
+   "id": "codal-1648730",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:55:05+03:30",
+   "fetched_at_utc": "2026-12-12T11:27:57Z",
+   "نماد": "البرز",
+   "نام شرکت": "بیمه البرز",
+   "title": "تصمیمات هیئت مدیره درخصوص افزایش سرمایه",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1648730,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=YpSu6c2LqTSgtBnQFHPGZw%3d%3d&rt=6&let=24&ct=0&ft=-1",
+   "symbols": [
+    "البرز"
+   ]
+  },
+  {
+   "id": "codal-1654778",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:54:46+03:30",
+   "fetched_at_utc": "2026-12-12T11:27:57Z",
+   "نماد": "چاپ",
+   "نام شرکت": "صنایع چاپ و بسته بندی آسان قزوین",
+   "title": "اطلاعات حاصل از برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654778,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=WsjzrUrueBgQQQaQQQwqHtW9xkjg%3d%3d&rt=0&let=148&ct=0&ft=-1",
+   "symbols": [
+    "چاپ"
+   ]
+  },
+  {
+   "id": "codal-1654681",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:51:06+03:30",
+   "fetched_at_utc": "2026-12-12T11:27:57Z",
+   "نماد": "خلیبل",
+   "نام شرکت": "مالیبل سایپا",
+   "title": "کمیته انتصابات",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654681,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=hOOObOOONH1oUymVnkF5CVMGmVWA%3d%3d&rt=0&let=248&ct=0&ft=-1",
+   "symbols": [
+    "خلیبل"
+   ]
+  },
+  {
+   "id": "codal-1654764",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:50:01+03:30",
+   "fetched_at_utc": "2026-12-12T11:27:57Z",
+   "نماد": "الگوریتم بازار",
+   "نام شرکت": "اختصاصی بازارگردانی کوشا الگوریتم",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654764,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=M9ClqyX1cBMOa349JN1d9A%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "الگوریتم بازار"
+   ]
+  },
+  {
+   "id": "codal-1654492",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:49:58+03:30",
+   "fetched_at_utc": "2026-12-12T11:27:57Z",
+   "نماد": "جمکو",
+   "نام شرکت": "صنایع ماشینهای الکتریکی جوین",
+   "title": "تصمیمات مجمع عمومی عادی به طور فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۰/۰۹/۳۰",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654492,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=x9SlvWdsD8QNQQQaQQQONV9kuPxA%3d%3d&rt=0&let=21&ct=0&ft=-1",
+   "symbols": [
+    "جمکو"
+   ]
+  },
+  {
+   "id": "codal-1654700",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:48:49+03:30",
+   "fetched_at_utc": "2026-12-12T11:19:38Z",
+   "نماد": "وسینا",
+   "نام شرکت": "بانک سینا",
+   "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - نتایج برگزاری مزایده فروش املاک بانک سینا در تهران- گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654700,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQGtrsSLLwKyWLFrKim7sWA%3d%3d&rt=3&let=11&ct=0&ft=-1",
+   "symbols": [
+    "وسینا"
+   ]
+  },
+  {
+   "id": "codal-1654736",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:45:20+03:30",
+   "fetched_at_utc": "2026-12-12T11:17:38Z",
+   "نماد": "گلبهار",
+   "نام شرکت": "صنایع بسته بندی ارمغان گلبهار",
+   "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - تعهد نامه مفاصا حساب- گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654736,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=3rQQQaQQQhN047AwU2FyEoDEpicw%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "گلبهار"
+   ]
+  },
+  {
+   "id": "codal-1654751",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:45:05+03:30",
+   "fetched_at_utc": "2026-12-12T11:17:38Z",
+   "نماد": "خصدرا",
+   "نام شرکت": "صنعتی دریائی ایران",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654751,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TFn6V8T3cGZeWCNXPWCM8w%3d%3d&rt=5&let=174&ct=0&ft=-1",
+   "symbols": [
+    "خصدرا"
+   ]
+  },
+  {
+   "id": "codal-1654743",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:43:30+03:30",
+   "fetched_at_utc": "2026-12-12T11:17:38Z",
+   "نماد": "سکارون",
+   "نام شرکت": "سیمان کارون",
+   "title": "معرفی /تغییر در ترکیب اعضای هیئت مدیره/مدیر عامل",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654743,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=XojOcXeT9fdCyoRooEiUNw%3d%3d&rt=0&let=19&ct=0&ft=-1",
+   "symbols": [
+    "سکارون"
+   ]
+  },
+  {
+   "id": "codal-1654583",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:42:35+03:30",
+   "fetched_at_utc": "2026-12-12T11:17:38Z",
+   "نماد": "خلیبل",
+   "نام شرکت": "مالیبل سایپا",
+   "title": "مشخصات کمیته ریسک",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654583,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=H4quDghKNWnbJha3AYoaCg%3d%3d&rt=0&let=260&ct=0&ft=-1",
+   "symbols": [
+    "خلیبل"
+   ]
+  },
+  {
+   "id": "codal-1654750",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:41:05+03:30",
+   "fetched_at_utc": "2026-12-12T11:11:22Z",
+   "نماد": "الگوریتم بازار",
+   "نام شرکت": "اختصاصی بازارگردانی کوشا الگوریتم",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۲",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654750,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=JZA3KCaeojbpveQmPFZjPw%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "الگوریتم بازار"
+   ]
+  },
+  {
+   "id": "codal-1654716",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:34:45+03:30",
+   "fetched_at_utc": "2026-12-12T11:05:18Z",
+   "نماد": "اعتبار ثابت",
+   "نام شرکت": "صندوق سرمایه گذاری اعتبار آفرین ایرانیان",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654716,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=0OKuB2iOOObOOO6DFfQ5oOOObOOOsIwJcQ%3d%3d&rt=2&let=122&ct=5&ft=2",
+   "symbols": [
+    "اعتبار ثابت"
+   ]
+  },
+  {
+   "id": "codal-1654560",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:33:20+03:30",
+   "fetched_at_utc": "2026-12-12T11:05:18Z",
+   "نماد": "شگویا",
+   "نام شرکت": "پتروشیمی تندگویان",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654560,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=5ZOOObOOOzw3OIOOObOOOW3Ihzq1RKbk8w%3d%3d&rt=0&let=261&ct=0&ft=-1",
+   "symbols": [
+    "شگویا"
+   ]
+  },
+  {
+   "id": "codal-1654320",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:32:45+03:30",
+   "fetched_at_utc": "2026-12-12T11:03:18Z",
+   "نماد": "شکربن",
+   "نام شرکت": "کربن ایران",
+   "title": "اطلاعات حاصل از برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654320,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=yO0V0CuBOSbB4fYVwTmUsA%3d%3d&rt=0&let=148&ct=0&ft=-1",
+   "symbols": [
+    "شکربن"
+   ]
+  },
+  {
+   "id": "codal-1654730",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:29:21+03:30",
+   "fetched_at_utc": "2026-12-12T11:01:11Z",
+   "نماد": "فارابی ثابت",
+   "نام شرکت": "هدیه فارابی",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۳۰",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654730,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=FdIdxQCbItXnoOOObOOOJcMwppOOObOOOw%3d%3d&rt=2&let=121&ct=5&ft=2",
+   "symbols": [
+    "فارابی ثابت"
+   ]
+  },
+  {
+   "id": "codal-1654723",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:28:53+03:30",
+   "fetched_at_utc": "2026-12-12T11:01:11Z",
+   "نماد": "شرکت ارزش آفرین سپاهان",
+   "نام شرکت": "ارزش آفرین سپاهان",
+   "title": "مشمول اصل ۴۴ - اطلاعات و صورتهای مالی پایان دوره به همراه گزارش حسابرس و بازرس قانونی سال مالی منتهی به ۱۴۰۵/۰۳/۳۱",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654723,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=LQQQaQQQimeMo9lFJbZUgiHlcy0w%3d%3d",
+   "symbols": [
+    "شرکت ارزش آفرین سپاهان"
+   ]
+  },
+  {
+   "id": "codal-1654666",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:27:50+03:30",
+   "fetched_at_utc": "2026-12-12T11:01:11Z",
+   "نماد": "حرهشا",
+   "نام شرکت": "رهشاد سپاهان",
+   "title": "تصمیمات مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۱۲/۲۹(اصلاحیه)",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654666,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=MW9L8WGqkmfYrN8AoZOSTQ%3d%3d&rt=5&let=22&ct=0&ft=-1",
+   "symbols": [
+    "حرهشا"
+   ]
+  },
+  {
+   "id": "codal-1654192",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:27:40+03:30",
+   "fetched_at_utc": "2026-12-12T11:01:11Z",
+   "نماد": "کپارس",
+   "نام شرکت": "کاشی پارس",
+   "title": "مشخصات کمیته حسابرسی و واحد حسابرسی داخلی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654192,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=9fWyIXzu5eDhp94g4ZzNHw%3d%3d&rt=0&let=60&ct=0&ft=-1",
+   "symbols": [
+    "کپارس"
+   ]
+  },
+  {
+   "id": "codal-1654596",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:27:33+03:30",
+   "fetched_at_utc": "2026-12-12T11:01:11Z",
+   "نماد": "آسان",
+   "نام شرکت": "در اوراق بهادار با درآمد ثابت گنجینه مهر",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654596,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=dAQQQaQQQnf98DG6kOq6VISd2IaA%3d%3d&rt=2&let=6&ct=5&ft=2",
+   "symbols": [
+    "آسان"
+   ]
+  },
+  {
+   "id": "codal-1643171",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:27:11+03:30",
+   "fetched_at_utc": "2026-12-12T11:01:11Z",
+   "نماد": "طیور",
+   "نام شرکت": "طیور دانه سلامت دزفول",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1643171,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=9HVyQOOdQ5AIQsyYaKXOOObOOOHA%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "طیور"
+   ]
+  },
+  {
+   "id": "codal-1654559",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:27:14+03:30",
+   "fetched_at_utc": "2026-12-12T11:01:11Z",
+   "نماد": "وکار",
+   "نام شرکت": "بانک کار آفرین",
+   "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654559,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=XZQQQaQQQ71cq7yUgZcYtQQQaQQQqKV2pA%3d%3d&rt=3&let=11&ct=0&ft=-1",
+   "symbols": [
+    "وکار"
+   ]
+  },
+  {
+   "id": "codal-1654712",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:26:31+03:30",
+   "fetched_at_utc": "2026-12-12T11:01:11Z",
+   "نماد": "پترو داریوش",
+   "نام شرکت": "بخشی داریوش",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654712,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=6YUioNd85B7QQQaQQQxX3oCih8Uw%3d%3d&rt=2&let=122&ct=5&ft=4",
+   "symbols": [
+    "پترو داریوش"
+   ]
+  },
+  {
+   "id": "codal-1654729",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:23:50+03:30",
+   "fetched_at_utc": "2026-12-12T10:55:01Z",
+   "نماد": "ثقزوی",
+   "نام شرکت": "توسعه عمران و سازندگی ایرانیان نوآور",
+   "title": "تغییر نشانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654729,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=IY2DUZOOObOOO1jzXmfAMldQQk9g%3d%3d",
+   "symbols": [
+    "ثقزوی"
+   ]
+  },
+  {
+   "id": "codal-1654698",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:19:32+03:30",
+   "fetched_at_utc": "2026-12-12T10:50:55Z",
+   "نماد": "الگوریتم بازار",
+   "نام شرکت": "اختصاصی بازارگردانی کوشا الگوریتم",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654698,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=LeeSwLXd6c69PlpdR3m4QQQaQQQg%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "الگوریتم بازار"
+   ]
+  },
+  {
+   "id": "codal-1654668",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:19:22+03:30",
+   "fetched_at_utc": "2026-12-12T10:50:55Z",
+   "نماد": "وسینا",
+   "نام شرکت": "بانک سینا",
+   "title": "افشای اطلاعات بااهمیت - (عدم حصول نتیجه از برگزاری مزایده - گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654668,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TKa5TuBRbOOObOOOr9rfh5yzJsiw%3d%3d&rt=3&let=11&ct=0&ft=-1",
+   "symbols": [
+    "وسینا"
+   ]
+  },
+  {
+   "id": "codal-1654579",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:15:21+03:30",
+   "fetched_at_utc": "2026-12-12T10:46:54Z",
+   "نماد": "دفارا",
+   "نام شرکت": "داروسازی فارابی",
+   "title": "اعطای فرصت به ناشر جهت رعایت دستورالعمل پذیرش اوراق بهادار",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654579,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Z7xQQQaQQQ5SYHvmbx2cH4bs5xLQ%3d%3d&rt=0&let=132&ct=0&ft=-1",
+   "symbols": [
+    "دفارا"
+   ]
+  },
+  {
+   "id": "codal-1654701",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:12:04+03:30",
+   "fetched_at_utc": "2026-12-12T10:42:48Z",
+   "نماد": "گشان",
+   "نام شرکت": "توسعه بین المللی صنعت گردشگری پدیده شاندیز",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654701,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=gAkVZoSxBA2VvnWpQQQaQQQZw15g%3d%3d&rt=2&let=174&ct=0&ft=-1",
+   "symbols": [
+    "گشان"
+   ]
+  },
+  {
+   "id": "codal-1654639",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:08:28+03:30",
+   "fetched_at_utc": "2026-12-12T10:38:44Z",
+   "نماد": "آینده",
+   "نام شرکت": "بازرگانی صنعتی آینده سازان بهشت پارس",
+   "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - - گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹(اصلاحیه)",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654639,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=oBJzGxRlwmBB3j67QQQaQQQY2apA%3d%3d&rt=5&let=11&ct=0&ft=-1",
+   "symbols": [
+    "آینده"
+   ]
+  },
+  {
+   "id": "codal-1654703",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:01:50+03:30",
+   "fetched_at_utc": "2026-12-12T10:32:39Z",
+   "نماد": "کاردان ثابت",
+   "نام شرکت": "در اوراق بهادار با درآمد ثابت کاردان",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654703,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OB1qxYnBNS3k9BOOObOOOEvOgCaQ%3d%3d&rt=2&let=122&ct=5&ft=2",
+   "symbols": [
+    "کاردان ثابت"
+   ]
+  },
+  {
+   "id": "codal-1652000",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:01:44+03:30",
+   "fetched_at_utc": "2026-12-12T10:32:39Z",
+   "نماد": "قهکمت",
+   "نام شرکت": "قند هکمتان",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1652000,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=365F5ZtCOOObOOOi5K8IMFIfoAQQQaQQQg%3d%3d&rt=0&let=174&ct=0&ft=-1",
+   "symbols": [
+    "قهکمت"
+   ]
+  },
+  {
+   "id": "codal-1654696",
+   "source": "کدال",
+   "published_at": "2026-12-12T14:01:00+03:30",
+   "fetched_at_utc": "2026-12-12T10:32:39Z",
+   "نماد": "کوثر ثابت",
+   "نام شرکت": "در اوراق بهادار با درآمد ثابت کوثر یکم",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654696,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=sXlkHVgrv2ECCu5HPIZWoA%3d%3d&rt=2&let=122&ct=5&ft=2",
+   "symbols": [
+    "کوثر ثابت"
+   ]
+  },
+  {
+   "id": "codal-1654695",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:52:55+03:30",
+   "fetched_at_utc": "2026-12-12T10:24:29Z",
+   "نماد": "پاداش ثابت",
+   "نام شرکت": "پاداش سرمایه بهگزین",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654695,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=JG8XDA8CeJsFnHI8QQQaQQQlXeWg%3d%3d&rt=2&let=121&ct=5&ft=2",
+   "symbols": [
+    "پاداش ثابت"
+   ]
+  },
+  {
+   "id": "codal-1654679",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:50:52+03:30",
+   "fetched_at_utc": "2026-12-12T10:22:29Z",
+   "نماد": "مسکن بازار",
+   "نام شرکت": "اختصاصی بازارگردانی هدف مسکن آتی",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654679,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=IYT2cuPhU8EfYAy9JWxY4Q%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "مسکن بازار"
+   ]
+  },
+  {
+   "id": "codal-1654685",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:47:00+03:30",
+   "fetched_at_utc": "2026-12-12T10:18:21Z",
+   "نماد": "کطبس",
+   "نام شرکت": "ذغالسنگ نگین طبس",
+   "title": "آگهی ثبت تصمیمات مجمع عمومی فوق العاده (بجز تغییرات سرمایه) دوره ۱۲ ماهه منتهی به ۱۴۰۵/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654685,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=P80ZQQQaQQQsjKgDjGHotCRBD8xA%3d%3d",
+   "symbols": [
+    "کطبس"
+   ]
+  },
+  {
+   "id": "codal-1654683",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:45:51+03:30",
+   "fetched_at_utc": "2026-12-12T10:16:20Z",
+   "نماد": "آغاز",
+   "نام شرکت": "شاخص پنجاه نماد بزرگ رئیس",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654683,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQuHnQ0fwUTOOObOOOOOObOOOsGTOcOOObOOOV8kw%3d%3d&rt=2&let=121&ct=5&ft=4",
+   "symbols": [
+    "آغاز"
+   ]
+  },
+  {
+   "id": "codal-1654659",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:43:32+03:30",
+   "fetched_at_utc": "2026-12-12T10:14:11Z",
+   "نماد": "ورنا",
+   "نام شرکت": "سرمایه گذاری گروه صنعتی رنا",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654659,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=sJsb32PmvWlqGMkdBxEPpA%3d%3d&rt=2&let=174&ct=0&ft=-1",
+   "symbols": [
+    "ورنا"
+   ]
+  },
+  {
+   "id": "codal-1654674",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:39:55+03:30",
+   "fetched_at_utc": "2026-12-12T10:10:07Z",
+   "نماد": "گلدیرا",
+   "نام شرکت": "صنایع گلدیران",
+   "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654674,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=k0O1HOOObOOO3OOObOOOOOObOOOnYV4WbnQ6a60A%3d%3d&rt=0&let=17&ct=0&ft=-1",
+   "symbols": [
+    "گلدیرا"
+   ]
+  },
+  {
+   "id": "codal-1654618",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:37:28+03:30",
+   "fetched_at_utc": "2026-12-12T10:08:07Z",
+   "نماد": "فاسمین",
+   "نام شرکت": "کالسیمین",
+   "title": "خلاصه تصمیمات مجمع عمومی عادی به طور فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۴/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654618,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=28St5YQQQaQQQSBPFQprdoRowgOg%3d%3d&rt=0&let=2121&ct=0&ft=-1",
+   "symbols": [
+    "فاسمین"
+   ]
+  },
+  {
+   "id": "codal-1654656",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:33:30+03:30",
+   "fetched_at_utc": "2026-12-12T10:03:57Z",
+   "نماد": "نقش جهان بازار",
+   "نام شرکت": "اختصاصی بازارگردانی آرمان تدبیر نقش جهان",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۱۰/۰۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654656,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=7K8osR7HB4FlWQKZqOOObOOO9Zpw%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "نقش جهان بازار"
+   ]
+  },
+  {
+   "id": "codal-1654307",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:32:14+03:30",
+   "fetched_at_utc": "2026-12-12T10:03:57Z",
+   "نماد": "درپاد",
+   "نام شرکت": "گروه صنعتی در پاد تبریز",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) (شرکت سازه های فضایی روشن روش)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654307,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=dCHb1RTX5y4kQQQaQQQUPAJybnTg%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "درپاد"
+   ]
+  },
+  {
+   "id": "codal-1654660",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:21:35+03:30",
+   "fetched_at_utc": "2026-12-12T09:51:44Z",
+   "نماد": "ایساتیس بازار",
+   "نام شرکت": "صندوق سرمایه گذاری اختصاصی بازارگردانی ایساتیس پویا",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۲",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654660,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=fDw3MMe7yYZs9dTs3vjhTQ%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "ایساتیس بازار"
+   ]
+  },
+  {
+   "id": "codal-1654600",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:15:40+03:30",
+   "fetched_at_utc": "2026-12-12T09:49:40Z",
+   "نماد": "رمیس",
+   "نام شرکت": "افزار پرداز رمیس",
+   "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654600,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=JPZE156D6aIQQQaQQQCDSI8YpQQQaQQQ7w%3d%3d&rt=5&let=17&ct=0&ft=-1",
+   "symbols": [
+    "رمیس"
+   ]
+  },
+  {
+   "id": "codal-1654653",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:14:24+03:30",
+   "fetched_at_utc": "2026-12-12T09:49:40Z",
+   "نماد": "کارا بازار",
+   "نام شرکت": "اختصاصی بازارگردانی راتا",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۲",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654653,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=1rQQQaQQQOOObOOOn2W8ueDsK5G22HMndQ%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "کارا بازار"
+   ]
+  },
+  {
+   "id": "codal-1654617",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:09:54+03:30",
+   "fetched_at_utc": "2026-12-12T09:43:31Z",
+   "نماد": "سفارود",
+   "نام شرکت": "کارخانه فارسیت دورود",
+   "title": "ادامه تعلیق نماد معاملاتی ناشر به استناد بند ۷ ماده ۱۳مکرر ۲ دستورالعمل اجرایی نحوه انجام معاملات اوراق بهادار در فرابورس ایران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654617,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=INsLyLBl97uw64IJwRF5xA%3d%3d&rt=0&let=170&ct=0&ft=-1",
+   "symbols": [
+    "سفارود"
+   ]
+  },
+  {
+   "id": "codal-1654609",
+   "source": "کدال",
+   "published_at": "2026-12-12T13:07:18+03:30",
+   "fetched_at_utc": "2026-12-12T09:39:18Z",
+   "نماد": "درازک",
+   "نام شرکت": "لابراتوارهای رازک",
+   "title": "زمانبندی پرداخت سود دوره ۱۲ ماهه منتهی به ۱۴۰۴/۱۲/۲۹(اصلاحیه)",
+   "نوع": "سود",
+   "شمارهٔ پیگیری": 1654609,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=lOOObOOO6UKwchFEsG4iHjkplQQQaQQQ0g%3d%3d",
+   "symbols": [
+    "درازک"
+   ]
+  },
+  {
+   "id": "codal-1654112",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:59:35+03:30",
+   "fetched_at_utc": "2026-12-12T09:35:14Z",
+   "نماد": "کپارس",
+   "نام شرکت": "کاشی پارس",
+   "title": "افشای اطلاعات بااهمیت - (توقف بخشی از فعالیت های شرکت - گروه الف) منتهی به سال مالی ۱۴۰۶/۱۰/۳۰",
+   "نوع": "توقف نماد",
+   "شمارهٔ پیگیری": 1654112,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ReJ9QQQaQQQqxYQQQaQQQJKMIKKozD9iPQ%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "کپارس"
+   ]
+  },
+  {
+   "id": "codal-1654401",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:58:14+03:30",
+   "fetched_at_utc": "2026-12-12T09:29:00Z",
+   "نماد": "ابنیه",
+   "نام شرکت": "ابنیه و ساختمان پدیده شاندیز",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654401,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=cPmX0Au9EF4e5jjAmnSBaA%3d%3d&rt=1&let=174&ct=0&ft=-1",
+   "symbols": [
+    "ابنیه"
+   ]
+  },
+  {
+   "id": "codal-1654490",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:54:29+03:30",
+   "fetched_at_utc": "2026-12-12T09:24:54Z",
+   "نماد": "پکرمان",
+   "نام شرکت": "گروه صنعتی بارز",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654490,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=5KRDAqcRog9v8Js5pZr4hg%3d%3d&rt=0&let=261&ct=0&ft=-1",
+   "symbols": [
+    "پکرمان"
+   ]
+  },
+  {
+   "id": "codal-1654629",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:52:42+03:30",
+   "fetched_at_utc": "2026-12-12T09:22:50Z",
+   "نماد": "ثقزوی",
+   "نام شرکت": "توسعه عمران و سازندگی ایرانیان نوآور",
+   "title": "شفاف سازی در خصوص شایعه، خبر یا گزارش منتشر شده",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654629,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQc5MGVqfulQQQaQQQbCOOObOOOsAsBVAAg%3d%3d&rt=1&let=128&ct=0&ft=-1",
+   "symbols": [
+    "ثقزوی"
+   ]
+  },
+  {
+   "id": "codal-1654578",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:52:39+03:30",
+   "fetched_at_utc": "2026-12-12T09:22:50Z",
+   "نماد": "اکسیر بازار",
+   "نام شرکت": "صندوق سرمایه گذاری اختصاصی بازارگردانی اکسیر سودا",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654578,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=K045XzQQQaQQQPQQQaQQQ7sfHMJQz1dhCQ%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "اکسیر بازار"
+   ]
+  },
+  {
+   "id": "codal-1654635",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:50:34+03:30",
+   "fetched_at_utc": "2026-12-12T09:20:50Z",
+   "نماد": "کمین",
+   "نام شرکت": "ثمین بیهق",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654635,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=2RrC9OAorOOObOOOpDCAYSqTJ3MA%3d%3d&rt=0&let=174&ct=0&ft=-1",
+   "symbols": [
+    "کمین"
+   ]
+  },
+  {
+   "id": "codal-1654628",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:47:33+03:30",
+   "fetched_at_utc": "2026-12-12T09:18:40Z",
+   "نماد": "نفت بازار",
+   "نام شرکت": "صندوق سرمایه گذاری اختصاصی بازارگردانی صبا گستر نفت و گاز تأمین",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654628,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=40l4zoonEuOC6DcMJWSdew%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "نفت بازار"
+   ]
+  },
+  {
+   "id": "codal-1654593",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:46:57+03:30",
+   "fetched_at_utc": "2026-12-12T09:18:40Z",
+   "نماد": "مهرگان بازار",
+   "نام شرکت": "صندوق سرمایه گذاری اختصاصی بازارگردانی مهرگان",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654593,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ZYdUAu8GXOOObOOOQQQaQQQP2PTtwMGDww%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "مهرگان بازار"
+   ]
+  },
+  {
+   "id": "codal-1654630",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:46:19+03:30",
+   "fetched_at_utc": "2026-12-12T09:16:40Z",
+   "نماد": "امید بازار",
+   "نام شرکت": "اختصاصی بازارگردانی امید ایرانیان",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۱۰/۰۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654630,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OvsIDDSFmPbiL7r6QQQaQQQAqiHw%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "امید بازار"
+   ]
+  },
+  {
+   "id": "codal-1629577",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:43:03+03:30",
+   "fetched_at_utc": "2026-12-12T09:14:39Z",
+   "نماد": "هلد پارسیان",
+   "نام شرکت": "گروه مالی پارسیان",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1629577,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=oOOObOOOwG4iqQQQaQQQJ2Giz4pZb74eRw%3d%3d&rt=2&let=6&ct=2&ft=-1",
+   "symbols": [
+    "هلد پارسیان"
+   ]
+  },
+  {
+   "id": "codal-1654615",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:42:48+03:30",
+   "fetched_at_utc": "2026-12-12T09:14:39Z",
+   "نماد": "داریک بازار",
+   "نام شرکت": "اختصاصی بازارگردانی میزان داریک",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654615,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=AVt7Hmfc5QQQaQQQ2L4FSUZGxhOOObOOOg%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "داریک بازار"
+   ]
+  },
+  {
+   "id": "codal-1654620",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:42:35+03:30",
+   "fetched_at_utc": "2026-12-12T09:14:39Z",
+   "نماد": "برلیان بازار",
+   "نام شرکت": "اختصاصی بازارگردانی برلیان",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654620,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Omgm9zLqyk2DT7JvyzUZRQ%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "برلیان بازار"
+   ]
+  },
+  {
+   "id": "codal-1654612",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:39:26+03:30",
+   "fetched_at_utc": "2026-12-12T09:10:32Z",
+   "نماد": "شاوان",
+   "نام شرکت": "پالایش نفت لاوان",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654612,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=RcQQQaQQQXUrYHgJuZbfOOObOOOneYRdow%3d%3d&rt=0&let=174&ct=0&ft=-1",
+   "symbols": [
+    "شاوان"
+   ]
+  },
+  {
+   "id": "codal-1654627",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:39:10+03:30",
+   "fetched_at_utc": "2026-12-12T09:10:32Z",
+   "نماد": "تابان",
+   "نام شرکت": "گروه پتروشیمی تابان فردا",
+   "title": "تغییر نشانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654627,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=078teGVJUQ2VLlWLSYnJmQ%3d%3d",
+   "symbols": [
+    "تابان"
+   ]
+  },
+  {
+   "id": "codal-1654622",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:35:52+03:30",
+   "fetched_at_utc": "2026-12-12T09:06:25Z",
+   "نماد": "غفارس",
+   "نام شرکت": "شیر پاستوریزه پگاه فارس",
+   "title": "درخواست تکمیل مشخصات سهامداران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654622,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=5d8QQQaQQQzZG9P1d6Nwzc6NhmhA%3d%3d",
+   "symbols": [
+    "غفارس"
+   ]
+  },
+  {
+   "id": "codal-1654619",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:32:15+03:30",
+   "fetched_at_utc": "2026-12-12T09:02:19Z",
+   "نماد": "آسا",
+   "نام شرکت": "صندوق سرمایه گذاری آرمان کارآفرین",
+   "title": "صورت وضعیت پورتفوی صندوق سرمایه گذاری دوره ۱ ماهه منتهی به ۱۴۰۵/۰۹/۱۴",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654619,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=LOOObOOOYBUnXkZ7JX0kthTffzzg%3d%3d",
+   "symbols": [
+    "آسا"
+   ]
+  },
+  {
+   "id": "codal-1651173",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:30:13+03:30",
+   "fetched_at_utc": "2026-12-12T09:00:19Z",
+   "نماد": "قپیرا",
+   "نام شرکت": "فرآورده های غذایی و قند پیرانشهر",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۳ ماهه منتهی به ۱۴۰۵/۰۷/۳۰ (حسابرسی نشده)(اصلاحیه)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1651173,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=wDPgUs8zN0UVz45iioBDVw%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "قپیرا"
+   ]
+  },
+  {
+   "id": "codal-1654099",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:28:26+03:30",
+   "fetched_at_utc": "2026-12-12T09:00:19Z",
+   "نماد": "قپیرا",
+   "نام شرکت": "فرآورده های غذایی و قند پیرانشهر",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654099,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QXUQQQaQQQlbmGSP4UIJlBz1O57g%3d%3d&rt=0&let=174&ct=0&ft=-1",
+   "symbols": [
+    "قپیرا"
+   ]
+  },
+  {
+   "id": "codal-1654543",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:25:57+03:30",
+   "fetched_at_utc": "2026-12-12T08:56:18Z",
+   "نماد": "دکوثر",
+   "نام شرکت": "داروسازی کوثر",
+   "title": "تصمیمات مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۹/۳۰",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654543,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=3XYUSMZY9oQ8WtVkG3vNWA%3d%3d&rt=0&let=22&ct=0&ft=-1",
+   "symbols": [
+    "دکوثر"
+   ]
+  },
+  {
+   "id": "codal-1654572",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:22:52+03:30",
+   "fetched_at_utc": "2026-12-12T08:56:18Z",
+   "نماد": "فسازه",
+   "نام شرکت": "تولیدی وصنعتی سازور سازه آذرستان",
+   "title": "تصمیمات مجمع عمومی عادی سالیانه دوره ۱۲ ماهه منتهی به ۱۴۰۳/۱۲/۳۰",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654572,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=G53VOOObOOO0LNwH9736Z5nj0Vog%3d%3d&rt=0&let=20&ct=0&ft=-1",
+   "symbols": [
+    "فسازه"
+   ]
+  },
+  {
+   "id": "codal-1654599",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:21:25+03:30",
+   "fetched_at_utc": "2026-12-12T08:51:51Z",
+   "نماد": "نوین",
+   "نام شرکت": "بیمه نوین",
+   "title": "آگهی دعوت از داوطلبین جهت عضویت در هیات مدیره",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654599,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=3K93cvmuogLPz8O5sDJbnQ%3d%3d",
+   "symbols": [
+    "نوین"
+   ]
+  },
+  {
+   "id": "codal-1654602",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:13:16+03:30",
+   "fetched_at_utc": "2026-12-12T08:43:27Z",
+   "نماد": "رفاه بازار",
+   "نام شرکت": "اختصاصی بازارگردانی کارگزاری رفاه کارگران",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654602,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OOObOOOYoucAAqLKD6LqPf91uWig%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "رفاه بازار"
+   ]
+  },
+  {
+   "id": "codal-1646695",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:12:45+03:30",
+   "fetched_at_utc": "2026-12-12T08:43:27Z",
+   "نماد": "تاپیکو",
+   "نام شرکت": "سرمایه گذاری نفت و گاز و پتروشیمی تامین",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۸/۳۰ (حسابرسی نشده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1646695,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=47RZzChfpIxuPU2ChGv81g%3d%3d&rt=2&let=6&ct=0&ft=-1",
+   "symbols": [
+    "تاپیکو"
+   ]
+  },
+  {
+   "id": "codal-1654590",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:07:14+03:30",
+   "fetched_at_utc": "2026-12-12T08:37:21Z",
+   "نماد": "دریا",
+   "نام شرکت": "دریای آبی فیروزه",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654590,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=i7JMOjTdghgsHOxh1R39VA%3d%3d&rt=2&let=121&ct=5&ft=4",
+   "symbols": [
+    "دریا"
+   ]
+  },
+  {
+   "id": "codal-1654554",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:05:56+03:30",
+   "fetched_at_utc": "2026-12-12T08:37:21Z",
+   "نماد": "لپیام",
+   "نام شرکت": "گسترش صنایع پیام",
+   "title": "گزارش فعالیت ماهانه دوره ۱ ماهه منتهی به ۱۴۰۵/۰۷/۳۰(اصلاحیه)",
+   "نوع": "گزارش فعالیت ماهانه",
+   "شمارهٔ پیگیری": 1654554,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=o64vtNXkQQQaQQQCsw0BGw3fKr7Q%3d%3d&rt=2&let=8&ct=0&ft=-1",
+   "symbols": [
+    "لپیام"
+   ]
+  },
+  {
+   "id": "codal-1648168",
+   "source": "کدال",
+   "published_at": "2026-12-12T12:01:43+03:30",
+   "fetched_at_utc": "2026-12-12T08:33:13Z",
+   "نماد": "بانکدار",
+   "نام شرکت": "بخشی صنایع اعتبار",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1648168,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=6Tw28RfHAsfAujXhgWTXzw%3d%3d&rt=2&let=122&ct=5&ft=4",
+   "symbols": [
+    "بانکدار"
+   ]
+  },
+  {
+   "id": "codal-1654575",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:56:50+03:30",
+   "fetched_at_utc": "2026-12-12T08:27:06Z",
+   "نماد": "زمرد کوروش",
+   "نام شرکت": "زمرد کوروش",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654575,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=o68xmlGxlN18VdRUOOObOOOu0DbA%3d%3d&rt=2&let=122&ct=5&ft=4",
+   "symbols": [
+    "زمرد کوروش"
+   ]
+  },
+  {
+   "id": "codal-1654502",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:51:59+03:30",
+   "fetched_at_utc": "2026-12-12T08:23:00Z",
+   "نماد": "نوین",
+   "نام شرکت": "بیمه نوین",
+   "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654502,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=4ZRfHcc1IjtuvbXeszxR2g%3d%3d&rt=6&let=18&ct=0&ft=-1",
+   "symbols": [
+    "نوین"
+   ]
+  },
+  {
+   "id": "codal-1654546",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:44:05+03:30",
+   "fetched_at_utc": "2026-12-12T08:14:56Z",
+   "نماد": "سیب",
+   "نام شرکت": "جسورانه سیب",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654546,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=RSqgAEpYB7Sb7x4XfXgKKQ%3d%3d&rt=2&let=122&ct=5&ft=6",
+   "symbols": [
+    "سیب"
+   ]
+  },
+  {
+   "id": "codal-1621332",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:39:38+03:30",
+   "fetched_at_utc": "2026-12-12T08:10:47Z",
+   "نماد": "ورنا",
+   "نام شرکت": "سرمایه گذاری گروه صنعتی رنا",
+   "title": "صورتهای مالی تلفیقی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1621332,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=HCiQgueNP7d0zE3cjCQWRg%3d%3d&rt=2&let=6&ct=0&ft=-1",
+   "symbols": [
+    "ورنا"
+   ]
+  },
+  {
+   "id": "codal-1654531",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:31:28+03:30",
+   "fetched_at_utc": "2026-12-12T08:02:37Z",
+   "نماد": "وپاسار",
+   "نام شرکت": "بانک پاسارگاد",
+   "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654531,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=T2OOObOOO5cRLfHMSwQNCP6Ae43w%3d%3d&rt=3&let=11&ct=0&ft=-1",
+   "symbols": [
+    "وپاسار"
+   ]
+  },
+  {
+   "id": "codal-1654148",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:25:43+03:30",
+   "fetched_at_utc": "2026-12-12T07:56:33Z",
+   "نماد": "میدکو",
+   "نام شرکت": "مادر تخصصی توسعه معادن و صنایع معدنی خاورمیانه",
+   "title": "اعطای فرصت به ناشر جهت رعایت دستورالعمل پذیرش اوراق بهادار",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654148,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=udc7cgugMupifnaIQQQaQQQiRlOw%3d%3d&rt=2&let=132&ct=0&ft=-1",
+   "symbols": [
+    "میدکو"
+   ]
+  },
+  {
+   "id": "codal-1654252",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:25:48+03:30",
+   "fetched_at_utc": "2026-12-12T07:56:33Z",
+   "نماد": "دالبر",
+   "نام شرکت": "البرز دارو",
+   "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۹/۳۰(حضوری و الکترونیکی)",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654252,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=nHieyl9XdK26GSSVwipLig%3d%3d&rt=0&let=18&ct=0&ft=-1",
+   "symbols": [
+    "دالبر"
+   ]
+  },
+  {
+   "id": "codal-1654519",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:23:36+03:30",
+   "fetched_at_utc": "2026-12-12T07:54:33Z",
+   "نماد": "اعتبار سهام",
+   "نام شرکت": "اعتبار سهام ایرانیان",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654519,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=JUTdEdBSsciqLq5qCJZS0Q%3d%3d&rt=2&let=122&ct=5&ft=4",
+   "symbols": [
+    "اعتبار سهام"
+   ]
+  },
+  {
+   "id": "codal-1654498",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:22:29+03:30",
+   "fetched_at_utc": "2026-12-12T07:54:33Z",
+   "نماد": "مهرگان",
+   "نام شرکت": "گروه مالی مهرگان تامین پارس",
+   "title": "اعطای فرصت به ناشر جهت رعایت دستورالعمل پذیرش اوراق بهادار",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654498,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=9Wf5UVv39ZiTK66gYTm1HQ%3d%3d&rt=2&let=132&ct=0&ft=-1",
+   "symbols": [
+    "مهرگان"
+   ]
+  },
+  {
+   "id": "codal-1654511",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:12:52+03:30",
+   "fetched_at_utc": "2026-12-12T07:44:18Z",
+   "نماد": "ممسنی",
+   "نام شرکت": "پتروشیمی ممسنی",
+   "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - آگهی فراخوان عمومی ارزیابی کیفی متقاضیان- گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654511,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=9AgFdoq62w84BrSTOOObOOOQQQaQQQMDRQ%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "ممسنی"
+   ]
+  },
+  {
+   "id": "codal-1654489",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:10:08+03:30",
+   "fetched_at_utc": "2026-12-12T07:40:11Z",
+   "نماد": "خاور",
+   "نام شرکت": "ایران خودرو دیزل",
+   "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - وصول مطالبات از شهرداری تهران- گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹(اصلاحیه)",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654489,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=vcsQQQQaQQQVvPUSnPN8b5D3XWJg%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "خاور"
+   ]
+  },
+  {
+   "id": "codal-1654458",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:09:36+03:30",
+   "fetched_at_utc": "2026-12-12T07:40:11Z",
+   "نماد": "پدرخش",
+   "نام شرکت": "تولیدی و صنعتی درخشان تهران",
+   "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654458,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQ7E6cA0UTjj98bYMwu549Q%3d%3d&rt=0&let=18&ct=0&ft=-1",
+   "symbols": [
+    "پدرخش"
+   ]
+  },
+  {
+   "id": "codal-1654438",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:08:43+03:30",
+   "fetched_at_utc": "2026-12-12T07:40:11Z",
+   "نماد": "پدرخش",
+   "نام شرکت": "تولیدی و صنعتی درخشان تهران",
+   "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654438,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=aifphMEXcoYRzUlxsQYR3w%3d%3d&rt=0&let=17&ct=0&ft=-1",
+   "symbols": [
+    "پدرخش"
+   ]
+  },
+  {
+   "id": "codal-1654526",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:07:01+03:30",
+   "fetched_at_utc": "2026-12-12T07:38:10Z",
+   "نماد": "آسمان بازار",
+   "نام شرکت": "اختصاصی بازارگردانی آسمان زاگرس",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۲",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654526,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=qDr7fIZQQQaQQQxAyP0M5aWGZ7sg%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "آسمان بازار"
+   ]
+  },
+  {
+   "id": "codal-1654462",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:06:50+03:30",
+   "fetched_at_utc": "2026-12-12T07:38:10Z",
+   "نماد": "فماک",
+   "نام شرکت": "ماداکتو استیل کرد",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654462,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=posX03iyjs3s7jUEguo0Aw%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "فماک"
+   ]
+  },
+  {
+   "id": "codal-1654464",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:06:45+03:30",
+   "fetched_at_utc": "2026-12-12T07:38:10Z",
+   "نماد": "فصبا",
+   "نام شرکت": "صبا فولاد خلیج فارس",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654464,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=WEQQQaQQQ011RMzPwWhL4NmGPBfw%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "فصبا"
+   ]
+  },
+  {
+   "id": "codal-1654518",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:01:01+03:30",
+   "fetched_at_utc": "2026-12-12T07:32:01Z",
+   "نماد": "خنصیر",
+   "نام شرکت": "مهندسی نصیر ماشین",
+   "title": "اطلاعات حاصل از برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654518,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ife0yKvdnYYWRbcfcFe5hA%3d%3d&rt=0&let=148&ct=0&ft=-1",
+   "symbols": [
+    "خنصیر"
+   ]
+  },
+  {
+   "id": "codal-1654520",
+   "source": "کدال",
+   "published_at": "2026-12-12T11:00:43+03:30",
+   "fetched_at_utc": "2026-12-12T07:32:01Z",
+   "نماد": "بها بازار",
+   "نام شرکت": "اختصاصی بازارگردانی امید آتا",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654520,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=HYUliIwS9PcmQQQaQQQQQQaQQQ3ZRrOOObOOOykw%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "بها بازار"
+   ]
+  },
+  {
+   "id": "codal-1654503",
+   "source": "کدال",
+   "published_at": "2026-12-12T10:49:18+03:30",
+   "fetched_at_utc": "2026-12-12T07:19:51Z",
+   "نماد": "مرقام",
+   "نام شرکت": "ایران ارقام",
+   "title": "اظهارنظر حسابرس و بازرس قانونی نسبت به گزارش توجیهی هیئت مدیره در خصوص افزایش سرمایه(اصلاحیه)",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1654503,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=UB1ZS0MK0mRZOOObOOOhOOObOOOl1TOOObOOORBg%3d%3d&rt=5&let=56&ct=0&ft=-1",
+   "symbols": [
+    "مرقام"
+   ]
+  },
+  {
+   "id": "codal-1654467",
+   "source": "کدال",
+   "published_at": "2026-12-12T10:33:30+03:30",
+   "fetched_at_utc": "2026-12-12T07:03:38Z",
+   "نماد": "فسازه",
+   "نام شرکت": "تولیدی وصنعتی سازور سازه آذرستان",
+   "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره ۱۲ ماهه منتهی به ۱۴۰۳/۱۲/۳۰(اصلاحیه)",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654467,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=gxsHuI4ZGpXjJL09CMVLpQ%3d%3d&rt=0&let=16&ct=0&ft=-1",
+   "symbols": [
+    "فسازه"
+   ]
+  },
+  {
+   "id": "codal-1654153",
+   "source": "کدال",
+   "published_at": "2026-12-12T10:21:59+03:30",
+   "fetched_at_utc": "2026-12-12T06:53:19Z",
+   "نماد": "ساراب",
+   "نام شرکت": "سیمان داراب",
+   "title": "اعطای فرصت به ناشر جهت رعایت دستورالعمل پذیرش اوراق بهادار",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654153,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=wOOObOOOD4jG0pk97zMnMkZ7yNyw%3d%3d&rt=0&let=132&ct=0&ft=-1",
+   "symbols": [
+    "ساراب"
+   ]
+  },
+  {
+   "id": "codal-1589062",
+   "source": "کدال",
+   "published_at": "2026-12-12T10:21:16+03:30",
+   "fetched_at_utc": "2026-12-12T06:53:19Z",
+   "نماد": "جمکو",
+   "نام شرکت": "صنایع ماشینهای الکتریکی جوین",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۱/۰۹/۳۰ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1589062,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=fN8g6vcSTPOSvpFs9Vi4LQ%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "جمکو"
+   ]
+  },
+  {
+   "id": "codal-1654485",
+   "source": "کدال",
+   "published_at": "2026-12-12T10:17:51+03:30",
+   "fetched_at_utc": "2026-12-12T06:49:12Z",
+   "نماد": "زریران",
+   "نام شرکت": "مبتنی بر کالای داریوش",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۳",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654485,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=dx9x4vYMekUxJqnQQQaQQQ6rFw4w%3d%3d&rt=2&let=121&ct=5&ft=8",
+   "symbols": [
+    "زریران"
+   ]
+  },
+  {
+   "id": "codal-1654472",
+   "source": "کدال",
+   "published_at": "2026-12-12T10:09:22+03:30",
+   "fetched_at_utc": "2026-12-12T06:40:58Z",
+   "نماد": "آرمان اندیش بازار",
+   "نام شرکت": "صندوق اختصاصی بازارگردانی آرمان اندیش",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۲",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654472,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TgsPBI9AvJxfsThQQQaQQQV78hMg%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "آرمان اندیش بازار"
+   ]
+  },
+  {
+   "id": "codal-1654355",
+   "source": "کدال",
+   "published_at": "2026-12-12T10:06:53+03:30",
+   "fetched_at_utc": "2026-12-12T06:36:57Z",
+   "نماد": "جوین",
+   "نام شرکت": "کشت و صنعت جوین",
+   "title": "آگهی ثبت تصمیمات مجمع عادی سالیانه دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۴/۳۱(اصلاحیه)",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654355,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=Z1HfwvaIHFEwvFW3dqH65Q%3d%3d",
+   "symbols": [
+    "جوین"
+   ]
+  },
+  {
+   "id": "codal-1654397",
+   "source": "کدال",
+   "published_at": "2026-12-12T10:06:35+03:30",
+   "fetched_at_utc": "2026-12-12T06:36:57Z",
+   "نماد": "گلبهار",
+   "نام شرکت": "صنایع بسته بندی ارمغان گلبهار",
+   "title": "تصمیمات مجمع عمومی عادی به طور فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654397,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ZyWACIKnQSPWWoigQa3EkQ%3d%3d&rt=0&let=21&ct=0&ft=-1",
+   "symbols": [
+    "گلبهار"
+   ]
+  },
+  {
+   "id": "codal-1654479",
+   "source": "کدال",
+   "published_at": "2026-12-12T10:03:59+03:30",
+   "fetched_at_utc": "2026-12-12T06:34:53Z",
+   "نماد": "زماهان",
+   "نام شرکت": "مجتمع تولید گوشت مرغ ماهان",
+   "title": "توقف نماد معاملاتی ناشر به استناد ماده ۱۶ مکرر / ۱۲ مکرر دستورالعمل اجرایی نحوه انجام معاملات",
+   "نوع": "توقف نماد",
+   "شمارهٔ پیگیری": 1654479,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=GQPRaGXz1BKtYXOOObOOOEiKFMPA%3d%3d&rt=8&let=136&ct=0&ft=-1",
+   "symbols": [
+    "زماهان"
+   ]
+  },
+  {
+   "id": "codal-1654424",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:59:23+03:30",
+   "fetched_at_utc": "2026-12-12T06:30:47Z",
+   "نماد": "ریشمک",
+   "نام شرکت": "تولید و صادرات ریشمک",
+   "title": "خلاصه تصمیمات مجمع عمومی عادی به طور فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۹/۳۰(اصلاحیه)",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654424,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Yhlp0rUh6bOMGytMBNCfjA%3d%3d&rt=0&let=2121&ct=0&ft=-1",
+   "symbols": [
+    "ریشمک"
+   ]
+  },
+  {
+   "id": "codal-1653948",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:57:48+03:30",
+   "fetched_at_utc": "2026-12-12T06:28:47Z",
+   "نماد": "شراز",
+   "نام شرکت": "پالایش نفت شیراز",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1653948,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TpB8oDBs02ZMzgNYNX1YeA%3d%3d&rt=0&let=174&ct=0&ft=-1",
+   "symbols": [
+    "شراز"
+   ]
+  },
+  {
+   "id": "codal-1654469",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:51:09+03:30",
+   "fetched_at_utc": "2026-12-12T06:22:41Z",
+   "نماد": "کوروش بازار",
+   "نام شرکت": "اختصاصی بازارگردانی توازن کوروش",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری(اصلاحیه)",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654469,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=xDQQQaQQQ1fZOOObOOOtBIiTvN9YH5QQQaQQQlNA%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "کوروش بازار"
+   ]
+  },
+  {
+   "id": "codal-1654439",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:45:35+03:30",
+   "fetched_at_utc": "2026-12-12T06:20:36Z",
+   "نماد": "بزندگی",
+   "نام شرکت": "بیمه زندگی آگاه",
+   "title": "مهلت استفاده از حق تقدم خرید سهام",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654439,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=E2gHctdGVMntNQD9AJZyOQ%3d%3d&rt=6&let=25&ct=0&ft=-1",
+   "symbols": [
+    "بزندگی"
+   ]
+  },
+  {
+   "id": "codal-1654388",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:38:02+03:30",
+   "fetched_at_utc": "2026-12-12T06:08:20Z",
+   "نماد": "خاور",
+   "نام شرکت": "ایران خودرو دیزل",
+   "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - وصول مطالبات از شهرداری تهران- گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹(اصلاحیه)",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654388,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=nJTQ1YOOObOOOExuUo95QQQaQQQouzEpBg%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "خاور"
+   ]
+  },
+  {
+   "id": "codal-1654437",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:35:48+03:30",
+   "fetched_at_utc": "2026-12-12T06:06:20Z",
+   "نماد": "خاور",
+   "نام شرکت": "ایران خودرو دیزل",
+   "title": "تعلیق نماد معاملاتی ناشر به استناد ماده ۱۹ مکرر ۱/ ۱۲ مکرر ۴ دستورالعمل اجرایی نحوه انجام معاملات",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654437,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=WS6SPaYIbMt0McRH5Wwaxg%3d%3d&rt=0&let=141&ct=0&ft=-1",
+   "symbols": [
+    "خاور"
+   ]
+  },
+  {
+   "id": "codal-1654450",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:34:42+03:30",
+   "fetched_at_utc": "2026-12-12T06:06:20Z",
+   "نماد": "اندیشه زرین بازار",
+   "نام شرکت": "اختصاصی بازگردانی اندیشه زرین پاسارگاد",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654450,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=iS04eFI8ZyzbA01a1K7kqA%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "اندیشه زرین بازار"
+   ]
+  },
+  {
+   "id": "codal-1654429",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:31:31+03:30",
+   "fetched_at_utc": "2026-12-12T06:02:16Z",
+   "نماد": "کاوه",
+   "نام شرکت": "فولاد کاوه جنوب کیش",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654429,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=p5hqT2nS6vp0R78720L6Gw%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "کاوه"
+   ]
+  },
+  {
+   "id": "codal-1654428",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:29:52+03:30",
+   "fetched_at_utc": "2026-12-12T06:00:12Z",
+   "نماد": "ونیرو",
+   "نام شرکت": "سرمایه گذاری نیرو",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654428,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=7el0APccYciDt3eTKxra1Q%3d%3d&rt=2&let=150&ct=0&ft=-1",
+   "symbols": [
+    "ونیرو"
+   ]
+  },
+  {
+   "id": "codal-1654427",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:28:33+03:30",
+   "fetched_at_utc": "2026-12-12T06:00:12Z",
+   "نماد": "ونیکی",
+   "نام شرکت": "سرمایه گذاری ملی ایران",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654427,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=pd5iOOObOOO5Z6TOOObOOOVBaqHyGqt0Mg%3d%3d&rt=2&let=150&ct=0&ft=-1",
+   "symbols": [
+    "ونیکی"
+   ]
+  },
+  {
+   "id": "codal-1654425",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:26:28+03:30",
+   "fetched_at_utc": "2026-12-12T05:58:11Z",
+   "نماد": "کگل",
+   "نام شرکت": "معدنی و صنعتی گل گهر",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654425,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=MRxiXDLblEDqJ3Ta4ytY5A%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "کگل"
+   ]
+  },
+  {
+   "id": "codal-1654284",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:26:08+03:30",
+   "fetched_at_utc": "2026-12-12T05:56:09Z",
+   "نماد": "چنوپا",
+   "نام شرکت": "نئوپان 22 بهمن",
+   "title": "افشای اطلاعات بااهمیت - (تغییرات در ترکیب تولید / فروش محصولات - گروه ب) منتهی به سال مالی ۱۴۰۶/۰۶/۳۱(اصلاحیه)",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654284,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=459OOObOOOforHniaGIP0QQQaQQQlpIzuw%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "چنوپا"
+   ]
+  },
+  {
+   "id": "codal-1654423",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:23:42+03:30",
+   "fetched_at_utc": "2026-12-12T05:54:04Z",
+   "نماد": "سغرب",
+   "نام شرکت": "صنایع سیمان غرب",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654423,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=i7g2WeNnwq8EyGQDKwHS2A%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "سغرب"
+   ]
+  },
+  {
+   "id": "codal-1630207",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:22:41+03:30",
+   "fetched_at_utc": "2026-12-12T05:54:04Z",
+   "نماد": "کباده",
+   "نام شرکت": "تهیه و تولید خاک نسوز استقلال آباده",
+   "title": "مدارک و مستندات درخواست افزایش سرمایه",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1630207,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=VgCOLDeWL52KPOOObOOOP3jqhUEA%3d%3d&rt=0&let=45&ct=0&ft=-1",
+   "symbols": [
+    "کباده"
+   ]
+  },
+  {
+   "id": "codal-1654421",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:21:23+03:30",
+   "fetched_at_utc": "2026-12-12T05:52:04Z",
+   "نماد": "مارون",
+   "نام شرکت": "پتروشیمی مارون",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654421,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=klJEehynHiW5gSJ1L8qcIA%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "مارون"
+   ]
+  },
+  {
+   "id": "codal-1654420",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:21:03+03:30",
+   "fetched_at_utc": "2026-12-12T05:52:04Z",
+   "نماد": "دماوند",
+   "نام شرکت": "تولید نیروی برق دماوند",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654420,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=cqmxqOY6GB6V6TsY21uPNA%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "دماوند"
+   ]
+  },
+  {
+   "id": "codal-1654419",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:20:42+03:30",
+   "fetched_at_utc": "2026-12-12T05:52:04Z",
+   "نماد": "شصدف",
+   "نام شرکت": "صنعتی دوده فام",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654419,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TvAtdksqAPQQQaQQQyqcY0yeEZEw%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "شصدف"
+   ]
+  },
+  {
+   "id": "codal-1654417",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:20:03+03:30",
+   "fetched_at_utc": "2026-12-12T05:52:04Z",
+   "نماد": "شگویا",
+   "نام شرکت": "پتروشیمی تندگویان",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654417,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=gLtdQQQaQQQhjw6l0HRzxea2G3nA%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "شگویا"
+   ]
+  },
+  {
+   "id": "codal-1654415",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:19:34+03:30",
+   "fetched_at_utc": "2026-12-12T05:49:57Z",
+   "نماد": "کزغال",
+   "نام شرکت": "زغال سنگ پروده طبس",
+   "title": "ضرورت برگزاری کنفرانس اطلاع رسانی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654415,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=mElL6NcAE1DWAT0DHapkJQ%3d%3d&rt=0&let=150&ct=0&ft=-1",
+   "symbols": [
+    "کزغال"
+   ]
+  },
+  {
+   "id": "codal-1654408",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:12:55+03:30",
+   "fetched_at_utc": "2026-12-12T05:43:53Z",
+   "نماد": "سدبیر",
+   "نام شرکت": "سرمایه گذاری تدبیر گران فارس و خوزستان",
+   "title": "افشای اطلاعات بااهمیت - (تغییر در مفاد هر نوع اطلاعیه بااهمیتی که قبلاً منتشر شده است - گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹(اصلاحیه)",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654408,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=2QOOObOOOyLaffXa3jIkIJqdbNMQ%3d%3d&rt=2&let=11&ct=0&ft=-1",
+   "symbols": [
+    "سدبیر"
+   ]
+  },
+  {
+   "id": "codal-1654411",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:09:06+03:30",
+   "fetched_at_utc": "2026-12-12T05:39:43Z",
+   "نماد": "کفرآور",
+   "نام شرکت": "فرآورده های سیمان شرق",
+   "title": "افشای اطلاعات بااهمیت - (برگزاری مناقصه - گروه ب) منتهی به سال مالی ۱۴۰۶/۰۵/۳۱",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654411,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=dywJQkrqGdra2KSLyxJipw%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "کفرآور"
+   ]
+  },
+  {
+   "id": "codal-1654404",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:07:35+03:30",
+   "fetched_at_utc": "2026-12-12T05:37:43Z",
+   "نماد": "غمارگ",
+   "نام شرکت": "مارگارین",
+   "title": "گزارش فعالیت ماهانه دوره ۱ ماهه منتهی به ۱۴۰۵/۰۸/۳۰(اصلاحیه)",
+   "نوع": "گزارش فعالیت ماهانه",
+   "شمارهٔ پیگیری": 1654404,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=krybjzeQQQaQQQtvy4NTOOObOOOmRI70zg%3d%3d&rt=0&let=58&ct=0&ft=-1",
+   "symbols": [
+    "غمارگ"
+   ]
+  },
+  {
+   "id": "codal-1654413",
+   "source": "کدال",
+   "published_at": "2026-12-12T09:01:06+03:30",
+   "fetched_at_utc": "2026-12-12T05:31:35Z",
+   "نماد": "کروی",
+   "نام شرکت": "توسعه معادن روی ایران",
+   "title": "زمانبندی پرداخت سود دوره ۱۲ ماهه منتهی به ۱۴۰۴/۱۲/۲۹",
+   "نوع": "سود",
+   "شمارهٔ پیگیری": 1654413,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=baSOOObOOO70hDDIaxY7Zg7wxXkg%3d%3d",
+   "symbols": [
+    "کروی"
+   ]
+  },
+  {
+   "id": "codal-1654140",
+   "source": "کدال",
+   "published_at": "2026-12-12T08:50:34+03:30",
+   "fetched_at_utc": "2026-12-12T05:21:32Z",
+   "نماد": "شرنگی",
+   "نام شرکت": "صنعتی و شیمیایی رنگین",
+   "title": "شفاف سازی در خصوص نوسان قیمت سهام",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654140,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=aLf3Lp22uXrpoGoa7ZLjmw%3d%3d&rt=0&let=147&ct=0&ft=-1",
+   "symbols": [
+    "شرنگی"
+   ]
+  },
+  {
+   "id": "codal-1654389",
+   "source": "کدال",
+   "published_at": "2026-12-12T08:48:27+03:30",
+   "fetched_at_utc": "2026-12-12T05:19:20Z",
+   "نماد": "خودکفا",
+   "نام شرکت": "اقتصادی و خودکفائی آزادگان",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654389,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=sSQQQaQQQWNRvgGeIabWQiz23zQQ%3d%3d&rt=2&let=174&ct=0&ft=-1",
+   "symbols": [
+    "خودکفا"
+   ]
+  },
+  {
+   "id": "codal-1654137",
+   "source": "کدال",
+   "published_at": "2026-12-12T08:47:04+03:30",
+   "fetched_at_utc": "2026-12-12T05:17:20Z",
+   "نماد": "پیمان",
+   "نام شرکت": "پیمان غرب",
+   "title": "افشای اطلاعات بااهمیت - (نتایج شرکت در مناقصه - گروه الف) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹(اصلاحیه)",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654137,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=vo9fReZN13ltPSc3TLcbjw%3d%3d&rt=5&let=11&ct=0&ft=-1",
+   "symbols": [
+    "پیمان"
+   ]
+  },
+  {
+   "id": "codal-1632969",
+   "source": "کدال",
+   "published_at": "2026-12-12T08:33:05+03:30",
+   "fetched_at_utc": "2026-12-12T05:05:20Z",
+   "نماد": "فسازه",
+   "نام شرکت": "تولیدی وصنعتی سازور سازه آذرستان",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۴/۱۲/۲۹ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1632969,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=bKzXgsEuM8N0ePmXlXhTVw%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "فسازه"
+   ]
+  },
+  {
+   "id": "codal-1622654",
+   "source": "کدال",
+   "published_at": "2026-12-12T08:20:11+03:30",
+   "fetched_at_utc": "2026-12-12T04:52:48Z",
+   "نماد": "خزر",
+   "نام شرکت": "فنرسازی زر",
+   "title": "مدارک و مستندات درخواست افزایش سرمایه",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1622654,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=mmBOeqmOOObOOOQQQaQQQKfMwOOObOOOupsRlhmQ%3d%3d&rt=0&let=45&ct=0&ft=-1",
+   "symbols": [
+    "خزر"
+   ]
+  },
+  {
+   "id": "codal-1628517",
+   "source": "کدال",
+   "published_at": "2026-12-12T08:19:26+03:30",
+   "fetched_at_utc": "2026-12-12T04:50:47Z",
+   "نماد": "دسبحان",
+   "نام شرکت": "سبحان دارو",
+   "title": "مدارک و مستندات درخواست افزایش سرمایه",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1628517,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=x6loaJzR5FoOOObOOO0hjOWxk77A%3d%3d&rt=0&let=45&ct=0&ft=-1",
+   "symbols": [
+    "دسبحان"
+   ]
+  },
+  {
+   "id": "codal-1633307",
+   "source": "کدال",
+   "published_at": "2026-12-12T08:19:59+03:30",
+   "fetched_at_utc": "2026-12-12T04:50:47Z",
+   "نماد": "فولای",
+   "نام شرکت": "صنایع فولاد آلیاژی یزد",
+   "title": "مدارک و مستندات درخواست افزایش سرمایه",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1633307,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=eJMAAy46hGviWC1tNr8pdA%3d%3d&rt=0&let=45&ct=0&ft=-1",
+   "symbols": [
+    "فولای"
+   ]
+  },
+  {
+   "id": "codal-1608297",
+   "source": "کدال",
+   "published_at": "2026-12-12T08:19:09+03:30",
+   "fetched_at_utc": "2026-12-12T04:50:47Z",
+   "نماد": "ولقمان",
+   "نام شرکت": "گروه سرمایه گذاری لقمان",
+   "title": "مدارک و مستندات درخواست افزایش سرمایه",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1608297,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=wFFb6UzxkfIAAOOObOOOzvskl17A%3d%3d&rt=2&let=45&ct=0&ft=-1",
+   "symbols": [
+    "ولقمان"
+   ]
+  },
+  {
+   "id": "codal-1612040",
+   "source": "کدال",
+   "published_at": "2026-12-12T08:19:00+03:30",
+   "fetched_at_utc": "2026-12-12T04:50:47Z",
+   "نماد": "بکابل",
+   "نام شرکت": "سیم و کابل ابهر",
+   "title": "مدارک و مستندات درخواست افزایش سرمایه",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1612040,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=gaTZW4IrL2zevLSXTJdneQ%3d%3d&rt=0&let=45&ct=0&ft=-1",
+   "symbols": [
+    "بکابل"
+   ]
+  },
+  {
+   "id": "codal-1654385",
+   "source": "کدال",
+   "published_at": "2026-12-11T20:00:29+03:30",
+   "fetched_at_utc": "2026-12-11T16:44:19Z",
+   "نماد": "لکما",
+   "نام شرکت": "کارخانجات مخابراتی ایران",
+   "title": "تصمیمات مجمع عمومی عادی به طور فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۴/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654385,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=0Vs31q9n6N4uTsjckjubSg%3d%3d&rt=0&let=21&ct=0&ft=-1",
+   "symbols": [
+    "لکما"
+   ]
+  },
+  {
+   "id": "codal-1637956",
+   "source": "کدال",
+   "published_at": "2026-12-11T16:43:55+03:30",
+   "fetched_at_utc": "2026-12-11T13:26:34Z",
+   "نماد": "بوعلی",
+   "نام شرکت": "پتروشیمی بوعلی سینا",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1637956,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=BzMtQWKECu3UP7koZrN10Q%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "بوعلی"
+   ]
+  },
+  {
+   "id": "codal-1654322",
+   "source": "کدال",
+   "published_at": "2026-12-10T23:08:43+03:30",
+   "fetched_at_utc": "2026-12-10T19:47:38Z",
+   "نماد": "قرن",
+   "نام شرکت": "پدیده شیمی قرن",
+   "title": "اطلاعات و صورتهای مالی میاندورهای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654322,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=KIM4DyCOrAdK0opZKOOObOOOrc9g%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "قرن"
+   ]
+  },
+  {
+   "id": "codal-1637103",
+   "source": "کدال",
+   "published_at": "2026-12-10T21:48:08+03:30",
+   "fetched_at_utc": "2026-12-10T18:31:31Z",
+   "نماد": "قرن",
+   "نام شرکت": "پدیده شیمی قرن",
+   "title": "اطلاعات و صورتهای مالی میاندورهای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی نشده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1637103,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=yL0KdrMp0LfGLGcJ8O1eNQ%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "قرن"
+   ]
+  },
+  {
+   "id": "codal-1641711",
+   "source": "کدال",
+   "published_at": "2026-12-10T20:10:52+03:30",
+   "fetched_at_utc": "2026-12-10T16:45:05Z",
+   "نماد": "قلرست",
+   "نام شرکت": "قند لرستان",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۳ ماهه منتهی به ۱۴۰۵/۰۷/۳۰ (حسابرسی نشده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1641711,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=MAIJe9CixInG57DisHTOOObOOO9Q%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "قلرست"
+   ]
+  },
+  {
+   "id": "codal-1653611",
+   "source": "کدال",
+   "published_at": "2026-12-10T19:35:34+03:30",
+   "fetched_at_utc": "2026-12-10T16:14:46Z",
+   "نماد": "شیراز",
+   "نام شرکت": "پتروشیمی شیراز",
+   "title": "پیشنهاد هیئت مدیره به مجمع عمومی فوق العاده در خصوص افزایش سرمایه",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1653611,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=YrxQQQaQQQ3qi1uLDQT8OZpkotoA%3d%3d&rt=0&let=55&ct=0&ft=-1",
+   "symbols": [
+    "شیراز"
+   ]
+  },
+  {
+   "id": "codal-1654346",
+   "source": "کدال",
+   "published_at": "2026-12-10T18:21:02+03:30",
+   "fetched_at_utc": "2026-12-10T14:59:08Z",
+   "نماد": "غشهد",
+   "نام شرکت": "شهد ایران",
+   "title": "تصمیمات مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654346,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OSF88B9yCvs5YqqTOG2M8Q%3d%3d&rt=0&let=22&ct=0&ft=-1",
+   "symbols": [
+    "غشهد"
+   ]
+  },
+  {
+   "id": "codal-1654351",
+   "source": "کدال",
+   "published_at": "2026-12-10T17:18:56+03:30",
+   "fetched_at_utc": "2026-12-10T13:49:44Z",
+   "نماد": "فرود",
+   "نام شرکت": "فولاد شاهرود",
+   "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - احتراما بدینوسیله به استحضار می رساند ، پیرو نامه- گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654351,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=KOOObOOO2xlBjgW46U3xcFOERufg%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "فرود"
+   ]
+  },
+  {
+   "id": "codal-1654357",
+   "source": "کدال",
+   "published_at": "2026-12-10T17:04:49+03:30",
+   "fetched_at_utc": "2026-12-10T13:35:35Z",
+   "نماد": "اوان",
+   "نام شرکت": "مبین وان کیش",
+   "title": "افشای اطلاعات بااهمیت - (عدم حصول نتیجه از برگزاری مزایده - گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654357,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=tikPzv3Y0jJoT7zLDXZQ7g%3d%3d&rt=5&let=11&ct=0&ft=-1",
+   "symbols": [
+    "اوان"
+   ]
+  },
+  {
+   "id": "codal-1654062",
+   "source": "کدال",
+   "published_at": "2026-12-10T15:56:04+03:30",
+   "fetched_at_utc": "2026-12-10T12:26:25Z",
+   "نماد": "مرقام",
+   "نام شرکت": "ایران ارقام",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654062,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=riGGMfLWIL59mGXFWvfcjQ%3d%3d&rt=5&let=6&ct=0&ft=-1",
+   "symbols": [
+    "مرقام"
+   ]
+  },
+  {
+   "id": "codal-1654283",
+   "source": "کدال",
+   "published_at": "2026-12-10T15:20:57+03:30",
+   "fetched_at_utc": "2026-12-10T11:51:49Z",
+   "نماد": "ومپنا",
+   "نام شرکت": "گروه مدیریت نیروگاهی ایرانیان مپنا",
+   "title": "معرفی /تغییر در ترکیب اعضای هیئت مدیره/مدیر عامل(اصلاحیه)",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654283,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=b2dGqBQQQaQQQkjVAegWz3ZuSnQw%3d%3d&rt=2&let=19&ct=0&ft=-1",
+   "symbols": [
+    "ومپنا"
+   ]
+  },
+  {
+   "id": "codal-1646058",
+   "source": "کدال",
+   "published_at": "2026-12-10T14:48:12+03:30",
+   "fetched_at_utc": "2026-12-10T11:19:06Z",
+   "نماد": "جمکو",
+   "نام شرکت": "صنایع ماشینهای الکتریکی جوین",
+   "title": "مشخصات کمیته حسابرسی و واحد حسابرسی داخلی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1646058,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=SvBT0GijKudNjkBbu5peRw%3d%3d&rt=0&let=60&ct=0&ft=-1",
+   "symbols": [
+    "جمکو"
+   ]
+  },
+  {
+   "id": "codal-1654328",
+   "source": "کدال",
+   "published_at": "2026-12-10T13:58:23+03:30",
+   "fetched_at_utc": "2026-12-10T10:30:05Z",
+   "نماد": "وپست",
+   "نام شرکت": "پست بانک",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654328,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=HTHtiOOObOOO6W8TjLoGKNv4GW9w%3d%3d&rt=3&let=261&ct=0&ft=-1",
+   "symbols": [
+    "وپست"
+   ]
+  },
+  {
+   "id": "codal-1654335",
+   "source": "کدال",
+   "published_at": "2026-12-10T13:46:05+03:30",
+   "fetched_at_utc": "2026-12-10T10:17:50Z",
+   "نماد": "طیور",
+   "نام شرکت": "طیور دانه سلامت دزفول",
+   "title": "معرفی /تغییر در ترکیب اعضای هیئت مدیره/مدیر عامل(اصلاحیه)",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654335,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=tBR92fuZuIJvElVSyKSBrA%3d%3d&rt=0&let=19&ct=0&ft=-1",
+   "symbols": [
+    "طیور"
+   ]
+  },
+  {
+   "id": "codal-1654108",
+   "source": "کدال",
+   "published_at": "2026-12-10T13:45:59+03:30",
+   "fetched_at_utc": "2026-12-10T10:17:50Z",
+   "نماد": "شیمی بافت",
+   "نام شرکت": "پتروشیمی شیمی بافت",
+   "title": "گزارش فعالیت ماهانه دوره ۱ ماهه منتهی به ۱۴۰۵/۰۸/۳۰(اصلاحیه)",
+   "نوع": "گزارش فعالیت ماهانه",
+   "شمارهٔ پیگیری": 1654108,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Hf5OdF0f4QjHVGHFHmXYrA%3d%3d&rt=0&let=58&ct=0&ft=-1",
+   "symbols": [
+    "شیمی بافت"
+   ]
+  },
+  {
+   "id": "codal-1654337",
+   "source": "کدال",
+   "published_at": "2026-12-10T13:38:21+03:30",
+   "fetched_at_utc": "2026-12-10T10:09:40Z",
+   "نماد": "سلیمان",
+   "نام شرکت": "تولیدی و صنعتی رسول اصفهان",
+   "title": "امیدنامه پذیرش در بورس / فرابورس ایران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654337,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=yJN16jYlGpHt6zPu5Rv6rQ%3d%3d",
+   "symbols": [
+    "سلیمان"
+   ]
+  },
+  {
+   "id": "codal-1654326",
+   "source": "کدال",
+   "published_at": "2026-12-10T12:50:14+03:30",
+   "fetched_at_utc": "2026-12-10T09:20:27Z",
+   "نماد": "وگردش",
+   "نام شرکت": "بانک گردشگری",
+   "title": "شفاف سازی در خصوص شایعه، خبر یا گزارش منتشر شده",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654326,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=o3ZHA3EddA1lyBwQpsI70w%3d%3d&rt=3&let=128&ct=0&ft=-1",
+   "symbols": [
+    "وگردش"
+   ]
+  },
+  {
+   "id": "codal-1654323",
+   "source": "کدال",
+   "published_at": "2026-12-10T12:49:40+03:30",
+   "fetched_at_utc": "2026-12-10T09:20:27Z",
+   "نماد": "تابا",
+   "نام شرکت": "تابان نیرو سپاهان",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654323,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=4k1k6P0VtkTJjLUdXYhqIA%3d%3d&rt=5&let=174&ct=0&ft=-1",
+   "symbols": [
+    "تابا"
+   ]
+  },
+  {
+   "id": "codal-1654302",
+   "source": "کدال",
+   "published_at": "2026-12-10T12:32:25+03:30",
+   "fetched_at_utc": "2026-12-10T09:04:14Z",
+   "نماد": "خکمک",
+   "نام شرکت": "کارخانجات کمک فنر ایندامین سایپا",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654302,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Ik5iLjwPtNpMLEpb6WcEqA%3d%3d&rt=0&let=174&ct=0&ft=-1",
+   "symbols": [
+    "خکمک"
+   ]
+  },
+  {
+   "id": "codal-1654300",
+   "source": "کدال",
+   "published_at": "2026-12-10T12:16:55+03:30",
+   "fetched_at_utc": "2026-12-10T08:48:00Z",
+   "نماد": "دخانیات",
+   "نام شرکت": "دخانیات ایران",
+   "title": "مشمول اصل ۴۴ - صورتهای مالی سال مالی منتهی به ۱۴۰۴/۱۲/۲۹ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654300,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ZI7epUmRwWVzRqiAgf39mw%3d%3d&rt=0&let=6&ct=13&ft=-1",
+   "symbols": [
+    "دخانیات"
+   ]
+  },
+  {
+   "id": "codal-1654286",
+   "source": "کدال",
+   "published_at": "2026-12-10T11:45:37+03:30",
+   "fetched_at_utc": "2026-12-10T08:17:30Z",
+   "نماد": "کماسه",
+   "نام شرکت": "تامین ماسه ریخته گری",
+   "title": "معرفی /تغییر در ترکیب اعضای هیئت مدیره/مدیر عامل",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654286,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=lEMQTPevrfwpJCik8rlulw%3d%3d&rt=0&let=19&ct=0&ft=-1",
+   "symbols": [
+    "کماسه"
+   ]
+  },
+  {
+   "id": "codal-1653878",
+   "source": "کدال",
+   "published_at": "2026-12-10T11:44:37+03:30",
+   "fetched_at_utc": "2026-12-10T08:15:26Z",
+   "نماد": "انتخاب",
+   "نام شرکت": "گروه صنعتی انتخاب الکترونیک آرمان",
+   "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۹/۳۰",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1653878,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=2jwgl4iglw3mEWxDLOOObOOOxDOOObOOOw%3d%3d&rt=0&let=18&ct=0&ft=-1",
+   "symbols": [
+    "انتخاب"
+   ]
+  },
+  {
+   "id": "codal-1652351",
+   "source": "کدال",
+   "published_at": "2026-12-10T11:23:04+03:30",
+   "fetched_at_utc": "2026-12-10T07:53:08Z",
+   "نماد": "سناوند",
+   "نام شرکت": "صنایع سیمان نهاوند",
+   "title": "گزارش فعالیت ماهانه دوره ۱ ماهه منتهی به ۱۴۰۵/۰۸/۳۰(اصلاحیه)",
+   "نوع": "گزارش فعالیت ماهانه",
+   "شمارهٔ پیگیری": 1652351,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=6JX9HLUSF7FxASM6hT2oVw%3d%3d&rt=0&let=58&ct=0&ft=-1",
+   "symbols": [
+    "سناوند"
+   ]
+  },
+  {
+   "id": "codal-1653467",
+   "source": "کدال",
+   "published_at": "2026-12-10T11:09:29+03:30",
+   "fetched_at_utc": "2026-12-10T07:40:57Z",
+   "نماد": "دی",
+   "نام شرکت": "بانک دی",
+   "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1653467,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=jDqAyvwv6e7DoWrTofBoMA%3d%3d&rt=3&let=18&ct=0&ft=-1",
+   "symbols": [
+    "دی"
+   ]
+  },
+  {
+   "id": "codal-1653446",
+   "source": "کدال",
+   "published_at": "2026-12-10T11:07:47+03:30",
+   "fetched_at_utc": "2026-12-10T07:38:57Z",
+   "نماد": "دی",
+   "نام شرکت": "بانک دی",
+   "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1653446,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=zLkJwWS3nK0gvBKmLtQdEQ%3d%3d&rt=3&let=17&ct=0&ft=-1",
+   "symbols": [
+    "دی"
+   ]
+  },
+  {
+   "id": "codal-1654303",
+   "source": "کدال",
+   "published_at": "2026-12-10T10:59:52+03:30",
+   "fetched_at_utc": "2026-12-10T07:30:51Z",
+   "نماد": "وفیروزه",
+   "نام شرکت": "گروه توسعه مالی فیروزه",
+   "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۹/۳۰",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654303,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=b1j5PKJalydsCidHa6nDRA%3d%3d&rt=2&let=18&ct=0&ft=-1",
+   "symbols": [
+    "وفیروزه"
+   ]
+  },
+  {
+   "id": "codal-1654295",
+   "source": "کدال",
+   "published_at": "2026-12-10T10:57:02+03:30",
+   "fetched_at_utc": "2026-12-10T07:28:51Z",
+   "نماد": "سبزوا",
+   "نام شرکت": "سیمان لار سبزوار",
+   "title": "معرفی /تغییر در ترکیب اعضای هیئت مدیره/مدیر عامل",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654295,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=fz9iEMDDn7khhudboSmzCw%3d%3d&rt=0&let=19&ct=0&ft=-1",
+   "symbols": [
+    "سبزوا"
+   ]
+  },
+  {
+   "id": "codal-1654270",
+   "source": "کدال",
+   "published_at": "2026-12-10T10:02:34+03:30",
+   "fetched_at_utc": "2026-12-10T06:33:59Z",
+   "نماد": "آریا",
+   "نام شرکت": "پلیمر آریاساسول",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654270,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=HvdSm7BDoPNvUTo326s05w%3d%3d&rt=0&let=261&ct=0&ft=-1",
+   "symbols": [
+    "آریا"
+   ]
+  },
+  {
+   "id": "codal-1654290",
+   "source": "کدال",
+   "published_at": "2026-12-10T10:00:48+03:30",
+   "fetched_at_utc": "2026-12-10T06:31:59Z",
+   "نماد": "کروی",
+   "نام شرکت": "توسعه معادن روی ایران",
+   "title": "آگهی دعوت به مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654290,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=tUrDx5QQQaQQQ2sUKnMUZLiuTSXA%3d%3d&rt=2&let=18&ct=0&ft=-1",
+   "symbols": [
+    "کروی"
+   ]
+  },
+  {
+   "id": "codal-1654289",
+   "source": "کدال",
+   "published_at": "2026-12-10T09:54:57+03:30",
+   "fetched_at_utc": "2026-12-10T06:25:57Z",
+   "نماد": "کروی",
+   "نام شرکت": "توسعه معادن روی ایران",
+   "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654289,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=J5BGw1JNPOOObOOOKfb9YHdDIOLQ%3d%3d&rt=2&let=17&ct=0&ft=-1",
+   "symbols": [
+    "کروی"
+   ]
+  },
+  {
+   "id": "codal-1653946",
+   "source": "کدال",
+   "published_at": "2026-12-10T08:56:19+03:30",
+   "fetched_at_utc": "2026-12-10T05:26:59Z",
+   "نماد": "بهپاک",
+   "نام شرکت": "صنعتی بهپاک",
+   "title": "معرفی /تغییر در ترکیب اعضای هیئت مدیره/مدیر عامل",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1653946,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=9Pt0K6WKrTGmK8Jmlh4VTg%3d%3d&rt=0&let=19&ct=0&ft=-1",
+   "symbols": [
+    "بهپاک"
+   ]
+  },
+  {
+   "id": "codal-1654271",
+   "source": "کدال",
+   "published_at": "2026-12-09T23:31:58+03:30",
+   "fetched_at_utc": "2026-12-09T20:17:05Z",
+   "نماد": "بساما",
+   "نام شرکت": "بیمه سامان",
+   "title": "آگهی دعوت از داوطلبین جهت عضویت در هیات مدیره",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654271,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=HT7MRJoaIdpnNQQQaQQQu7AQGtoQ%3d%3d",
+   "symbols": [
+    "بساما"
+   ]
+  },
+  {
+   "id": "codal-1654237",
+   "source": "کدال",
+   "published_at": "2026-12-09T20:40:57+03:30",
+   "fetched_at_utc": "2026-12-09T17:14:42Z",
+   "نماد": "ثشرق",
+   "نام شرکت": "سرمایه گذاری مسکن شمال شرق",
+   "title": "تصمیمات مجمع عمومی عادی سالیانه دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۶/۳۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654237,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=kkbK5L5IHxWB3aO22pa6MA%3d%3d&rt=1&let=20&ct=0&ft=-1",
+   "symbols": [
+    "ثشرق"
+   ]
+  },
+  {
+   "id": "codal-1654265",
+   "source": "کدال",
+   "published_at": "2026-12-09T20:15:14+03:30",
+   "fetched_at_utc": "2026-12-09T16:59:40Z",
+   "نماد": "ریشمک",
+   "نام شرکت": "تولید و صادرات ریشمک",
+   "title": "خلاصه تصمیمات مجمع عمومی عادی به طور فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۹/۳۰",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654265,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=4R76riWnuwkwsHdqUWNkCg%3d%3d&rt=0&let=2121&ct=0&ft=-1",
+   "symbols": [
+    "ریشمک"
+   ]
+  },
+  {
+   "id": "codal-1631813",
+   "source": "کدال",
+   "published_at": "2026-12-09T20:07:01+03:30",
+   "fetched_at_utc": "2026-12-09T16:44:31Z",
+   "نماد": "افق",
+   "نام شرکت": "فروشگاه های زنجیره ای افق کوروش",
+   "title": "اطلاعات و صورتهای مالی میاندورهای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) (شرکت توسعه کشت و صنعت کوروش)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1631813,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=H78r75TAvdLaAFhQRJiNnw%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "افق"
+   ]
+  },
+  {
+   "id": "codal-1651815",
+   "source": "کدال",
+   "published_at": "2026-12-09T18:56:51+03:30",
+   "fetched_at_utc": "2026-12-09T15:29:13Z",
+   "نماد": "وشمال",
+   "نام شرکت": "سرمایه گذاری چشم انداز توسعه شمال",
+   "title": "اطلاعات و صورتهای مالی میاندورهای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1651815,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Wl45eVntdvMiQEvFclvQQQaQQQ1w%3d%3d&rt=2&let=6&ct=0&ft=-1",
+   "symbols": [
+    "وشمال"
+   ]
+  },
+  {
+   "id": "codal-1652088",
+   "source": "کدال",
+   "published_at": "2026-12-09T18:51:58+03:30",
+   "fetched_at_utc": "2026-12-09T15:29:13Z",
+   "نماد": "فردوس",
+   "نام شرکت": "گسترش کشاورزی و دامپروری فردوس پارس",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) (شرکت کشت و صنعت فتح و نصر کرمان)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1652088,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=3sAOrndnIbuTKOcpQQQaQQQqqqbg%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "فردوس"
+   ]
+  },
+  {
+   "id": "codal-1654264",
+   "source": "کدال",
+   "published_at": "2026-12-09T18:47:41+03:30",
+   "fetched_at_utc": "2026-12-09T15:29:13Z",
+   "نماد": "اخابر",
+   "نام شرکت": "مخابرات ایران",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654264,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=tJj4x4GdK4po8BBNDOsubg%3d%3d&rt=5&let=261&ct=0&ft=-1",
+   "symbols": [
+    "اخابر"
+   ]
+  },
+  {
+   "id": "codal-1654262",
+   "source": "کدال",
+   "published_at": "2026-12-09T18:31:01+03:30",
+   "fetched_at_utc": "2026-12-09T15:29:13Z",
+   "نماد": "کاوش بازار",
+   "نام شرکت": "اختصاصی بازارگردانی کاوش",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654262,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=6VoRanUnMuwTS7ou2Jlj6A%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "کاوش بازار"
+   ]
+  },
+  {
+   "id": "codal-1654261",
+   "source": "کدال",
+   "published_at": "2026-12-09T18:18:31+03:30",
+   "fetched_at_utc": "2026-12-09T15:29:13Z",
+   "نماد": "چفیبر",
+   "نام شرکت": "تولید فیبر ایران",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده(اصلاحیه)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654261,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=2pUywZrnzg97bruzOOObOOOL2YQQQaQQQQ%3d%3d&rt=0&let=174&ct=0&ft=-1",
+   "symbols": [
+    "چفیبر"
+   ]
+  },
+  {
+   "id": "codal-1654256",
+   "source": "کدال",
+   "published_at": "2026-12-09T18:13:49+03:30",
+   "fetched_at_utc": "2026-12-09T14:43:59Z",
+   "نماد": "چفیبر",
+   "نام شرکت": "تولید فیبر ایران",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654256,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=KYWOwF04iheuksmV7GaJqQ%3d%3d&rt=0&let=174&ct=0&ft=-1",
+   "symbols": [
+    "چفیبر"
+   ]
+  },
+  {
+   "id": "codal-1654260",
+   "source": "کدال",
+   "published_at": "2026-12-09T18:12:02+03:30",
+   "fetched_at_utc": "2026-12-09T14:43:59Z",
+   "نماد": "وآوا",
+   "نام شرکت": "سرمایه گذاری آوا نوین",
+   "title": "پیشنهاد هیئت مدیره به مجمع عمومی فوق العاده در خصوص افزایش سرمایه",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1654260,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=jWsvVHSeQQQaQQQHCLTQQQaQQQchkgJg2A%3d%3d&rt=2&let=55&ct=0&ft=-1",
+   "symbols": [
+    "وآوا"
+   ]
+  },
+  {
+   "id": "codal-1654248",
+   "source": "کدال",
+   "published_at": "2026-12-09T18:07:58+03:30",
+   "fetched_at_utc": "2026-12-09T14:43:59Z",
+   "نماد": "وآوا",
+   "نام شرکت": "سرمایه گذاری آوا نوین",
+   "title": "شفاف سازی در خصوص شایعه، خبر یا گزارش منتشر شده",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654248,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=i5ASQQQaQQQ8tkwZffkEbRFtr0Kw%3d%3d&rt=2&let=128&ct=0&ft=-1",
+   "symbols": [
+    "وآوا"
+   ]
+  },
+  {
+   "id": "codal-1652274",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:59:03+03:30",
+   "fetched_at_utc": "2026-12-09T14:43:59Z",
+   "نماد": "هانا",
+   "نام شرکت": "انرژی گستر هانا",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۰/۱۲/۲۹ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1652274,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=XcBXRMYqlTfmOOObOOOOMBC5CLjw%3d%3d&rt=5&let=6&ct=0&ft=-1",
+   "symbols": [
+    "هانا"
+   ]
+  },
+  {
+   "id": "codal-1652354",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:57:51+03:30",
+   "fetched_at_utc": "2026-12-09T14:28:54Z",
+   "نماد": "هانا",
+   "نام شرکت": "انرژی گستر هانا",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۱/۱۲/۲۹ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1652354,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=V4eZqkXyYT9nT1m8AGvQUA%3d%3d&rt=5&let=6&ct=0&ft=-1",
+   "symbols": [
+    "هانا"
+   ]
+  },
+  {
+   "id": "codal-1654257",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:57:10+03:30",
+   "fetched_at_utc": "2026-12-09T14:28:54Z",
+   "نماد": "آگاه سهام",
+   "نام شرکت": "صندوق سرمایه گذاری مشترک آگاه",
+   "title": "صورت وضعیت پورتفوی صندوق سرمایه گذاری دوره ۱ ماهه منتهی به ۱۴۰۵/۰۹/۱۶",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654257,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=AaPGGvxyqWdGM1p1IKXeKQ%3d%3d",
+   "symbols": [
+    "آگاه سهام"
+   ]
+  },
+  {
+   "id": "codal-1652435",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:51:59+03:30",
+   "fetched_at_utc": "2026-12-09T14:22:49Z",
+   "نماد": "هانا",
+   "نام شرکت": "انرژی گستر هانا",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۲/۱۲/۲۹ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1652435,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=0CBzdFOOObOOO8nwWWSuPuAvaeCA%3d%3d&rt=5&let=6&ct=0&ft=-1",
+   "symbols": [
+    "هانا"
+   ]
+  },
+  {
+   "id": "codal-1654193",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:50:43+03:30",
+   "fetched_at_utc": "2026-12-09T14:20:44Z",
+   "نماد": "تادیکو",
+   "نام شرکت": "گروه سرمایه گذاری کشت و دام و صنایع لبنی تامین",
+   "title": "افشای اطلاعات بااهمیت - (برگزاری مزایده - گروه ب) منتهی به سال مالی ۱۴۰۶/۰۲/۳۱",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654193,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=TRl9mQQQaQQQOOObOOOZ0h7jK7KxOzcdzQ%3d%3d&rt=2&let=11&ct=0&ft=-1",
+   "symbols": [
+    "تادیکو"
+   ]
+  },
+  {
+   "id": "codal-1652497",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:49:47+03:30",
+   "fetched_at_utc": "2026-12-09T14:20:44Z",
+   "نماد": "هانا",
+   "نام شرکت": "انرژی گستر هانا",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۳/۱۲/۳۰ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1652497,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=hFWeZC9AWFCDcfNOOObOOO2teJQQ%3d%3d&rt=5&let=6&ct=0&ft=-1",
+   "symbols": [
+    "هانا"
+   ]
+  },
+  {
+   "id": "codal-1654238",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:49:37+03:30",
+   "fetched_at_utc": "2026-12-09T14:20:44Z",
+   "نماد": "اسیاتک",
+   "نام شرکت": "انتقال داده های آسیاتک",
+   "title": "کمیته انتصابات",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654238,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=MORzRhDKArOOObOOOXGQQQaQQQcWbVPtgQ%3d%3d&rt=5&let=248&ct=0&ft=-1",
+   "symbols": [
+    "اسیاتک"
+   ]
+  },
+  {
+   "id": "codal-1653697",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:46:32+03:30",
+   "fetched_at_utc": "2026-12-09T14:16:44Z",
+   "نماد": "بسویچ",
+   "نام شرکت": "پارس سویچ",
+   "title": "معرفی /تغییر در ترکیب اعضای هیئت مدیره/مدیر عامل",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1653697,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=z46WAOOObOOOUT1RO7mV0p1FppKg%3d%3d&rt=0&let=19&ct=0&ft=-1",
+   "symbols": [
+    "بسویچ"
+   ]
+  },
+  {
+   "id": "codal-1652065",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:46:13+03:30",
+   "fetched_at_utc": "2026-12-09T14:16:44Z",
+   "نماد": "پلوله",
+   "نام شرکت": "تولیدی گاز لوله",
+   "title": "اطلاعات و صورتهای مالی میاندورهای تلفیقی دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1652065,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=M1aGbr1QQQaQQQtubfzRfUwA6g0A%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "پلوله"
+   ]
+  },
+  {
+   "id": "codal-1654251",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:45:26+03:30",
+   "fetched_at_utc": "2026-12-09T14:16:44Z",
+   "نماد": "پیزد",
+   "نام شرکت": "مجتمع صنایع لاستیک یزد",
+   "title": "شفاف سازی در خصوص نوسان قیمت سهام",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654251,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=gXCabNA7qAn3IRJOel9EPg%3d%3d&rt=0&let=147&ct=0&ft=-1",
+   "symbols": [
+    "پیزد"
+   ]
+  },
+  {
+   "id": "codal-1654156",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:20:45+03:30",
+   "fetched_at_utc": "2026-12-09T13:52:16Z",
+   "نماد": "خودرو",
+   "نام شرکت": "ایران خودرو",
+   "title": "شفاف سازی در خصوص شایعه، خبر یا گزارش منتشر شده",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654156,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=7qm6dyLmaHo7tXbqqCaONg%3d%3d&rt=0&let=128&ct=0&ft=-1",
+   "symbols": [
+    "خودرو"
+   ]
+  },
+  {
+   "id": "codal-1654240",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:13:05+03:30",
+   "fetched_at_utc": "2026-12-09T13:44:02Z",
+   "نماد": "کیان بازار",
+   "نام شرکت": "اختصاصی بازارگردانی کیان",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654240,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=whilKSfOil8nypxL3Tfexg%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "کیان بازار"
+   ]
+  },
+  {
+   "id": "codal-1654210",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:12:10+03:30",
+   "fetched_at_utc": "2026-12-09T13:44:02Z",
+   "نماد": "آگاه بازار",
+   "نام شرکت": "اختصاصی بازارگردانی آگاه",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654210,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=8KNWqX3EnZSlKpggQK3HcQ%3d%3d&rt=2&let=6&ct=5&ft=7",
+   "symbols": [
+    "آگاه بازار"
+   ]
+  },
+  {
+   "id": "codal-1654230",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:06:11+03:30",
+   "fetched_at_utc": "2026-12-09T13:37:57Z",
+   "نماد": "سپنتارود",
+   "نام شرکت": "در اوراق بهادار با درآمد ثابت ماه آفرید سپینود",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۷/۳۰ (حسابرسی نشده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654230,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=6kQ7J6sRHNeGYsXdccBRTg%3d%3d&rt=2&let=6&ct=5&ft=2",
+   "symbols": [
+    "سپنتارود"
+   ]
+  },
+  {
+   "id": "codal-1654219",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:05:50+03:30",
+   "fetched_at_utc": "2026-12-09T13:35:57Z",
+   "نماد": "سینما تیکت",
+   "نام شرکت": "فناوران ایده پرداز سرزمین هنر",
+   "title": "معرفی /تغییر در ترکیب اعضای هیئت مدیره/مدیر عامل",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654219,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=KmQQQaQQQjoAWhJlQFb45BSxzRXQ%3d%3d&rt=5&let=19&ct=0&ft=-1",
+   "symbols": [
+    "سینما تیکت"
+   ]
+  },
+  {
+   "id": "codal-1654236",
+   "source": "کدال",
+   "published_at": "2026-12-09T17:05:17+03:30",
+   "fetched_at_utc": "2026-12-09T13:35:57Z",
+   "نماد": "وتوصا",
+   "نام شرکت": "گروه سرمایه گذاری توسعه صنعتی ایران",
+   "title": "زمانبندی پرداخت سود دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۶/۳۱(اصلاحیه)",
+   "نوع": "سود",
+   "شمارهٔ پیگیری": 1654236,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=nOpgcd6hJQXVb94RYIwdyw%3d%3d",
+   "symbols": [
+    "وتوصا"
+   ]
+  },
+  {
+   "id": "codal-1654234",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:57:03+03:30",
+   "fetched_at_utc": "2026-12-09T13:27:33Z",
+   "نماد": "سینما تیکت",
+   "نام شرکت": "فناوران ایده پرداز سرزمین هنر",
+   "title": "گزارش فعالیت ماهانه دوره ۱ ماهه منتهی به ۱۴۰۵/۰۱/۳۱",
+   "نوع": "گزارش فعالیت ماهانه",
+   "شمارهٔ پیگیری": 1654234,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=hijWbUZ4xuURMAvuIg5xoQ%3d%3d&rt=5&let=58&ct=0&ft=-1",
+   "symbols": [
+    "سینما تیکت"
+   ]
+  },
+  {
+   "id": "codal-1653906",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:55:38+03:30",
+   "fetched_at_utc": "2026-12-09T13:27:33Z",
+   "نماد": "وآتوس",
+   "نام شرکت": "گروه سرمایه گذاری توسکا",
+   "title": "مشخصات کمیته حسابرسی و واحد حسابرسی داخلی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1653906,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=wPtd4fRWtCXLSYiYMqbF2g%3d%3d&rt=2&let=60&ct=0&ft=-1",
+   "symbols": [
+    "وآتوس"
+   ]
+  },
+  {
+   "id": "codal-1653903",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:52:41+03:30",
+   "fetched_at_utc": "2026-12-09T13:23:30Z",
+   "نماد": "وآتوس",
+   "نام شرکت": "گروه سرمایه گذاری توسکا",
+   "title": "مشخصات کمیته ریسک",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1653903,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=g3Y2HNN8XLNQQQaQQQA0RvYF8GeQ%3d%3d&rt=2&let=260&ct=0&ft=-1",
+   "symbols": [
+    "وآتوس"
+   ]
+  },
+  {
+   "id": "codal-1653151",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:50:46+03:30",
+   "fetched_at_utc": "2026-12-09T13:21:30Z",
+   "نماد": "دلوسه",
+   "نام شرکت": "آسیاب طلایی",
+   "title": "گزارش فعالیت ماهانه دوره ۱ ماهه منتهی به ۱۴۰۵/۰۴/۳۱",
+   "نوع": "گزارش فعالیت ماهانه",
+   "شمارهٔ پیگیری": 1653151,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=X1Z5pnOOObOOO9lSGTftE7bXdrhg%3d%3d&rt=0&let=58&ct=0&ft=-1",
+   "symbols": [
+    "دلوسه"
+   ]
+  },
+  {
+   "id": "codal-1653887",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:48:34+03:30",
+   "fetched_at_utc": "2026-12-09T13:19:27Z",
+   "نماد": "وآتوس",
+   "نام شرکت": "گروه سرمایه گذاری توسکا",
+   "title": "کمیته انتصابات",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1653887,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=t9pQBKNJT8Ie6Y9i2N0LVA%3d%3d&rt=2&let=248&ct=0&ft=-1",
+   "symbols": [
+    "وآتوس"
+   ]
+  },
+  {
+   "id": "codal-1654025",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:37:50+03:30",
+   "fetched_at_utc": "2026-12-09T13:09:20Z",
+   "نماد": "دفینه",
+   "نام شرکت": "مبتنی بر کالای سینا",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۵/۰۷/۳۰ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654025,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=DurbkjnEVav77XtkDY0JAQ%3d%3d&rt=2&let=6&ct=5&ft=8",
+   "symbols": [
+    "دفینه"
+   ]
+  },
+  {
+   "id": "codal-1654117",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:37:19+03:30",
+   "fetched_at_utc": "2026-12-09T13:09:20Z",
+   "نماد": "لکما",
+   "نام شرکت": "کارخانجات مخابراتی ایران",
+   "title": "تعلیق نماد معاملاتی ناشر به استناد بند ۷ ماده ۱۳مکرر۲ دستورالعمل اجرایی نحوه انجام معاملات اوراق بهادار در فرابورس ایران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654117,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ZrkwWvXDTqmUdtcUPMbD0w%3d%3d&rt=0&let=169&ct=0&ft=-1",
+   "symbols": [
+    "لکما"
+   ]
+  },
+  {
+   "id": "codal-1654032",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:30:50+03:30",
+   "fetched_at_utc": "2026-12-09T13:01:16Z",
+   "نماد": "وتوصا",
+   "نام شرکت": "گروه سرمایه گذاری توسعه صنعتی ایران",
+   "title": "خلاصه تصمیمات مجمع عمومی عادی سالیانه دوره ۱۲ ماهه منتهی به ۱۴۰۵/۰۶/۳۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654032,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=izkPv6hwEMLrHo1Z8ZLURw%3d%3d&rt=2&let=2020&ct=0&ft=-1",
+   "symbols": [
+    "وتوصا"
+   ]
+  },
+  {
+   "id": "codal-1654023",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:27:00+03:30",
+   "fetched_at_utc": "2026-12-09T12:57:11Z",
+   "نماد": "فزر",
+   "نام شرکت": "پویا زرکان آق دره",
+   "title": "افشای اطلاعات بااهمیت - (آزاد سازی سهام ناشر متعلق به سهامدار عمده - گروه ب) منتهی به سال مالی ۱۴۰۵/۰۹/۳۰",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654023,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=lcvXIbo0iGbfxB0eYVxQOw%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "فزر"
+   ]
+  },
+  {
+   "id": "codal-1654163",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:23:54+03:30",
+   "fetched_at_utc": "2026-12-09T12:55:06Z",
+   "نماد": "نیان",
+   "نام شرکت": "نیان الکترونیک",
+   "title": "اعطای فرصت به ناشر جهت رعایت دستورالعمل پذیرش اوراق بهادار",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654163,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=mfZ8y6S2C3r720ivdYPkkg%3d%3d&rt=0&let=132&ct=0&ft=-1",
+   "symbols": [
+    "نیان"
+   ]
+  },
+  {
+   "id": "codal-1653808",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:18:22+03:30",
+   "fetched_at_utc": "2026-12-09T12:49:00Z",
+   "نماد": "وکغدیر",
+   "نام شرکت": "بین المللی توسعه صنایع و معادن غدیر",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) (شرکت زاگرس مس سازان)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1653808,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Br5Y4mBWjK87xsOFvOgNNQ%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "وکغدیر"
+   ]
+  },
+  {
+   "id": "codal-1654224",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:11:49+03:30",
+   "fetched_at_utc": "2026-12-09T12:42:56Z",
+   "نماد": "آتیه بازار",
+   "نام شرکت": "اختصاصی بازارگردانی آتیه باران",
+   "title": "صورت وضعیت پورتفوی صندوق سرمایه گذاری دوره ۱ ماهه منتهی به ۱۴۰۵/۰۸/۳۰",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654224,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=wnoGbOIgfhv9yQQQaQQQO1GvL2HA%3d%3d",
+   "symbols": [
+    "آتیه بازار"
+   ]
+  },
+  {
+   "id": "codal-1654066",
+   "source": "کدال",
+   "published_at": "2026-12-09T16:00:42+03:30",
+   "fetched_at_utc": "2026-12-09T12:30:48Z",
+   "نماد": "وکغدیر",
+   "نام شرکت": "بین المللی توسعه صنایع و معادن غدیر",
+   "title": "کمیته انتصابات",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654066,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=QQQaQQQyyHpSfuR2pGMJbxQbSCnw%3d%3d&rt=2&let=248&ct=0&ft=-1",
+   "symbols": [
+    "وکغدیر"
+   ]
+  },
+  {
+   "id": "codal-1654208",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:59:24+03:30",
+   "fetched_at_utc": "2026-12-09T12:30:48Z",
+   "نماد": "نوید سهام",
+   "نام شرکت": "مشترک سهامی نوید",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654208,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=a2ZFgxJ9uOOObOOO5zGSJhk4FOOObOOO4A%3d%3d&rt=2&let=122&ct=5&ft=4",
+   "symbols": [
+    "نوید سهام"
+   ]
+  },
+  {
+   "id": "codal-1654190",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:58:06+03:30",
+   "fetched_at_utc": "2026-12-09T12:28:44Z",
+   "نماد": "فسازه",
+   "نام شرکت": "تولیدی وصنعتی سازور سازه آذرستان",
+   "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره ۱۲ ماهه منتهی به ۱۴۰۳/۱۲/۳۰(حضوری و الکترونیکی)",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654190,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=1F0uJU4coBwynlA5fvQSyg%3d%3d&rt=0&let=16&ct=0&ft=-1",
+   "symbols": [
+    "فسازه"
+   ]
+  },
+  {
+   "id": "codal-1653977",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:55:47+03:30",
+   "fetched_at_utc": "2026-12-09T12:26:44Z",
+   "نماد": "افق",
+   "نام شرکت": "فروشگاه های زنجیره ای افق کوروش",
+   "title": "افشای اطلاعات بااهمیت - (آزاد سازی سهام ناشر متعلق به سهامدار عمده - گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1653977,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=bNeZduJTE2DY3OOObOOODbtuaYqQ%3d%3d&rt=0&let=11&ct=0&ft=-1",
+   "symbols": [
+    "افق"
+   ]
+  },
+  {
+   "id": "codal-1654214",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:55:20+03:30",
+   "fetched_at_utc": "2026-12-09T12:26:44Z",
+   "نماد": "سینا سهام",
+   "نام شرکت": "صندوق سرمایه گذاری مشترک سینا",
+   "title": "صورت وضعیت پورتفوی صندوق سرمایه گذاری دوره ۱ ماهه منتهی به ۱۴۰۵/۰۹/۱۰",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654214,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=4Y4QQQaQQQQQQaQQQcrkEEYymHeQwd560Q%3d%3d",
+   "symbols": [
+    "سینا سهام"
+   ]
+  },
+  {
+   "id": "codal-1654182",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:53:37+03:30",
+   "fetched_at_utc": "2026-12-09T12:24:39Z",
+   "نماد": "زفارس",
+   "نام شرکت": "کشت و صنعت و دامپروری پگاه فارس",
+   "title": "پیشنهاد هیئت مدیره به مجمع عمومی فوق العاده در خصوص افزایش سرمایه(اصلاحیه)",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1654182,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Xk635JvoLO8LakcwrQQQaQQQzHMQ%3d%3d&rt=8&let=55&ct=0&ft=-1",
+   "symbols": [
+    "زفارس"
+   ]
+  },
+  {
+   "id": "codal-1654197",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:48:32+03:30",
+   "fetched_at_utc": "2026-12-09T12:22:39Z",
+   "نماد": "سینما تیکت",
+   "نام شرکت": "فناوران ایده پرداز سرزمین هنر",
+   "title": "اساسنامه شرکت مصوب مجمع عمومی فوق العاده مورخ ۱۴۰۴/۰۸/۰۶",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654197,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=bhak1vLNeYpq4OtlrfGxHQ%3d%3d&rt=5&let=120&ct=0&ft=-1",
+   "symbols": [
+    "سینما تیکت"
+   ]
+  },
+  {
+   "id": "codal-1654057",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:51:57+03:30",
+   "fetched_at_utc": "2026-12-09T12:22:39Z",
+   "نماد": "سدبیر",
+   "نام شرکت": "سرمایه گذاری تدبیر گران فارس و خوزستان",
+   "title": "افشای اطلاعات بااهمیت - (تغییر در مفاد هر نوع اطلاعیه بااهمیتی که قبلاً منتشر شده است - گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654057,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=fXfM7cWy0hJqLTjo6zuNWg%3d%3d&rt=2&let=11&ct=0&ft=-1",
+   "symbols": [
+    "سدبیر"
+   ]
+  },
+  {
+   "id": "codal-1654145",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:50:05+03:30",
+   "fetched_at_utc": "2026-12-09T12:20:39Z",
+   "نماد": "خپویش",
+   "نام شرکت": "سازه پویش",
+   "title": "تصمیمات مجمع عمومی فوق العاده دوره ۱۲ ماهه منتهی به ۱۴۰۵/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654145,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=hdqxD1MnrGlczQQQaQQQlOOObOOOwvCvkQ%3d%3d&rt=0&let=22&ct=0&ft=-1",
+   "symbols": [
+    "خپویش"
+   ]
+  },
+  {
+   "id": "codal-1654212",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:49:02+03:30",
+   "fetched_at_utc": "2026-12-09T12:20:39Z",
+   "نماد": "آروین بازار",
+   "نام شرکت": "اختصاصی بازارگردانی ثبات آروین",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654212,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=pdDyBkOOOObOOOzYbRWcn5wA8yZQ%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "آروین بازار"
+   ]
+  },
+  {
+   "id": "codal-1654195",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:46:46+03:30",
+   "fetched_at_utc": "2026-12-09T12:18:38Z",
+   "نماد": "وامیر",
+   "نام شرکت": "گروه صنعتی و معدنی امیر",
+   "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - پذیرش تعهدات جدید- گروه ب) منتهی به سال مالی ۱۴۰۶/۰۳/۳۱",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1654195,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=C5V7cAOOObOOOpQA3558ubylqWhw%3d%3d&rt=2&let=11&ct=0&ft=-1",
+   "symbols": [
+    "وامیر"
+   ]
+  },
+  {
+   "id": "codal-1654027",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:45:58+03:30",
+   "fetched_at_utc": "2026-12-09T12:16:39Z",
+   "نماد": "زاگرس",
+   "نام شرکت": "پتروشیمی زاگرس",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654027,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=YtNlPRWTlw1jL6LjfEtDYw%3d%3d&rt=0&let=261&ct=0&ft=-1",
+   "symbols": [
+    "زاگرس"
+   ]
+  },
+  {
+   "id": "codal-1654200",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:44:32+03:30",
+   "fetched_at_utc": "2026-12-09T12:14:35Z",
+   "نماد": "دانایان بازار",
+   "نام شرکت": "اختصاصی بازارگردانی دانایان",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654200,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=09hpUwW9MAoK5l0bjp8KTg%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "دانایان بازار"
+   ]
+  },
+  {
+   "id": "codal-1654198",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:44:15+03:30",
+   "fetched_at_utc": "2026-12-09T12:14:35Z",
+   "نماد": "شفق",
+   "نام شرکت": "در اوراق بهادار با درآمد ثابت آروین",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654198,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=qiRmNZJ7wtYb4sWzylOOObOOOrpg%3d%3d&rt=2&let=121&ct=5&ft=2",
+   "symbols": [
+    "شفق"
+   ]
+  },
+  {
+   "id": "codal-1654196",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:40:07+03:30",
+   "fetched_at_utc": "2026-12-09T12:10:35Z",
+   "نماد": "نبات",
+   "نام شرکت": "بخشی صنایع دانایان",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654196,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=kAw33DO3VOOObOOO0TANFGLXCOOObOOOQA%3d%3d&rt=2&let=122&ct=5&ft=4",
+   "symbols": [
+    "نبات"
+   ]
+  },
+  {
+   "id": "codal-1654188",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:38:41+03:30",
+   "fetched_at_utc": "2026-12-09T12:10:35Z",
+   "نماد": "پیشکو",
+   "نام شرکت": "پترو ایمن شریف",
+   "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره ۱۲ ماهه منتهی به ۱۴۰۴/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654188,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=HVGBsif34HIMJSvlk0gHcw%3d%3d&rt=0&let=16&ct=0&ft=-1",
+   "symbols": [
+    "پیشکو"
+   ]
+  },
+  {
+   "id": "codal-1654178",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:36:44+03:30",
+   "fetched_at_utc": "2026-12-09T12:08:31Z",
+   "نماد": "پیشرو بازار",
+   "نام شرکت": "اختصاصی بازارگردانی تثبیت پاداش",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654178,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=z1OYr49syiGxPXbVO7JvVA%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "پیشرو بازار"
+   ]
+  },
+  {
+   "id": "codal-1654181",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:29:45+03:30",
+   "fetched_at_utc": "2026-12-09T12:00:25Z",
+   "نماد": "نوید بازار",
+   "نام شرکت": "اختصاصی بازارگردانی توازن نوید",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654181,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=DIhZ7tHTJrhx9wfWgN9cnA%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "نوید بازار"
+   ]
+  },
+  {
+   "id": "codal-1654185",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:29:07+03:30",
+   "fetched_at_utc": "2026-12-09T12:00:25Z",
+   "نماد": "سافرون",
+   "نام شرکت": "گنجینه کالای زمین",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654185,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=2dZbf3oS3iHOxvXcks63Jg%3d%3d&rt=2&let=121&ct=5&ft=8",
+   "symbols": [
+    "سافرون"
+   ]
+  },
+  {
+   "id": "codal-1654073",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:26:20+03:30",
+   "fetched_at_utc": "2026-12-09T11:58:20Z",
+   "نماد": "زریران",
+   "نام شرکت": "مبتنی بر کالای داریوش",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۴/۱۲/۲۹ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654073,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=WSQQQaQQQBubeVlFrfstVBedzw3g%3d%3d&rt=2&let=6&ct=5&ft=8",
+   "symbols": [
+    "زریران"
+   ]
+  },
+  {
+   "id": "codal-1654154",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:22:40+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "وآوا",
+   "نام شرکت": "سرمایه گذاری آوا نوین",
+   "title": "توضیحات در خصوص اطلاعات و صورت های مالی منتشر شده",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1654154,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=7QFKEOOObOOOGgOOObOOOjIGFKdgYZH1JQ%3d%3d&rt=2&let=174&ct=0&ft=-1",
+   "symbols": [
+    "وآوا"
+   ]
+  },
+  {
+   "id": "codal-1654180",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:22:11+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "سینما تیکت",
+   "نام شرکت": "فناوران ایده پرداز سرزمین هنر",
+   "title": "امیدنامه پذیرش در فرابورس ایران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654180,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=w6XhrznKiQQQaQQQsnokwnVwrOOObOOOBQ%3d%3d",
+   "symbols": [
+    "سینما تیکت"
+   ]
+  },
+  {
+   "id": "codal-1632792",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:21:12+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "سپهر سهام",
+   "نام شرکت": "سپهر اول بازار",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۵/۰۷/۳۰ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1632792,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=N4fnlx4qSzHiFXe7SOOObOOOJ56w%3d%3d&rt=2&let=6&ct=5&ft=4",
+   "symbols": [
+    "سپهر سهام"
+   ]
+  },
+  {
+   "id": "codal-1654161",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:20:09+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "ثمین",
+   "نام شرکت": "ثروت افزون ثمین",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654161,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Cuivsk4nnT4fWQkwSJAaCA%3d%3d&rt=2&let=122&ct=5&ft=4",
+   "symbols": [
+    "ثمین"
+   ]
+  },
+  {
+   "id": "codal-1654173",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:18:40+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "امید بازار",
+   "نام شرکت": "اختصاصی بازارگردانی امید ایرانیان",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری(اصلاحیه)",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654173,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=7g5DlS52BHmP39NW8Il3HA%3d%3d&rt=2&let=122&ct=5&ft=7",
+   "symbols": [
+    "امید بازار"
+   ]
+  },
+  {
+   "id": "codal-1654160",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:15:50+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "فارابی بازار",
+   "نام شرکت": "صندوق سرمایه گذاری اختصاصی بازارگردانی الگوریتمی امید فارابی",
+   "title": "تصمیمات مجمع صندوق سرمایه گذاری",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654160,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=SE2DYgvTr7ZFLZTFIpOOObOOO1gw%3d%3d&rt=2&let=122&ct=5&ft=2",
+   "symbols": [
+    "فارابی بازار"
+   ]
+  },
+  {
+   "id": "codal-1654144",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:11:44+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "فسازان",
+   "نام شرکت": "غلتک سازان سپاهان",
+   "title": "دعوت از سهامداران به منظور برگزاری کنفرانس آنلاین پرسش و پاسخ سهامداران و مدیران",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654144,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=EmVyDGshbtV0TpkbHi87lA%3d%3d&rt=0&let=261&ct=0&ft=-1",
+   "symbols": [
+    "فسازان"
+   ]
+  },
+  {
+   "id": "codal-1654165",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:11:12+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "کاسپین",
+   "نام شرکت": "داروسازی کاسپین تأمین",
+   "title": "اطلاع رسانی در خصوص تغییرات برنامه در افزایش سرمایه شرکت",
+   "نوع": "افزایش سرمایه",
+   "شمارهٔ پیگیری": 1654165,
+   "url": "https://www.codal.ir/Reports/Attachment.aspx?LetterSerial=CFROOObOOOOOObOOO34VC2WvlvPrl3SXOA%3d%3d",
+   "symbols": [
+    "کاسپین"
+   ]
+  },
+  {
+   "id": "codal-1653743",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:10:34+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "وآرین",
+   "نام شرکت": "گروه توسعه اقتصادی آرین",
+   "title": "افشای اطلاعات بااهمیت - (سایر اطلاعات بااهمیت - درج شرکت پارس پرند دیبا در فرابورس- گروه ب) منتهی به سال مالی ۱۴۰۵/۱۲/۲۹",
+   "نوع": "افشای اطلاعات بااهمیت",
+   "شمارهٔ پیگیری": 1653743,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=OOObOOOmACeYz1tQQQaQQQtcFvinQQQaQQQY1nMg%3d%3d&rt=2&let=11&ct=0&ft=-1",
+   "symbols": [
+    "وآرین"
+   ]
+  },
+  {
+   "id": "codal-1654164",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:09:20+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "ثمین",
+   "نام شرکت": "ثروت افزون ثمین",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۱۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654164,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=GN2z1WR9Zd4qJl39QtG1vQ%3d%3d&rt=2&let=121&ct=5&ft=4",
+   "symbols": [
+    "ثمین"
+   ]
+  },
+  {
+   "id": "codal-1653913",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:08:36+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "کسرام",
+   "نام شرکت": "پارس سرام",
+   "title": "آگهی دعوت به مجمع عمومی عادی بطور فوق العاده",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1653913,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=nxr0QQQaQQQf3DyzhWNttN3IyFpg%3d%3d&rt=0&let=17&ct=0&ft=-1",
+   "symbols": [
+    "کسرام"
+   ]
+  },
+  {
+   "id": "codal-1654158",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:07:53+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "وفارس",
+   "نام شرکت": "سرمایه گذاری ارزش آفرین پایدار خلیج فارس",
+   "title": "آگهی دعوت به مجمع عمومی عادی سالیانه دوره ۱۲ ماهه منتهی به ۱۴۰۲/۱۲/۲۹",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654158,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=pwCVBzWC1tQVMG8akx77QQ%3d%3d&rt=2&let=16&ct=0&ft=-1",
+   "symbols": [
+    "وفارس"
+   ]
+  },
+  {
+   "id": "codal-1654159",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:07:44+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "داریک بازار",
+   "نام شرکت": "اختصاصی بازارگردانی میزان داریک",
+   "title": "آگهی دعوت به مجمع صندوق سرمایه گذاری در تاریخ ۱۴۰۵/۰۹/۲۱",
+   "نوع": "مجمع",
+   "شمارهٔ پیگیری": 1654159,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=FPXxUhITlbG9XXJPsbOTyw%3d%3d&rt=2&let=121&ct=5&ft=7",
+   "symbols": [
+    "داریک بازار"
+   ]
+  },
+  {
+   "id": "codal-1653271",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:01:36+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "وسدید",
+   "نام شرکت": "گروه صنعتی سدید",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۶/۳۱ (حسابرسی شده) (شرکت توسعه سازه های دریائی تسدید)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1653271,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=WH5bpnwHn3br5D2QWTVwYg%3d%3d&rt=0&let=6&ct=0&ft=-1",
+   "symbols": [
+    "وسدید"
+   ]
+  },
+  {
+   "id": "codal-1653958",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:01:10+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "فارمانی",
+   "نام شرکت": "بخشی آرمان آتی",
+   "title": "صورتهای مالی سال مالی منتهی به ۱۴۰۵/۰۷/۳۰ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1653958,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=ARwQDV9NR5YkaLiQQQaQQQ7AHmww%3d%3d&rt=2&let=6&ct=5&ft=4",
+   "symbols": [
+    "فارمانی"
+   ]
+  },
+  {
+   "id": "codal-1653904",
+   "source": "کدال",
+   "published_at": "2026-12-09T15:00:31+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "رضوی بازار",
+   "نام شرکت": "اختصاصی بازارگردانی فخر رضوی",
+   "title": "اطلاعات و صورتهای مالی میاندورهای دوره ۶ ماهه منتهی به ۱۴۰۵/۰۳/۳۱ (حسابرسی شده)",
+   "نوع": "صورت مالی",
+   "شمارهٔ پیگیری": 1653904,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=73Wf6ctNW4BgYmhaOOObOOOHQQQaQQQMRg%3d%3d&rt=2&let=6&ct=5&ft=7",
+   "symbols": [
+    "رضوی بازار"
+   ]
+  },
+  {
+   "id": "codal-1654139",
+   "source": "کدال",
+   "published_at": "2026-12-09T14:57:53+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "حیات",
+   "نام شرکت": "بیمه زندگی مفید",
+   "title": "نتایج حاصل از فروش حق تقدم های استفاده نشده",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654139,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=Tabj7rk4VLaFMGcrOOObOOOQ6Jgw%3d%3d&rt=6&let=119&ct=0&ft=-1",
+   "symbols": [
+    "حیات"
+   ]
+  },
+  {
+   "id": "codal-1653842",
+   "source": "کدال",
+   "published_at": "2026-12-09T14:52:50+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "جوین",
+   "نام شرکت": "کشت و صنعت جوین",
+   "title": "مشخصات کمیته حسابرسی و واحد حسابرسی داخلی",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1653842,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=nTcAqX0kkbfUsJ7HC5OOwA%3d%3d&rt=0&let=60&ct=0&ft=-1",
+   "symbols": [
+    "جوین"
+   ]
+  },
+  {
+   "id": "codal-1654069",
+   "source": "کدال",
+   "published_at": "2026-12-09T14:52:47+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "جوین",
+   "نام شرکت": "کشت و صنعت جوین",
+   "title": "مشخصات کمیته ریسک",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1654069,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=88DggQ80OOObOOOdW2TTaEyF7HGA%3d%3d&rt=0&let=260&ct=0&ft=-1",
+   "symbols": [
+    "جوین"
+   ]
+  },
+  {
+   "id": "codal-1653995",
+   "source": "کدال",
+   "published_at": "2026-12-09T14:52:44+03:30",
+   "fetched_at_utc": "2026-12-09T11:54:11Z",
+   "نماد": "جوین",
+   "نام شرکت": "کشت و صنعت جوین",
+   "title": "کمیته انتصابات",
+   "نوع": "سایر",
+   "شمارهٔ پیگیری": 1653995,
+   "url": "https://www.codal.ir/Reports/Decision.aspx?LetterSerial=G4P4yZnOBCHyMW0xr8gw3g%3d%3d&rt=0&let=248&ct=0&ft=-1",
+   "symbols": [
+    "جوین"
+   ]
+  }
+ ]
+}

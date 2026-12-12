@@ -1,0 +1,27 @@
+{
+ "published_at_utc": "2026-12-12T12:11:10Z",
+ "channel": null,
+ "chat_id_known": false,
+ "send_raw_alerts": false,
+ "rules": {
+  "version": "2026-12-09",
+  "updated_at_utc": "2026-12-09T10:08:29Z",
+  "loaded_at_utc": "2026-12-12T12:07:35Z",
+  "rules": 7,
+  "watch": 238
+ },
+ "verdicts": {
+  "updated_at_utc": "2026-10-03T08:04:53Z",
+  "polled_at_utc": "2026-12-12T12:10:40Z",
+  "count": 1
+ },
+ "verdicts_sent_today": 0,
+ "context_symbols": 753,
+ "alerts_today": 26,
+ "errors": {},
+ "last_success_utc": {
+  "rules": "2026-12-12T12:07:35Z",
+  "context": "2026-12-12T12:07:37Z",
+  "verdicts": "2026-12-12T12:10:40Z"
+ }
+}

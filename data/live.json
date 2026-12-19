@@ -1,0 +1,42 @@
+{
+ "published_at_utc": "2026-12-19T18:40:12Z",
+ "endpoints": [
+  {
+   "name": "cloudflared",
+   "url": "https://forming-saints-bon-tri.trycloudflare.com",
+   "priority": 4,
+   "verified_recently": true,
+   "connected_since_utc": "2026-12-19T14:23:50Z",
+   "last_check_ok_utc": "2026-12-19T18:40:01Z",
+   "last_check_passed": true
+  },
+  {
+   "name": "serveo",
+   "url": "https://369d2e38b445fe60-80-210-48-94.serveousercontent.com",
+   "priority": 3,
+   "verified_recently": false,
+   "connected_since_utc": "2026-12-19T18:29:08Z",
+   "last_check_ok_utc": "2026-12-19T18:39:00Z",
+   "last_check_passed": false
+  },
+  {
+   "name": "localhost.run",
+   "url": null,
+   "priority": 1,
+   "verified_recently": false,
+   "connected_since_utc": null,
+   "last_check_ok_utc": null,
+   "last_check_passed": null
+  },
+  {
+   "name": "pinggy",
+   "url": null,
+   "priority": 2,
+   "verified_recently": false,
+   "connected_since_utc": null,
+   "last_check_ok_utc": null,
+   "last_check_passed": null
+  }
+ ],
+ "bot_version": "4.10.1"
+}

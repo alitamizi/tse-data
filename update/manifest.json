@@ -1,0 +1,6 @@
+{
+ "version": "4.10.1",
+ "url": "https://raw.githubusercontent.com/alitamizi/tse-data/main/update/tse_bot.py",
+ "sha256": "008d77fbf09668cdb48416fb8b101b83231f956e2435b7e4282d608caa767bfa",
+ "notes": "تاریخچهٔ خام هر ۲۰ ساعت دوباره گرفته می‌شود تا روزهای تازه به نمادهای خارج از پنل برسد"
+}

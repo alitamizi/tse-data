@@ -1,0 +1,1952 @@
+{
+ "fetched_at_utc": "2027-01-01T09:36:54Z",
+ "last_success_utc": {
+  "news:بورس‌نیوز": "2027-01-01T09:36:54Z",
+  "news:سنا": "2027-01-01T09:36:54Z",
+  "news:دنیای اقتصاد": "2027-01-01T09:36:54Z",
+  "news:اکوایران": "2027-01-01T09:36:54Z",
+  "news:تسنیم": "2027-01-01T09:36:54Z",
+  "news:ایرنا": "2027-01-01T09:36:54Z",
+  "news:ایسنا": "2027-01-01T09:36:54Z",
+  "news:اقتصادآنلاین": "2027-01-01T09:36:54Z",
+  "news:تجارت‌نیوز": "2027-01-01T09:36:54Z",
+  "news:نبض بورس": "2027-01-01T09:36:54Z"
+ },
+ "errors": {
+  "فارس": "2027-01-01T09:36:54Z SSLError https://www.farsnews.ir"
+ },
+ "items": [
+  {
+   "id": "news-981f9532bfd93c70",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:34:05Z",
+   "fetched_at_utc": "2027-01-01T09:36:54Z",
+   "title": "پیام پزشکیان به مناسبت آغاز سال 2027",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786273/%D9%BE%DB%8C%D8%A7%D9%85-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B3%D8%A7%D9%84-2027",
+   "symbols": [
+    "آغاز"
+   ]
+  },
+  {
+   "id": "news-96d08c8bd0b9a31a",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:32:57Z",
+   "fetched_at_utc": "2027-01-01T09:36:54Z",
+   "title": "ایراد مرکز پژوهشها به لایحه افزایش حقوق بازنشستگان از محل رفاهیات",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786266/%D8%A7%DB%8C%D8%B1%D8%A7%D8%AF-%D9%85%D8%B1%DA%A9%D8%B2-%D9%BE%DA%98%D9%88%D9%87%D8%B4-%D9%87%D8%A7-%D8%A8%D9%87-%D9%84%D8%A7%DB%8C%D8%AD%D9%87-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AD%D9%82%D9%88%D9%82-%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86-%D8%A7%D8%B2-%D9%85%D8%AD%D9%84-%D8%B1%D9%81%D8%A7%D9%87%DB%8C%D8%A7%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-11a586c33f25553d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:32:02Z",
+   "fetched_at_utc": "2027-01-01T09:36:54Z",
+   "title": "موکب شهید باکری تبریز؛ فراتر از خدمترسانی اربعین",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786176/%D9%85%D9%88%DA%A9%D8%A8-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A8%D8%A7%DA%A9%D8%B1%DB%8C-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AE%D8%AF%D9%85%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%D8%B1%D8%A8%D8%B9%DB%8C%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-00a87564dd854f2e",
+   "source": "ایرنا",
+   "published_at": "2027-01-01T09:35:00Z",
+   "fetched_at_utc": "2027-01-01T09:36:54Z",
+   "title": "سهمیه سوخت متناسب با عملیات معادن باشد/نیاز روزانه به ۸ میلیون لیتر گازوئیل",
+   "url": "https://www.irna.ir/news/86363555/%D8%B3%D9%87%D9%85%DB%8C%D9%87-%D8%B3%D9%88%D8%AE%D8%AA-%D9%85%D8%AA%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%A7-%D8%B9%D9%85%D9%84%DB%8C%D8%A7%D8%AA-%D9%85%D8%B9%D8%A7%D8%AF%D9%86-%D8%A8%D8%A7%D8%B4%D8%AF-%D9%86%DB%8C%D8%A7%D8%B2-%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D9%87-%D8%A8%D9%87-%DB%B8-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-7a80f3ec326c635d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:30:37Z",
+   "fetched_at_utc": "2027-01-01T09:31:45Z",
+   "title": "ماموستا رستمی: مسئولان با صبر و سعهصدر پاسخگوی مطالبات مردم باشند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786269/%D9%85%D8%A7%D9%85%D9%88%D8%B3%D8%AA%D8%A7-%D8%B1%D8%B3%D8%AA%D9%85%DB%8C-%D9%85%D8%B3%D8%A6%D9%88%D9%84%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B5%D8%A8%D8%B1-%D9%88-%D8%B3%D8%B9%D9%87-%D8%B5%D8%AF%D8%B1-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88%DB%8C-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D8%A7%D8%B4%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-12a0238084e2f57d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:28:53Z",
+   "fetched_at_utc": "2027-01-01T09:31:45Z",
+   "title": "هادیانپور: 18 دستگاه در اجرای قانون هوای پاک مسئولیت دارند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786072/%D9%87%D8%A7%D8%AF%DB%8C%D8%A7%D9%86-%D9%BE%D9%88%D8%B1-18-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%AF%D8%B1-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%87%D9%88%D8%A7%DB%8C-%D9%BE%D8%A7%DA%A9-%D9%85%D8%B3%D8%A6%D9%88%D9%84%DB%8C%D8%AA-%D8%AF%D8%A7%D8%B1%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-ad2604793f575e07",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:28:49Z",
+   "fetched_at_utc": "2027-01-01T09:31:45Z",
+   "title": "امنیت پایدار خراسان جنوبی حاصل همافزایی و تعامل سازنده 3 قوه است",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786261/%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%AD%D8%A7%D8%B5%D9%84-%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%DB%8C-%D9%88-%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%B3%D8%A7%D8%B2%D9%86%D8%AF%D9%87-3-%D9%82%D9%88%D9%87-%D8%A7%D8%B3%D8%AA",
+   "symbols": [
+    "خراسان",
+    "پایدار"
+   ]
+  },
+  {
+   "id": "news-1517f7b93219857f",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:28:05Z",
+   "fetched_at_utc": "2027-01-01T09:31:45Z",
+   "title": "بارش 121.5 میلیمتر باران در 6 ساعت در میناب/ نجات 4 نفر از سیلاب",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786244/%D8%A8%D8%A7%D8%B1%D8%B4-121-5-%D9%85%DB%8C%D9%84%DB%8C-%D9%85%D8%AA%D8%B1-%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-6-%D8%B3%D8%A7%D8%B9%D8%AA-%D8%AF%D8%B1-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D9%86%D8%AC%D8%A7%D8%AA-4-%D9%86%D9%81%D8%B1-%D8%A7%D8%B2-%D8%B3%DB%8C%D9%84%D8%A7%D8%A8",
+   "symbols": [
+    "باران"
+   ]
+  },
+  {
+   "id": "news-c7bd7a91bcbc2658",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:27:47Z",
+   "fetched_at_utc": "2027-01-01T09:31:45Z",
+   "title": "بصیرت و استقامت 2 ویژگی مهم برای عبور از فتنههاست",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786256/%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D9%88-%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%85%D8%AA-2-%D9%88%DB%8C%DA%98%DA%AF%DB%8C-%D9%85%D9%87%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%D9%81%D8%AA%D9%86%D9%87-%D9%87%D8%A7%D8%B3%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-0c5a0526417efe9d",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T09:25:02Z",
+   "fetched_at_utc": "2027-01-01T09:31:45Z",
+   "title": "فرمان جنجالی ترامپ علیه کوبا / قانون ضدکمونیستی پس از ۷۳ سال دوباره فعال شد",
+   "url": "https://www.eghtesadonline.com/fa/news/2184565/فرمان-جنجالی-ترامپ-علیه-کوبا-قانون-ضدکمونیستی-پس-از-73-سال-دوباره-فعال-شد",
+   "symbols": []
+  },
+  {
+   "id": "news-2a1a3bf563ce3f5d",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T09:15:00Z",
+   "fetched_at_utc": "2027-01-01T09:26:45Z",
+   "title": "«مدیریت بار»؛ راهکار تازه مانا انرژی برای عبور از ناترازی انرژی",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-130/161864-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1-%D8%AA%D8%A7%D8%B2%D9%87-%D9%85%D8%A7%D9%86%D8%A7-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%D9%86%D8%A7%D8%AA%D8%B1%D8%A7%D8%B2%DB%8C-%D8%A7%D9%86%D8%B1%DA%98%DB%8C",
+   "symbols": [
+    "انرژی",
+    "مدیریت",
+    "مانا"
+   ]
+  },
+  {
+   "id": "news-5366cb5ac7f196c7",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T09:14:27Z",
+   "fetched_at_utc": "2027-01-01T09:26:45Z",
+   "title": "سه دریانورد پس از حمله به نفتکش در تنگه هرمز مفقود شدند",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-107/161867-%D8%B3%D9%87-%D8%AF%D8%B1%DB%8C%D8%A7%D9%86%D9%88%D8%B1%D8%AF-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D8%AF%D8%B1-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D9%85%D9%81%D9%82%D9%88%D8%AF-%D8%B4%D8%AF%D9%86%D8%AF",
+   "symbols": [
+    "هرمز"
+   ]
+  },
+  {
+   "id": "news-ff9b6add52d44b0c",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:23:07Z",
+   "fetched_at_utc": "2027-01-01T09:26:45Z",
+   "title": "آتشسوزی در یک واحد مسکونی اهواز بر اثر استخراج غیرمجاز رمزارز",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786232/%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%AF%D8%B1-%DB%8C%DA%A9-%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%A8%D8%B1-%D8%A7%D8%AB%D8%B1-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%B1%D9%85%D8%B2%D8%A7%D8%B1%D8%B2",
+   "symbols": []
+  },
+  {
+   "id": "news-cb43bb16b07cf07c",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:21:47Z",
+   "fetched_at_utc": "2027-01-01T09:26:45Z",
+   "title": "بازگشت محمدی به تمرینات سپاهان/ غیبت ادامهدار آلوز در اردوی کیش",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786217/%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D8%A8%D9%87-%D8%AA%D9%85%D8%B1%DB%8C%D9%86%D8%A7%D8%AA-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%BA%DB%8C%D8%A8%D8%AA-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AF%D8%A7%D8%B1-%D8%A2%D9%84%D9%88%D8%B2-%D8%AF%D8%B1-%D8%A7%D8%B1%D8%AF%D9%88%DB%8C-%DA%A9%DB%8C%D8%B4",
+   "symbols": []
+  },
+  {
+   "id": "news-0efbb9cdb63299df",
+   "source": "ایسنا",
+   "published_at": "2027-01-01T09:22:03Z",
+   "fetched_at_utc": "2027-01-01T09:26:45Z",
+   "title": "برخی فروشندگان کالابرگ باز هم از مطالبات معوق گلایه دارند",
+   "url": "https://www.isna.ir/news/1405101106613/%D8%A8%D8%B1%D8%AE%DB%8C-%D9%81%D8%B1%D9%88%D8%B4%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%DA%A9%D8%A7%D9%84%D8%A7%D8%A8%D8%B1%DA%AF-%D8%A8%D8%A7%D8%B2-%D9%87%D9%85-%D8%A7%D8%B2-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D8%A7%D8%AA-%D9%85%D8%B9%D9%88%D9%82-%DA%AF%D9%84%D8%A7%DB%8C%D9%87-%D8%AF%D8%A7%D8%B1%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-bcc8dbc5f46d8f2d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:20:58Z",
+   "fetched_at_utc": "2027-01-01T09:21:41Z",
+   "title": "هشدار هواشناسی درباره بارش برف و افت دما در خراسان شمالی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786263/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%87%D9%88%D8%A7%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D9%88-%D8%A7%D9%81%D8%AA-%D8%AF%D9%85%D8%A7-%D8%AF%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B4%D9%85%D8%A7%D9%84%DB%8C",
+   "symbols": [
+    "خراسان"
+   ]
+  },
+  {
+   "id": "news-0d5544cef029d56a",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:20:00Z",
+   "fetched_at_utc": "2027-01-01T09:21:41Z",
+   "title": "از جدال نفسگیر روی تشک تا طلای قهرمانی؛ روایت ناگفته مبین عظیمی+فیلم",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786243/%D8%A7%D8%B2-%D8%AC%D8%AF%D8%A7%D9%84-%D9%86%D9%81%D8%B3-%DA%AF%DB%8C%D8%B1-%D8%B1%D9%88%DB%8C-%D8%AA%D8%B4%DA%A9-%D8%AA%D8%A7-%D8%B7%D9%84%D8%A7%DB%8C-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%86%D8%A7%DA%AF%D9%81%D8%AA%D9%87-%D9%85%D8%A8%DB%8C%D9%86-%D8%B9%D8%B8%DB%8C%D9%85%DB%8C-%D9%81%DB%8C%D9%84%D9%85",
+   "symbols": [
+    "مبین"
+   ]
+  },
+  {
+   "id": "news-12f8cecc54cf8339",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:19:44Z",
+   "fetched_at_utc": "2027-01-01T09:21:41Z",
+   "title": "مدیریت ایمنی در برق استان سمنان با رویکرد پیشگیرانه",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786254/%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-%D8%AF%D8%B1-%D8%A8%D8%B1%D9%82-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B1%D9%88%DB%8C%DA%A9%D8%B1%D8%AF-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%D8%A7%D9%86%D9%87",
+   "symbols": [
+    "مدیریت"
+   ]
+  },
+  {
+   "id": "news-9a50a523e8191407",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:19:00Z",
+   "fetched_at_utc": "2027-01-01T09:21:41Z",
+   "title": "جاده چالوس از ساعت 14 یکطرفه میشود",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786259/%D8%AC%D8%A7%D8%AF%D9%87-%DA%86%D8%A7%D9%84%D9%88%D8%B3-%D8%A7%D8%B2-%D8%B3%D8%A7%D8%B9%D8%AA-14-%DB%8C%DA%A9-%D8%B7%D8%B1%D9%81%D9%87-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-9114938b44d207ee",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:18:22Z",
+   "fetched_at_utc": "2027-01-01T09:21:41Z",
+   "title": "مساجد باید محور حل مسائل فرهنگی و اجتماعی محلات باشند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786249/%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%85%D8%AD%D9%88%D8%B1-%D8%AD%D9%84-%D9%85%D8%B3%D8%A7%D8%A6%D9%84-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D9%88-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D9%85%D8%AD%D9%84%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B4%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-e54e2401f44c37ea",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T09:15:01Z",
+   "fetched_at_utc": "2027-01-01T09:21:41Z",
+   "title": "اسامی رنگ موها و لاک ژلهای غیرمجاز اعلام شد / هنگام خرید مراقب این برندها باشید",
+   "url": "https://www.eghtesadonline.com/fa/news/2184563/اسامی-رنگ-موها-و-لاک-ژل-های-غیرمجاز-اعلام-شد-هنگام-خرید-مراقب-این-برندها-باشید",
+   "symbols": []
+  },
+  {
+   "id": "news-e87a9e8a23515952",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T09:18:37Z",
+   "fetched_at_utc": "2027-01-01T09:21:41Z",
+   "title": "مدارس بدون گرمایش حق پذیرش دانشآموز ندارند",
+   "url": "https://tejaratnews.com/%d9%85%d8%af%d8%a7%d8%b1%d8%b3-%d8%a8%d8%af%d9%88%d9%86-%da%af%d8%b1%d9%85%d8%a7%db%8c%d8%b4-%d8%ad%d9%82-%d9%be%d8%b0%db%8c%d8%b1%d8%b4-%d8%af%d8%a7%d9%86%d8%b4%d8%a2%d9%85%d9%88%d8%b2",
+   "symbols": []
+  },
+  {
+   "id": "news-843da40d8ad569a1",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:15:37Z",
+   "fetched_at_utc": "2027-01-01T09:16:39Z",
+   "title": "برفروبی 3400 کیلومتر از جادههای آذربایجان غربی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786260/%D8%A8%D8%B1%D9%81-%D8%B1%D9%88%D8%A8%DB%8C-3400-%DA%A9%DB%8C%D9%84%D9%88%D9%85%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AC%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-d11242454852df0d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:14:40Z",
+   "fetched_at_utc": "2027-01-01T09:16:39Z",
+   "title": "آخرالزمان؛ عصر فتنهها و آزمون ایمان",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786255/%D8%A2%D8%AE%D8%B1%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%86-%D8%B9%D8%B5%D8%B1-%D9%81%D8%AA%D9%86%D9%87-%D9%87%D8%A7-%D9%88-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%A7%DB%8C%D9%85%D8%A7%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-753695936e8ad1a1",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:13:00Z",
+   "fetched_at_utc": "2027-01-01T09:16:39Z",
+   "title": "تفاهمنامه توسعه زیرساختهای بندر انزلی با کشتیرانی امضا شد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786248/%D8%AA%D9%81%D8%A7%D9%87%D9%85%D9%86%D8%A7%D9%85%D9%87-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A8%D9%86%D8%AF%D8%B1-%D8%A7%D9%86%D8%B2%D9%84%DB%8C-%D8%A8%D8%A7-%DA%A9%D8%B4%D8%AA%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%A7%D9%85%D8%B6%D8%A7-%D8%B4%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-691214d236d41640",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:11:56Z",
+   "fetched_at_utc": "2027-01-01T09:16:39Z",
+   "title": "ببینید| ارتش: 2 نفتکش متخلف در شرق هرمز آتش گرفتند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786250/%D8%A8%D8%A8%DB%8C%D9%86%DB%8C%D8%AF-%D8%A7%D8%B1%D8%AA%D8%B4-2-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%B4%D8%B1%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%A2%D8%AA%D8%B4-%DA%AF%D8%B1%D9%81%D8%AA%D9%86%D8%AF",
+   "symbols": [
+    "هرمز",
+    "آتش"
+   ]
+  },
+  {
+   "id": "news-abcdb2f31b456d0d",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T09:15:47Z",
+   "fetched_at_utc": "2027-01-01T09:16:39Z",
+   "title": "ثبت بینالمللی ۶ گونه جدید زعفران؛ شناسایی تنوع ژنتیکی از زاگرس تا البرز",
+   "url": "https://tejaratnews.com/%d8%ab%d8%a8%d8%aa-%d8%a8%db%8c%d9%86%d8%a7%d9%84%d9%85%d9%84%d9%84%db%8c-%db%b6-%da%af%d9%88%d9%86%d9%87-%d8%ac%d8%af%db%8c%d8%af-%d8%b2%d8%b9%d9%81%d8%b1%d8%a7%d9%86%d8%9b-%d8%b4%d9%86",
+   "symbols": [
+    "البرز"
+   ]
+  },
+  {
+   "id": "news-29de1b7ed6b2339e",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T09:12:13Z",
+   "fetched_at_utc": "2027-01-01T09:16:39Z",
+   "title": "آمریکا هر گونه حمله به ایران را تکذیب کرد",
+   "url": "https://tejaratnews.com/%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%87%d8%b1-%da%af%d9%88%d9%86%d9%87-%d8%ad%d9%85%d9%84%d9%87-%d8%a8%d9%87-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b1%d8%a7-%d8%aa%da%a9%d8%b0%db%8c%d8%a8-%da%a9%d8%b1",
+   "symbols": []
+  },
+  {
+   "id": "news-4f81a6b0b958b262",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:10:14Z",
+   "fetched_at_utc": "2027-01-01T09:11:35Z",
+   "title": "پاسخ عزیزی به توهمات آمریکاییها: ترامپ گور خود را کَند!",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786252/%D9%BE%D8%A7%D8%B3%D8%AE-%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%A8%D9%87-%D8%AA%D9%88%D9%87%D9%85%D8%A7%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%87%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%DA%AF%D9%88%D8%B1-%D8%AE%D9%88%D8%AF-%D8%B1%D8%A7-%DA%A9%D9%8E%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-9787babfb0082582",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:03:04Z",
+   "fetched_at_utc": "2027-01-01T09:11:35Z",
+   "title": "گزارش| پس از 37 سال؛ بیمارستان پلان چابهار تا پایان سال تکمیل میشود؟",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786239/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%BE%D8%B3-%D8%A7%D8%B2-37-%D8%B3%D8%A7%D9%84-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%BE%D9%84%D8%A7%D9%86-%DA%86%D8%A7%D8%A8%D9%87%D8%A7%D8%B1-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B3%D8%A7%D9%84-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-94baa7043844eb1c",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T09:10:22Z",
+   "fetched_at_utc": "2027-01-01T09:11:35Z",
+   "title": "پایان اسناد کاغذی در مرز ترکیه از امروز",
+   "url": "https://tejaratnews.com/%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d8%a7%d8%b3%d9%86%d8%a7%d8%af-%da%a9%d8%a7%d8%ba%d8%b0%db%8c-%d8%af%d8%b1-%d9%85%d8%b1%d8%b2-%d8%aa%d8%b1%da%a9%db%8c%d9%87-%d8%a7%d8%b2-%d8%a7%d9%85%d8%b1%d9%88%d8%b2",
+   "symbols": []
+  },
+  {
+   "id": "news-4ffa8436b7fd6989",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T09:08:28Z",
+   "fetched_at_utc": "2027-01-01T09:11:35Z",
+   "title": "بیتکوین برای دومین سال متوالی با افت سالانه روبهرو شد",
+   "url": "https://tejaratnews.com/%d8%a8%db%8c%d8%aa%da%a9%d9%88%db%8c%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d9%88%d9%85%db%8c%d9%86-%d8%b3%d8%a7%d9%84-%d9%85%d8%aa%d9%88%d8%a7%d9%84%db%8c-%d8%a8%d8%a7-%d8%a7%d9%81%d8%aa",
+   "symbols": []
+  },
+  {
+   "id": "news-60583829930bf0ff",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T09:03:51Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "اتحادیه اروپا واردات LNG روسیه را بهطور کامل ممنوع کرد",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-107/161866-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%DB%8C%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D9%88%D8%A7%D8%B1%D8%AF%D8%A7%D8%AA-lng-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B7%D9%88%D8%B1-%DA%A9%D8%A7%D9%85%D9%84-%D9%85%D9%85%D9%86%D9%88%D8%B9-%DA%A9%D8%B1%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-0cc5a6785d495b2c",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T08:50:32Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "هشدار راهداری به رانندگان؛ بارش برف و باران در محورهای ۱۷ استان",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D9%81%D8%B1-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C-177/161865-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%B1%D8%A7%D9%87%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87-%D8%B1%D8%A7%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D9%88-%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%DB%B1%DB%B7-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86",
+   "symbols": [
+    "باران"
+   ]
+  },
+  {
+   "id": "news-28f39fdda804896a",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:05:35Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "نجات نفسهای نخستین؛ نوزاد یکروزه در شاهرود از خفگی رهایی یافت",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786247/%D9%86%D8%AC%D8%A7%D8%AA-%D9%86%D9%81%D8%B3-%D9%87%D8%A7%DB%8C-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D9%86%D9%88%D8%B2%D8%A7%D8%AF-%DB%8C%DA%A9-%D8%B1%D9%88%D8%B2%D9%87-%D8%AF%D8%B1-%D8%B4%D8%A7%D9%87%D8%B1%D9%88%D8%AF-%D8%A7%D8%B2-%D8%AE%D9%81%DA%AF%DB%8C-%D8%B1%D9%87%D8%A7%DB%8C%DB%8C-%DB%8C%D8%A7%D9%81%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-5343f8874095efe5",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:05:23Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "واکنش مدیرعامل مس سونگون به حواشی دیدار با پالایش نفت اصفهان",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786245/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B3-%D8%B3%D9%88%D9%86%DA%AF%D9%88%D9%86-%D8%A8%D9%87-%D8%AD%D9%88%D8%A7%D8%B4%DB%8C-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%BE%D8%A7%D9%84%D8%A7%DB%8C%D8%B4-%D9%86%D9%81%D8%AA-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86",
+   "symbols": [
+    "پالایش"
+   ]
+  },
+  {
+   "id": "news-c2b1c8e949c9b3b6",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:04:44Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "مصلاییپور: سطح مسابقات کشتی بالاست؛ حقی از کسی ضایع نشد+فیلم",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786226/%D9%85%D8%B5%D9%84%D8%A7%DB%8C%DB%8C-%D9%BE%D9%88%D8%B1-%D8%B3%D8%B7%D8%AD-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA-%D8%AD%D9%82%DB%8C-%D8%A7%D8%B2-%DA%A9%D8%B3%DB%8C-%D8%B6%D8%A7%DB%8C%D8%B9-%D9%86%D8%B4%D8%AF-%D9%81%DB%8C%D9%84%D9%85",
+   "symbols": []
+  },
+  {
+   "id": "news-f562e83135a5cf9a",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:03:48Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "موکب شهید باکری تبریز؛از خدمت رسانی در اربعین تا خدمات اجتماعی",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786241/%D9%85%D9%88%DA%A9%D8%A8-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A8%D8%A7%DA%A9%D8%B1%DB%8C-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D8%A7%D8%B2-%D8%AE%D8%AF%D9%85%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B1%D8%A8%D8%B9%DB%8C%D9%86-%D8%AA%D8%A7-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-ca3e66e6d378a076",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:03:04Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "گزارش| پس از 35 سال؛ بیمارستان پلان چابهار تا پایان سال تکمیل میشود؟",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786239/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4-%D9%BE%D8%B3-%D8%A7%D8%B2-35-%D8%B3%D8%A7%D9%84-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%BE%D9%84%D8%A7%D9%86-%DA%86%D8%A7%D8%A8%D9%87%D8%A7%D8%B1-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B3%D8%A7%D9%84-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-1fbd7f37e9139d0f",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:02:32Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "مربی مس سونگون: به برد قبل از مصاف با گهرزمین نیاز داشتیم",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786242/%D9%85%D8%B1%D8%A8%DB%8C-%D9%85%D8%B3-%D8%B3%D9%88%D9%86%DA%AF%D9%88%D9%86-%D8%A8%D9%87-%D8%A8%D8%B1%D8%AF-%D9%82%D8%A8%D9%84-%D8%A7%D8%B2-%D9%85%D8%B5%D8%A7%D9%81-%D8%A8%D8%A7-%DA%AF%D9%87%D8%B1%D8%B2%D9%85%DB%8C%D9%86-%D9%86%DB%8C%D8%A7%D8%B2-%D8%AF%D8%A7%D8%B4%D8%AA%DB%8C%D9%85",
+   "symbols": []
+  },
+  {
+   "id": "news-027bb7764180c64b",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T09:02:04Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "انهدام باند ارتشا در شهرداری شهریار؛ 9 کارمند بازداشت شدند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786168/%D8%A7%D9%86%D9%87%D8%AF%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D8%AF-%D8%A7%D8%B1%D8%AA%D8%B4%D8%A7-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%B4%D9%87%D8%B1%DB%8C%D8%A7%D8%B1-9-%DA%A9%D8%A7%D8%B1%D9%85%D9%86%D8%AF-%D8%A8%D8%A7%D8%B2%D8%AF%D8%A7%D8%B4%D8%AA-%D8%B4%D8%AF%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-64b422f7e40fcbf8",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T09:03:34Z",
+   "fetched_at_utc": "2027-01-01T09:06:31Z",
+   "title": "فروش اقساطی کیامسی ایگل در دی ۱۴۰۵/ جزئیات پیشپرداخت و اقساط ۱۲ و ۲۴ ماهه",
+   "url": "https://www.eghtesadonline.com/fa/news/2184562/فروش-اقساطی-کی-ام-سی-ایگل-در-دی-1405-جزئیات-پیش-پرداخت-و-اقساط-12-و-24-ماهه",
+   "symbols": []
+  },
+  {
+   "id": "news-f388606943c7ab34",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:58:36Z",
+   "fetched_at_utc": "2027-01-01T09:01:31Z",
+   "title": "محورهای مواصلاتی زنجان باز است؛ ضرورت زنجیر چرخ برای جادههای کوهستانی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786240/%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%A7%D8%B5%D9%84%D8%A7%D8%AA%DB%8C-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA-%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1-%DA%86%D8%B1%D8%AE-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D9%88%D9%87%D8%B3%D8%AA%D8%A7%D9%86%DB%8C",
+   "symbols": [
+    "زنجان"
+   ]
+  },
+  {
+   "id": "news-671c1f6b67b02904",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:59:48Z",
+   "fetched_at_utc": "2027-01-01T09:01:31Z",
+   "title": "شرایط ثبت نام کرمان موتور دی ۱۴۰۵ / بدون قرعهکشی و با اقساط ۲۴ ماهه خودرو بخرید + تحویل ۳۰ روزه",
+   "url": "https://www.eghtesadonline.com/fa/news/2184561/شرایط-ثبت-نام-کرمان-موتور-دی-1405-بدون-قرعه-کشی-و-با-اقساط-24-ماهه-خودرو-بخرید-تحویل-30-روزه",
+   "symbols": [
+    "کرمان",
+    "خودرو"
+   ]
+  },
+  {
+   "id": "news-e6a40dc7471dcecb",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:57:05Z",
+   "fetched_at_utc": "2027-01-01T09:01:31Z",
+   "title": "تصمیم تازه مجلس برای بازار گرمایش / تولید بخاریهای پرمصرف متوقف میشود",
+   "url": "https://www.eghtesadonline.com/fa/news/2184560/تصمیم-تازه-مجلس-برای-بازار-گرمایش-تولید-بخاری-های-پرمصرف-متوقف-می-شود",
+   "symbols": [
+    "تصمیم"
+   ]
+  },
+  {
+   "id": "news-8fd94a23036c4705",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:55:25Z",
+   "fetched_at_utc": "2027-01-01T08:56:26Z",
+   "title": "استان سمنان در آغوش سرد زمستان؛ ارتفاعات شمالی سفیدپوش شد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786230/%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D8%BA%D9%88%D8%B4-%D8%B3%D8%B1%D8%AF-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D8%B3%D9%81%DB%8C%D8%AF%D9%BE%D9%88%D8%B4-%D8%B4%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-12f94dadc8ab6280",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:53:26Z",
+   "fetched_at_utc": "2027-01-01T08:56:26Z",
+   "title": "اجرای طرح مرغ سایز در لرستان؛ مرغهای بالای 2 کیلوگرم قطعهبندی میشود",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786236/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B7%D8%B1%D8%AD-%D9%85%D8%B1%D8%BA-%D8%B3%D8%A7%DB%8C%D8%B2-%D8%AF%D8%B1-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%D8%BA-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D9%84%D8%A7%DB%8C-2-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85-%D9%82%D8%B7%D8%B9%D9%87-%D8%A8%D9%86%D8%AF%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-21a1a103abef686d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:53:00Z",
+   "fetched_at_utc": "2027-01-01T08:56:26Z",
+   "title": "رونمایی از کتاب فلسفه علوم اجتماعی الکساندر روزنبرگ",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3785114/%D8%B1%D9%88%D9%86%D9%85%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%DA%A9%D8%AA%D8%A7%D8%A8-%D9%81%D9%84%D8%B3%D9%81%D9%87-%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%A7%D9%84%DA%A9%D8%B3%D8%A7%D9%86%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%86%D8%A8%D8%B1%DA%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-8bb453b623aadf91",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T08:48:36Z",
+   "fetched_at_utc": "2027-01-01T08:51:25Z",
+   "title": "ترامپ یک قانون علیه کوبا فعال کرد",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D9%81%DB%8C%D8%AF-%D8%AC%D9%87%D8%A7%D9%86-82/4318050-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%DB%8C%DA%A9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B9%D9%84%DB%8C%D9%87-%DA%A9%D9%88%D8%A8%D8%A7-%D9%81%D8%B9%D8%A7%D9%84-%DA%A9%D8%B1%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-0168fc5f0be97c0d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:47:48Z",
+   "fetched_at_utc": "2027-01-01T08:51:25Z",
+   "title": "معرفی برترینهای پنج وزن دوم رقابتهای کشتی آزاد قهرمانی کشور",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786235/%D9%85%D8%B9%D8%B1%D9%81%DB%8C-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC-%D9%88%D8%B2%D9%86-%D8%AF%D9%88%D9%85-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
+   "symbols": []
+  },
+  {
+   "id": "news-9b37b3cfb4f2ef50",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:45:27Z",
+   "fetched_at_utc": "2027-01-01T08:51:25Z",
+   "title": "مخالفت عربستان با حمله مجدد آمریکا به ایران / ترامپ بدون تضمین ریاض وارد جنگ نمیشود؟",
+   "url": "https://www.eghtesadonline.com/fa/news/2184558/مخالفت-عربستان-با-حمله-مجدد-آمریکا-به-ایران-ترامپ-بدون-تضمین-ریاض-وارد-جنگ-نمی-شود",
+   "symbols": []
+  },
+  {
+   "id": "news-5b2a8398a5420b68",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T08:47:32Z",
+   "fetched_at_utc": "2027-01-01T08:51:25Z",
+   "title": "۲ هفته رویایی برف و باران در ایران +نقشه",
+   "url": "https://tejaratnews.com/%db%b2-%d9%87%d9%81%d8%aa%d9%87-%d8%b1%d9%88%db%8c%d8%a7%db%8c%db%8c-%d8%a8%d8%b1%d9%81-%d9%88-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86-%d8%af%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d9%86%d9%82%d8%b4%d9%87",
+   "symbols": [
+    "باران"
+   ]
+  },
+  {
+   "id": "news-042c1b52b8a1416d",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T08:39:50Z",
+   "fetched_at_utc": "2027-01-01T08:46:23Z",
+   "title": "آخرین مهلت ثبت نام در آزمون ارشد ۱۴۰۶ اعلام شد",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318049-%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D9%85%D9%87%D9%84%D8%AA-%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85-%D8%AF%D8%B1-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%A7%D8%B1%D8%B4%D8%AF-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-5febf6b2e4cc252c",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T08:45:00Z",
+   "fetched_at_utc": "2027-01-01T08:46:23Z",
+   "title": "500همت مجوز برای تأمین مالی تولید",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%DA%A9%D9%84%D8%A7%D9%86-186/161862-500%D9%87%D9%85%D8%AA-%D9%85%D8%AC%D9%88%D8%B2-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D9%85%D8%A7%D9%84%DB%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-6b9fcecfdaf7da7e",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T08:44:02Z",
+   "fetched_at_utc": "2027-01-01T08:46:23Z",
+   "title": "وعده وزیر راه برای رفع مشکل آب و خدمات زیربنایی پروژههای مسکن",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D9%81%DB%8C%D8%AF-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%DB%8C-191/161863-%D9%88%D8%B9%D8%AF%D9%87-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B1%D9%81%D8%B9-%D9%85%D8%B4%DA%A9%D9%84-%D8%A2%D8%A8-%D9%88-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B2%DB%8C%D8%B1%D8%A8%D9%86%D8%A7%DB%8C%DB%8C-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D8%B3%DA%A9%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-04fd2897b970d026",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T08:23:23Z",
+   "fetched_at_utc": "2027-01-01T08:46:23Z",
+   "title": "بمباران مناطق غیرنظامی یمن؛ مسجد و محل اسکان کارگران هدف قرار گرفت",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-107/161861-%D8%A8%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%BA%DB%8C%D8%B1%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%DB%8C%D9%85%D9%86-%D9%85%D8%B3%D8%AC%D8%AF-%D9%88-%D9%85%D8%AD%D9%84-%D8%A7%D8%B3%DA%A9%D8%A7%D9%86-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D9%87%D8%AF%D9%81-%D9%82%D8%B1%D8%A7%D8%B1-%DA%AF%D8%B1%D9%81%D8%AA",
+   "symbols": [
+    "هدف"
+   ]
+  },
+  {
+   "id": "news-6e9cd5c370efb1fb",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T08:15:29Z",
+   "fetched_at_utc": "2027-01-01T08:46:23Z",
+   "title": "خبر خوش برای مادران؛ زمان شارژ کارت امید مادر اعلام شد",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%DA%A9%D9%84%D8%A7%D9%86-186/161860-%D8%AE%D8%A8%D8%B1-%D8%AE%D9%88%D8%B4-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%A7%D8%AF%D8%B1%D8%A7%D9%86-%D8%B2%D9%85%D8%A7%D9%86-%D8%B4%D8%A7%D8%B1%DA%98-%DA%A9%D8%A7%D8%B1%D8%AA-%D8%A7%D9%85%DB%8C%D8%AF-%D9%85%D8%A7%D8%AF%D8%B1-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B4%D8%AF",
+   "symbols": [
+    "امید"
+   ]
+  },
+  {
+   "id": "news-405a6a9bf1c7b8e2",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:44:33Z",
+   "fetched_at_utc": "2027-01-01T08:46:23Z",
+   "title": "پرسپولیس - نوراللهی؛ مذاکره برای نیمفصل یا فصل بعد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786219/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%86%D9%88%D8%B1%D8%A7%D9%84%D9%84%D9%87%DB%8C-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%DB%8C%D8%A7-%D9%81%D8%B5%D9%84-%D8%A8%D8%B9%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-0576a7e06d4747d6",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T08:45:28Z",
+   "fetched_at_utc": "2027-01-01T08:46:23Z",
+   "title": "بزرگترین شرکت های تولیدکننده قیر در جهان + مقایسه!",
+   "url": "https://tejaratnews.com/%d8%a8%d8%b2%d8%b1%da%af%d8%aa%d8%b1%db%8c%d9%86-%d8%b4%d8%b1%da%a9%d8%aa-%d9%87%d8%a7%db%8c-%d8%aa%d9%88%d9%84%db%8c%d8%af%da%a9%d9%86%d9%86%d8%af%d9%87-%d9%82%db%8c%d8%b1-%d8%af%d8%b1-%d8%ac%d9%87",
+   "symbols": []
+  },
+  {
+   "id": "news-eb2b33057861dbcf",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T08:42:11Z",
+   "fetched_at_utc": "2027-01-01T08:46:23Z",
+   "title": "توزیع لاستیک و روغن موتور دولتی در تهران",
+   "url": "https://tejaratnews.com/%d8%aa%d9%88%d8%b2%db%8c%d8%b9-%d9%84%d8%a7%d8%b3%d8%aa%db%8c%da%a9-%d9%88-%d8%b1%d9%88%d8%ba%d9%86-%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%af%d9%88%d9%84%d8%aa%db%8c-%d8%af%d8%b1-%d8%aa%d9%87%d8%b1%d8%a7",
+   "symbols": []
+  },
+  {
+   "id": "news-79efcddd337bc033",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T08:30:00Z",
+   "fetched_at_utc": "2027-01-01T08:41:21Z",
+   "title": "چرنوبیل هوش مصنوعی چگونه ممکن است رخ دهد؟",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4318029-%DA%86%D8%B1%D9%86%D9%88%D8%A8%DB%8C%D9%84-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D9%85%DA%A9%D9%86-%D8%A7%D8%B3%D8%AA-%D8%B1%D8%AE-%D8%AF%D9%87%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-6f8fa2f6efdbcbef",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:40:57Z",
+   "fetched_at_utc": "2027-01-01T08:41:21Z",
+   "title": "مراسم سالگرد شهادت شهید حاج قاسم سلیمانی",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786030/%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%B3%D8%A7%D9%84%DA%AF%D8%B1%D8%AF-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B4%D9%87%DB%8C%D8%AF-%D8%AD%D8%A7%D8%AC-%D9%82%D8%A7%D8%B3%D9%85-%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86%DB%8C",
+   "symbols": [
+    "قاسم"
+   ]
+  },
+  {
+   "id": "news-2b6a4c22548f25b8",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:40:22Z",
+   "fetched_at_utc": "2027-01-01T08:41:21Z",
+   "title": "قرار همدلی مردم خراسان جنوبی در شبهای سرد",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786202/%D9%82%D8%B1%D8%A7%D8%B1-%D9%87%D9%85%D8%AF%D9%84%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%A8-%D9%87%D8%A7%DB%8C-%D8%B3%D8%B1%D8%AF",
+   "symbols": [
+    "خراسان"
+   ]
+  },
+  {
+   "id": "news-fd2d6af545395e16",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:37:31Z",
+   "fetched_at_utc": "2027-01-01T08:41:21Z",
+   "title": "آموزش رایگان دانشآموزان روستایی لرستان با مدرسه تلویزیونی اینترنتی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786195/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C%DB%8C-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%AA%D9%84%D9%88%DB%8C%D8%B2%DB%8C%D9%88%D9%86%DB%8C-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-e4cc9106da402015",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:36:52Z",
+   "fetched_at_utc": "2027-01-01T08:41:21Z",
+   "title": "پاریسنژرمن به دنبال تمدید قرارداد دو ستاره خود",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786225/%D9%BE%D8%A7%D8%B1%DB%8C-%D8%B3%D9%86-%DA%98%D8%B1%D9%85%D9%86-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%AA%D9%85%D8%AF%DB%8C%D8%AF-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%AF%D9%88-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D8%AE%D9%88%D8%AF",
+   "symbols": [
+    "ستاره"
+   ]
+  },
+  {
+   "id": "news-0aeafa003bf71d91",
+   "source": "ایرنا",
+   "published_at": "2027-01-01T08:40:15Z",
+   "fetched_at_utc": "2027-01-01T08:41:21Z",
+   "title": "هشدار سیلاب در ۱۲ استان کشور با تداوم بارش برف و باران",
+   "url": "https://www.irna.ir/news/86365101/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%B3%DB%8C%D9%84%D8%A7%D8%A8-%D8%AF%D8%B1-%DB%B1%DB%B2-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%A7-%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D9%88-%D8%A8%D8%A7%D8%B1%D8%A7%D9%86",
+   "symbols": [
+    "تداوم",
+    "باران"
+   ]
+  },
+  {
+   "id": "news-e9dd2959fb584499",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:39:50Z",
+   "fetched_at_utc": "2027-01-01T08:41:21Z",
+   "title": "شارژ کالابرگ این خانوارها از فردا ۱۲ دی ۱۴۰۵ / مشمولان ۲ میلیون تومان میگیرند",
+   "url": "https://www.eghtesadonline.com/fa/news/2184557/شارژ-کالابرگ-این-خانوارها-از-فردا-12-دی-1405-مشمولان-2-میلیون-تومان-می-گیرند",
+   "symbols": [
+    "فردا"
+   ]
+  },
+  {
+   "id": "news-ab78b93c69de72c5",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:36:04Z",
+   "fetched_at_utc": "2027-01-01T08:36:17Z",
+   "title": "ضربان کشتی ایران در انتخابی تیم ملی؛ هیجان بیوقفه در جدال مدعیان+فیلم",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786205/%D8%B6%D8%B1%D8%A8%D8%A7%D9%86-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-%D8%A8%DB%8C-%D9%88%D9%82%D9%81%D9%87-%D8%AF%D8%B1-%D8%AC%D8%AF%D8%A7%D9%84-%D9%85%D8%AF%D8%B9%DB%8C%D8%A7%D9%86-%D9%81%DB%8C%D9%84%D9%85",
+   "symbols": []
+  },
+  {
+   "id": "news-82a9593b4ccade5d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:34:27Z",
+   "fetched_at_utc": "2027-01-01T08:36:17Z",
+   "title": "کیم جونگ اون: به پیشرفت مهمی در رهگیری موشکهای بالستیک دست یافتهایم",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786220/%DA%A9%DB%8C%D9%85-%D8%AC%D9%88%D9%86%DA%AF-%D8%A7%D9%88%D9%86-%D8%A8%D9%87-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA-%D9%85%D9%87%D9%85%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%87%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C-%D8%A8%D8%A7%D9%84%D8%B3%D8%AA%DB%8C%DA%A9-%D8%AF%D8%B3%D8%AA-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-%D8%A7%DB%8C%D9%85",
+   "symbols": []
+  },
+  {
+   "id": "news-8e8e40c47f0f71f0",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:34:22Z",
+   "fetched_at_utc": "2027-01-01T08:36:17Z",
+   "title": "از 14 دیماه بمدت 7 شب تونل پرچم در خیابانهای اصلی تهران برپا میشود",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786222/%D8%A7%D8%B2-14-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87-%D8%A8%D9%85%D8%AF%D8%AA-7-%D8%B4%D8%A8-%D8%AA%D9%88%D9%86%D9%84-%D9%BE%D8%B1%DA%86%D9%85-%D8%AF%D8%B1-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B5%D9%84%DB%8C-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A8%D8%B1%D9%BE%D8%A7-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-3be4c2d0d5fe223c",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:34:05Z",
+   "fetched_at_utc": "2027-01-01T08:36:17Z",
+   "title": "برف 10 راهروستایی قزوین را مسدود کرد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786228/%D8%A8%D8%B1%D9%81-10-%D8%B1%D8%A7%D9%87-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C%DB%8C-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D8%B1%D8%A7-%D9%85%D8%B3%D8%AF%D9%88%D8%AF-%DA%A9%D8%B1%D8%AF",
+   "symbols": [
+    "قزوین"
+   ]
+  },
+  {
+   "id": "news-b7f73628523fd507",
+   "source": "ایسنا",
+   "published_at": "2027-01-01T08:33:22Z",
+   "fetched_at_utc": "2027-01-01T08:36:17Z",
+   "title": "۵ هزار شکایت در یک ماه/ دستگاههای اجرایی چقدر پاسخگو بودند؟",
+   "url": "https://www.isna.ir/news/1405101106591/%DB%B5-%D9%87%D8%B2%D8%A7%D8%B1-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D8%AF%D8%B1-%DB%8C%DA%A9-%D9%85%D8%A7%D9%87-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C%DB%8C-%DA%86%D9%82%D8%AF%D8%B1-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88-%D8%A8%D9%88%D8%AF%D9%86%D8%AF",
+   "symbols": [
+    "ماه"
+   ]
+  },
+  {
+   "id": "news-956d63388a2b63c8",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T08:33:32Z",
+   "fetched_at_utc": "2027-01-01T08:36:17Z",
+   "title": "شکست رکورد رشد 5 ساله قیمت نفت در سایه جنگ علیه ایران",
+   "url": "https://tejaratnews.com/%d8%b4%da%a9%d8%b3%d8%aa-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d8%b1%d8%b4%d8%af-5-%d8%b3%d8%a7%d9%84%d9%87-%d9%82%db%8c%d9%85%d8%aa-%d9%86%d9%81%d8%aa-%d8%af%d8%b1-%d8%b3%d8%a7%db%8c%d9%87-%d8%ac%d9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-3a8ddc46938d4217",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:27:34Z",
+   "fetched_at_utc": "2027-01-01T08:31:13Z",
+   "title": "برای عبور از «دره مرگ فناوری» باید دانشگاه و صنعت را به هم پیوند بزنیم",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786203/%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%D8%AF%D8%B1%D9%87-%D9%85%D8%B1%DA%AF-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%88-%D8%B5%D9%86%D8%B9%D8%AA-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%87%D9%85-%D9%BE%DB%8C%D9%88%D9%86%D8%AF-%D8%A8%D8%B2%D9%86%DB%8C%D9%85",
+   "symbols": []
+  },
+  {
+   "id": "news-0ab2ca65edd4bced",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:27:00Z",
+   "fetched_at_utc": "2027-01-01T08:31:13Z",
+   "title": "4 چالش مهم ترکیه در سال 2027",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3785122/4-%DA%86%D8%A7%D9%84%D8%B4-%D9%85%D9%87%D9%85-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2027",
+   "symbols": []
+  },
+  {
+   "id": "news-5dd6e73b87d95eee",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:07:14Z",
+   "fetched_at_utc": "2027-01-01T08:31:13Z",
+   "title": "جنایت جدید عربستان سعودی در حمله به یمن با 40 شهید و زخمی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786140/%D8%AC%D9%86%D8%A7%DB%8C%D8%AA-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D8%B9%D9%88%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%DB%8C%D9%85%D9%86-%D8%A8%D8%A7-40-%D8%B4%D9%87%DB%8C%D8%AF-%D9%88-%D8%B2%D8%AE%D9%85%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-fdb6989cc4047a39",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:27:56Z",
+   "fetched_at_utc": "2027-01-01T08:31:13Z",
+   "title": "فروش سه مدل هیبریدی تویوتا توسط نیلان خودرو/ شرایط خرید نقدی و دومرحلهای در دی ۱۴۰۵",
+   "url": "https://www.eghtesadonline.com/fa/news/2184556/فروش-سه-مدل-هیبریدی-تویوتا-توسط-نیلان-خودرو-شرایط-خرید-نقدی-و-دومرحله-ای-در-دی-1405",
+   "symbols": [
+    "خودرو"
+   ]
+  },
+  {
+   "id": "news-4429895d63c71b82",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T08:30:30Z",
+   "fetched_at_utc": "2027-01-01T08:31:13Z",
+   "title": "اینفوگرافی | کدام کشورهای جهان بیشترین مصرف انرژی را دارند؟",
+   "url": "https://tejaratnews.com/%d8%a7%db%8c%d9%86%d9%81%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c-%da%a9%d8%af%d8%a7%d9%85-%da%a9%d8%b4%d9%88%d8%b1%d9%87%d8%a7%db%8c-%d8%ac%d9%87%d8%a7%d9%86-%d8%a8%db%8c%d8%b4%d8%aa%d8%b1%db%8c%d9%86-3",
+   "symbols": [
+    "انرژی"
+   ]
+  },
+  {
+   "id": "news-bf070443cb15ee6d",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T08:28:00Z",
+   "fetched_at_utc": "2027-01-01T08:31:13Z",
+   "title": "سازندهنماها چگونه به بازار مسکن سیگنال گرانی میدهند؟",
+   "url": "https://tejaratnews.com/%d8%b3%d8%a7%d8%b2%d9%86%d8%af%d9%87%d9%86%d9%85%d8%a7%d9%87%d8%a7-%da%86%da%af%d9%88%d9%86%d9%87-%d8%a8%d9%87-%d8%a8%d8%a7%d8%b2%d8%a7%d8%b1-%d9%85%d8%b3%da%a9%d9%86-%d8%b3%db%8c%da%af%d9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-241fae51b2d9d3e0",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:23:57Z",
+   "fetched_at_utc": "2027-01-01T08:26:09Z",
+   "title": "نماینده زنجان لیگ فوتسال کارگران کشور را مقتدرانه با پیروزی آغاز کرد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786208/%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%D9%84%DB%8C%DA%AF-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1-%D8%B1%D8%A7-%D9%85%D9%82%D8%AA%D8%AF%D8%B1%D8%A7%D9%86%D9%87-%D8%A8%D8%A7-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%A2%D8%BA%D8%A7%D8%B2-%DA%A9%D8%B1%D8%AF",
+   "symbols": [
+    "آغاز",
+    "زنجان"
+   ]
+  },
+  {
+   "id": "news-6ac0874eabef403c",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:22:48Z",
+   "fetched_at_utc": "2027-01-01T08:26:09Z",
+   "title": "روزهای برفی کلانشهر اراک",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3775580/%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1%D9%81%DB%8C-%DA%A9%D9%84%D8%A7%D9%86%D8%B4%D9%87%D8%B1-%D8%A7%D8%B1%D8%A7%DA%A9",
+   "symbols": []
+  },
+  {
+   "id": "news-117de9e76a415c57",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:22:29Z",
+   "fetched_at_utc": "2027-01-01T08:26:09Z",
+   "title": "هشدار رئیس پلیسراه استان قزوین به رانندگان/ جادهها لغزنده است",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786211/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-%D9%BE%D9%84%DB%8C%D8%B3-%D8%B1%D8%A7%D9%87-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%82%D8%B2%D9%88%DB%8C%D9%86-%D8%A8%D9%87-%D8%B1%D8%A7%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%AC%D8%A7%D8%AF%D9%87-%D9%87%D8%A7-%D9%84%D8%BA%D8%B2%D9%86%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+   "symbols": [
+    "قزوین"
+   ]
+  },
+  {
+   "id": "news-15486d2d7a841f58",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:23:44Z",
+   "fetched_at_utc": "2027-01-01T08:26:09Z",
+   "title": "خبر مهم وزیر راه برای متقاضیان مسکن / تکلیف آب، برق و گاز پروژهها مشخص شد",
+   "url": "https://www.eghtesadonline.com/fa/news/2184426/خبر-مهم-وزیر-راه-برای-متقاضیان-مسکن-تکلیف-آب-برق-و-گاز-پروژه-ها-مشخص-شد",
+   "symbols": []
+  },
+  {
+   "id": "news-4e7c6c2154afd6f6",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:22:59Z",
+   "fetched_at_utc": "2027-01-01T08:26:09Z",
+   "title": "تغییرات جدید در تجهیزات رفاهی و ایمنی ریرا / از حذف قفل فرمان تا اصلاح عملکرد دزدگیر",
+   "url": "https://www.eghtesadonline.com/fa/news/2184555/تغییرات-جدید-در-تجهیزات-رفاهی-و-ایمنی-ری-را-از-حذف-قفل-فرمان-تا-اصلاح-عملکرد-دزدگیر",
+   "symbols": []
+  },
+  {
+   "id": "news-c86eba18b3c1a755",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T08:12:50Z",
+   "fetched_at_utc": "2027-01-01T08:21:05Z",
+   "title": "دکترین «مونرو» به روایت پکن",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%DA%AF%D8%B1%D9%88%D9%87-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-192/4318048-%D8%AF%DA%A9%D8%AA%D8%B1%DB%8C%D9%86-%D9%85%D9%88%D9%86%D8%B1%D9%88-%D8%A8%D9%87-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%BE%DA%A9%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-d5dd4b5388dc8e39",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T08:10:22Z",
+   "fetched_at_utc": "2027-01-01T08:21:05Z",
+   "title": "ماجرای حمله به شمال اصفهان چیست؟ پاسخ معاون استاندار",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-107/161859-%D9%85%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%DA%86%DB%8C%D8%B3%D8%AA-%D9%BE%D8%A7%D8%B3%D8%AE-%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1",
+   "symbols": []
+  },
+  {
+   "id": "news-fb08d02c0d470f46",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T07:55:38Z",
+   "fetched_at_utc": "2027-01-01T08:21:05Z",
+   "title": "ترامپ برای سازمان ملل سفیر موقت انتخاب کرد",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-107/161858-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D9%84%D9%84-%D8%B3%D9%81%DB%8C%D8%B1-%D9%85%D9%88%D9%82%D8%AA-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%DA%A9%D8%B1%D8%AF",
+   "symbols": [
+    "انتخاب"
+   ]
+  },
+  {
+   "id": "news-b8ffd57317cbf78f",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:20:44Z",
+   "fetched_at_utc": "2027-01-01T08:21:05Z",
+   "title": "برگزاری آزمون استخدامی ویژه افراد دارای معلولیت در استان مرکزی",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3775810/%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%DB%8C-%D9%88%DB%8C%DA%98%D9%87-%D8%A7%D9%81%D8%B1%D8%A7%D8%AF-%D8%AF%D8%A7%D8%B1%D8%A7%DB%8C-%D9%85%D8%B9%D9%84%D9%88%D9%84%DB%8C%D8%AA-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-cd153c49338291c0",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:19:43Z",
+   "fetched_at_utc": "2027-01-01T08:21:05Z",
+   "title": "افتتاحیه اردوی راهیان مقاومت فرهنگیان در کرمان",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786078/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%DB%8C%D9%87-%D8%A7%D8%B1%D8%AF%D9%88%DB%8C-%D8%B1%D8%A7%D9%87%DB%8C%D8%A7%D9%86-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%85%D8%A7%D9%86",
+   "symbols": [
+    "کرمان"
+   ]
+  },
+  {
+   "id": "news-a25af4fdec71724e",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:18:53Z",
+   "fetched_at_utc": "2027-01-01T08:21:05Z",
+   "title": "قاتل خاموش در بیابانک سرخه جان مرد 50 ساله را گرفت",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786207/%D9%82%D8%A7%D8%AA%D9%84-%D8%AE%D8%A7%D9%85%D9%88%D8%B4-%D8%AF%D8%B1-%D8%A8%DB%8C%D8%A7%D8%A8%D8%A7%D9%86%DA%A9-%D8%B3%D8%B1%D8%AE%D9%87-%D8%AC%D8%A7%D9%86-%D9%85%D8%B1%D8%AF-50-%D8%B3%D8%A7%D9%84%D9%87-%D8%B1%D8%A7-%DA%AF%D8%B1%D9%81%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-acd4284b71ce9e78",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:17:22Z",
+   "fetched_at_utc": "2027-01-01T08:21:05Z",
+   "title": "آغاز شارژ مرحله جدید کالابرگ الکترونیکی از فردا ۱۲ دی ۱۴۰۵/ مشمولان بخوانند",
+   "url": "https://www.eghtesadonline.com/fa/news/2184554/آغاز-شارژ-مرحله-جدید-کالابرگ-الکترونیکی-از-فردا-12-دی-1405-مشمولان-بخوانند",
+   "symbols": [
+    "آغاز",
+    "فردا"
+   ]
+  },
+  {
+   "id": "news-84dcc7c760f089ba",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:15:18Z",
+   "fetched_at_utc": "2027-01-01T08:15:55Z",
+   "title": "برگزاری دربی دوستانه اصفهان پیش از شروع نیم فصل دوم",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786165/%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1%D8%A8%DB%8C-%D8%AF%D9%88%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4-%D8%A7%D8%B2-%D8%B4%D8%B1%D9%88%D8%B9-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D8%AF%D9%88%D9%85",
+   "symbols": []
+  },
+  {
+   "id": "news-78c53ba764e218fc",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:14:00Z",
+   "fetched_at_utc": "2027-01-01T08:15:55Z",
+   "title": "نگاه «اول زیر ساخت، بعد واگذاری زمین»، بخش مسکن را قفل میکند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786206/%D9%86%DA%AF%D8%A7%D9%87-%D8%A7%D9%88%D9%84-%D8%B2%DB%8C%D8%B1-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A8%D8%B9%D8%AF-%D9%88%D8%A7%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B2%D9%85%DB%8C%D9%86-%D8%A8%D8%AE%D8%B4-%D9%85%D8%B3%DA%A9%D9%86-%D8%B1%D8%A7-%D9%82%D9%81%D9%84-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-0dc204207ea6da3b",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:11:14Z",
+   "fetched_at_utc": "2027-01-01T08:15:55Z",
+   "title": "آیین تجلیل از رؤسای هیأتهای ورزشی استان مرکزی",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3778469/%D8%A2%DB%8C%DB%8C%D9%86-%D8%AA%D8%AC%D9%84%DB%8C%D9%84-%D8%A7%D8%B2-%D8%B1%D8%A4%D8%B3%D8%A7%DB%8C-%D9%87%DB%8C%D8%A3%D8%AA-%D9%87%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-a07bfa693dd20fa1",
+   "source": "ایسنا",
+   "published_at": "2027-01-01T08:15:00Z",
+   "fetched_at_utc": "2027-01-01T08:15:55Z",
+   "title": "هوش مصنوعی به دنیای تمبرها رسید",
+   "url": "https://www.isna.ir/news/1405101106551/%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%DB%8C%D8%A7%DB%8C-%D8%AA%D9%85%D8%A8%D8%B1%D9%87%D8%A7-%D8%B1%D8%B3%DB%8C%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-fe4289c7b57d4216",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:13:38Z",
+   "fetched_at_utc": "2027-01-01T08:15:55Z",
+   "title": "فروش اقساطی تیسان S ۰۵ مدل ۱۴۰۶ با پیشپرداخت ۴ میلیارد تومانی/ تحویل ۳۰ روز کاری",
+   "url": "https://www.eghtesadonline.com/fa/news/2184553/فروش-اقساطی-تیسان-s-05-مدل-1406-با-پیش-پرداخت-4-میلیارد-تومانی-تحویل-30-روز-کاری",
+   "symbols": []
+  },
+  {
+   "id": "news-dc233491c49c2eba",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T08:02:43Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "نمایندگان مجلس به پزشکیان نامه نوشتند+ جزئیات",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318047-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D9%85%D8%AC%D9%84%D8%B3-%D8%A8%D9%87-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%D8%B4%D8%AA%D9%86%D8%AF-%D8%AC%D8%B2%D8%A6%DB%8C%D8%A7%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-c929669ff478f550",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:10:16Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "تغییر زمین بازی در حوزه رسانه/عصر مخاطبان منفعل به پایان رسیده است",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786191/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%B2%D9%85%DB%8C%D9%86-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%AD%D9%88%D8%B2%D9%87-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D8%B9%D8%B5%D8%B1-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8%D8%A7%D9%86-%D9%85%D9%86%D9%81%D8%B9%D9%84-%D8%A8%D9%87-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%B1%D8%B3%DB%8C%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-a1459165c70727f3",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:09:33Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "سفر وزیر راه وشهرسازی به خراسان جنوبی",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786199/%D8%B3%D9%81%D8%B1-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B1%D8%A7%D9%87-%D9%88%D8%B4%D9%87%D8%B1%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%D9%87-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C",
+   "symbols": [
+    "خراسان"
+   ]
+  },
+  {
+   "id": "news-8472b4fb37582963",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:08:46Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "کشف 1400 تن کالای احتکاری و پلمب 8 واحد صنفی در مشهد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786170/%DA%A9%D8%B4%D9%81-1400-%D8%AA%D9%86-%DA%A9%D8%A7%D9%84%D8%A7%DB%8C-%D8%A7%D8%AD%D8%AA%DA%A9%D8%A7%D8%B1%DB%8C-%D9%88-%D9%BE%D9%84%D9%85%D8%A8-8-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B5%D9%86%D9%81%DB%8C-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-60b7539a09a101e1",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:08:07Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "تداوم خدماترسانی شهرداری زنجان در سرمای زیر صفر/ تردد روان در معابر",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786189/%D8%AA%D8%AF%D8%A7%D9%88%D9%85-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%B4%D9%87%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C-%D8%B2%DB%8C%D8%B1-%D8%B5%D9%81%D8%B1-%D8%AA%D8%B1%D8%AF%D8%AF-%D8%B1%D9%88%D8%A7%D9%86-%D8%AF%D8%B1-%D9%85%D8%B9%D8%A7%D8%A8%D8%B1",
+   "symbols": [
+    "تداوم",
+    "زنجان"
+   ]
+  },
+  {
+   "id": "news-eb29d5ba68826fbf",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:07:14Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "محکمکار به ملوان پیوست + عکس",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786200/%D9%85%D8%AD%DA%A9%D9%85-%DA%A9%D8%A7%D8%B1-%D8%A8%D9%87-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D9%BE%DB%8C%D9%88%D8%B3%D8%AA-%D8%B9%DA%A9%D8%B3",
+   "symbols": []
+  },
+  {
+   "id": "news-1bd30c7bfc2b2dd3",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:07:14Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "عربستان سعودی سه منطقه یمن را بمباران کرد؛ 40 شهید و مجروح",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786140/%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%B3%D8%B9%D9%88%D8%AF%DB%8C-%D8%B3%D9%87-%D9%85%D9%86%D8%B7%D9%82%D9%87-%DB%8C%D9%85%D9%86-%D8%B1%D8%A7-%D8%A8%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%DA%A9%D8%B1%D8%AF-40-%D8%B4%D9%87%DB%8C%D8%AF-%D9%88-%D9%85%D8%AC%D8%B1%D9%88%D8%AD",
+   "symbols": []
+  },
+  {
+   "id": "news-67f74a3d5fdf83ea",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:06:30Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "مهمترین عناوین اخبار سمنان در 10 دی ماه",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786198/%D9%85%D9%87%D9%85%D8%AA%D8%B1%DB%8C%D9%86-%D8%B9%D9%86%D8%A7%D9%88%DB%8C%D9%86-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%AF%D8%B1-10-%D8%AF%DB%8C-%D9%85%D8%A7%D9%87",
+   "symbols": [
+    "ماه"
+   ]
+  },
+  {
+   "id": "news-ca6bab17c019e97a",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:05:56Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "هشدار درباره هجمه فرهنگی دشمن در البرز؛ چه باید کرد؟",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786179/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%87%D8%AC%D9%85%D9%87-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D8%AF%D8%B4%D9%85%D9%86-%D8%AF%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D8%B2-%DA%86%D9%87-%D8%A8%D8%A7%DB%8C%D8%AF-%DA%A9%D8%B1%D8%AF",
+   "symbols": [
+    "البرز"
+   ]
+  },
+  {
+   "id": "news-a6a9dbbf9fb03dfa",
+   "source": "ایرنا",
+   "published_at": "2027-01-01T08:09:29Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "تحویل ۲.۷ همت ناوگان حمل و نقل عمومی به بندرعباس از محل صرفهجویی بنزین",
+   "url": "https://www.irna.ir/news/86365072/%D8%AA%D8%AD%D9%88%DB%8C%D9%84-%DB%B2-%DB%B7-%D9%87%D9%85%D8%AA-%D9%86%D8%A7%D9%88%DA%AF%D8%A7%D9%86-%D8%AD%D9%85%D9%84-%D9%88-%D9%86%D9%82%D9%84-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%A8%D9%87-%D8%A8%D9%86%D8%AF%D8%B1%D8%B9%D8%A8%D8%A7%D8%B3-%D8%A7%D8%B2-%D9%85%D8%AD%D9%84-%D8%B5%D8%B1%D9%81%D9%87-%D8%AC%D9%88%DB%8C%DB%8C",
+   "symbols": [
+    "ناوگان"
+   ]
+  },
+  {
+   "id": "news-a9061b4aa142b367",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T08:06:50Z",
+   "fetched_at_utc": "2027-01-01T08:10:54Z",
+   "title": "اجرای عملیات نظامی در شمال کرمانشاه / مردم به توصیهها توجه کنند",
+   "url": "https://www.eghtesadonline.com/fa/news/2184552/اجرای-عملیات-نظامی-در-شمال-کرمانشاه-مردم-به-توصیه-ها-توجه-کنند",
+   "symbols": []
+  },
+  {
+   "id": "news-aebf20d94c8b54db",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:05:28Z",
+   "fetched_at_utc": "2027-01-01T08:05:52Z",
+   "title": "ارتقا ایمنی تردد با بهرهبرداری از محور کنارتخته – دالکی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786188/%D8%A7%D8%B1%D8%AA%D9%82%D8%A7-%D8%A7%DB%8C%D9%85%D9%86%DB%8C-%D8%AA%D8%B1%D8%AF%D8%AF-%D8%A8%D8%A7-%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%D9%85%D8%AD%D9%88%D8%B1-%DA%A9%D9%86%D8%A7%D8%B1%D8%AA%D8%AE%D8%AA%D9%87-%D8%AF%D8%A7%D9%84%DA%A9%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-d1829c0b2c30944b",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:03:32Z",
+   "fetched_at_utc": "2027-01-01T08:05:52Z",
+   "title": "غزه در نخستین روز سال 2027 همچنان زیر آتش؛ 13 فلسطینی شهید شدند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786173/%D8%BA%D8%B2%D9%87-%D8%AF%D8%B1-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%B1%D9%88%D8%B2-%D8%B3%D8%A7%D9%84-2027-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D8%B2%DB%8C%D8%B1-%D8%A2%D8%AA%D8%B4-13-%D9%81%D9%84%D8%B3%D8%B7%DB%8C%D9%86%DB%8C-%D8%B4%D9%87%DB%8C%D8%AF-%D8%B4%D8%AF%D9%86%D8%AF",
+   "symbols": [
+    "آتش"
+   ]
+  },
+  {
+   "id": "news-8223ad2c3fd9209c",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T08:02:39Z",
+   "fetched_at_utc": "2027-01-01T08:05:52Z",
+   "title": "پیشبینی شروع بارش در کاشان/امدادرسانی به 52 خودرو در جادههای اصفهان",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786190/%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%B4%D8%B1%D9%88%D8%B9-%D8%A8%D8%A7%D8%B1%D8%B4-%D8%AF%D8%B1-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-52-%D8%AE%D9%88%D8%AF%D8%B1%D9%88-%D8%AF%D8%B1-%D8%AC%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86",
+   "symbols": [
+    "خودرو"
+   ]
+  },
+  {
+   "id": "news-13ec3dbf9dfdca99",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T08:00:11Z",
+   "fetched_at_utc": "2027-01-01T08:05:52Z",
+   "title": "ویدئو | وقتی واقعیت به دنیای بازیهای ویدئویی نزدیک میشود / وقایع بازی فارکرای ۶ تکرار میشود؟",
+   "url": "https://tejaratnews.com/%d9%88%db%8c%d8%af%d8%a6%d9%88-%d9%88%d9%82%d8%aa%db%8c-%d9%88%d8%a7%d9%82%d8%b9%db%8c%d8%aa-%d8%a8%d9%87-%d8%af%d9%86%db%8c%d8%a7%db%8c-%d8%a8%d8%a7%d8%b2%db%8c%d9%87%d8%a7%db%8c-%d9%88",
+   "symbols": []
+  },
+  {
+   "id": "news-639af51802116df8",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T07:55:21Z",
+   "fetched_at_utc": "2027-01-01T08:00:46Z",
+   "title": "محمد هاشمی: وضعیت نه جنگ نه صلح آسیب زیادی برای کشور دارد/ باید وارد مذاکره با آمریکا شویم و به تفاهم برسیم",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318046-%D9%85%D8%AD%D9%85%D8%AF-%D9%87%D8%A7%D8%B4%D9%85%DB%8C-%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D9%86%D9%87-%D8%AC%D9%86%DA%AF-%D9%86%D9%87-%D8%B5%D9%84%D8%AD-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%B2%DB%8C%D8%A7%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AF%D8%A7%D8%B1%D8%AF-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%A8%D8%A7-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B4%D9%88%DB%8C%D9%85-%D9%88-%D8%A8%D9%87-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D8%A8%D8%B1%D8%B3%DB%8C%D9%85",
+   "symbols": []
+  },
+  {
+   "id": "news-883a0f7bf81e7088",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:59:23Z",
+   "fetched_at_utc": "2027-01-01T08:00:46Z",
+   "title": "بارش برف و باران در جادههای 17 استان کشور",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786193/%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D9%88-%D8%A8%D8%A7%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AC%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-17-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%B4%D9%88%D8%B1",
+   "symbols": [
+    "باران"
+   ]
+  },
+  {
+   "id": "news-fa0c050dcb2592cd",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:57:54Z",
+   "fetched_at_utc": "2027-01-01T08:00:46Z",
+   "title": "قول وزارت کشاورزی به نماینده مجلس: کاهش قیمت محصولات در روزهای آینده",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786182/%D9%82%D9%88%D9%84-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C-%D8%A8%D9%87-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D9%85%D8%AC%D9%84%D8%B3-%DA%A9%D8%A7%D9%87%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D8%A2%DB%8C%D9%86%D8%AF%D9%87",
+   "symbols": []
+  },
+  {
+   "id": "news-e0bad3d0d3848a99",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:56:21Z",
+   "fetched_at_utc": "2027-01-01T08:00:46Z",
+   "title": "تعیین اعضای هیئت تفحص از بانکها در مجلس",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786183/%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%A7%D8%B9%D8%B6%D8%A7%DB%8C-%D9%87%DB%8C%D8%A6%D8%AA-%D8%AA%D9%81%D8%AD%D8%B5-%D8%A7%D8%B2-%D8%A8%D8%A7%D9%86%DA%A9-%D9%87%D8%A7-%D8%AF%D8%B1-%D9%85%D8%AC%D9%84%D8%B3",
+   "symbols": []
+  },
+  {
+   "id": "news-4819ac0a22d53cc0",
+   "source": "ایسنا",
+   "published_at": "2027-01-01T07:57:38Z",
+   "fetched_at_utc": "2027-01-01T08:00:46Z",
+   "title": "مطالبه تجار از مجلس: بودجه ۱۴۰۶ به کمک زیرساختهای مرزی بیاید",
+   "url": "https://www.isna.ir/news/1405101106577/%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D9%87-%D8%AA%D8%AC%D8%A7%D8%B1-%D8%A7%D8%B2-%D9%85%D8%AC%D9%84%D8%B3-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%A8%D9%87-%DA%A9%D9%85%DA%A9-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%D8%B2%DB%8C-%D8%A8%DB%8C%D8%A7%DB%8C%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-8019fb951ab9c2c4",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T07:57:43Z",
+   "fetched_at_utc": "2027-01-01T08:00:46Z",
+   "title": "بازی خطرناک نتانیاهو برای سقوط دولت آیزنکوت / ۲ مسیر اصلی فاش شد",
+   "url": "https://www.eghtesadonline.com/fa/news/2184551/بازی-خطرناک-نتانیاهو-برای-سقوط-دولت-آیزنکوت-2-مسیر-اصلی-فاش-شد",
+   "symbols": []
+  },
+  {
+   "id": "news-3b17cbb8128a7c8c",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T07:49:21Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "ترامپ، نماینده موقت آمریکا در سازمان ملل را منصوب کرد",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318045-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D9%85%D9%88%D9%82%D8%AA-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D9%84%D9%84-%D8%B1%D8%A7-%D9%85%D9%86%D8%B5%D9%88%D8%A8-%DA%A9%D8%B1%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-201d54b4d3e97001",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:54:47Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "نامه مجلس به پزشکیان درباره ارسال لایحه جامع ایثارگران به مجلس",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786187/%D9%86%D8%A7%D9%85%D9%87-%D9%85%D8%AC%D9%84%D8%B3-%D8%A8%D9%87-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%B1%D8%B3%D8%A7%D9%84-%D9%84%D8%A7%DB%8C%D8%AD%D9%87-%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%DB%8C%D8%AB%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D9%85%D8%AC%D9%84%D8%B3",
+   "symbols": []
+  },
+  {
+   "id": "news-6393750685a84019",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:53:35Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "وزیر اقتصاد در جمع زائران حاج قاسم در گلزار شهدای کرمان",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786161/%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%AF%D8%B1-%D8%AC%D9%85%D8%B9-%D8%B2%D8%A7%D8%A6%D8%B1%D8%A7%D9%86-%D8%AD%D8%A7%D8%AC-%D9%82%D8%A7%D8%B3%D9%85-%D8%AF%D8%B1-%DA%AF%D9%84%D8%B2%D8%A7%D8%B1-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%DA%A9%D8%B1%D9%85%D8%A7%D9%86",
+   "symbols": [
+    "کرمان",
+    "قاسم"
+   ]
+  },
+  {
+   "id": "news-a758ad3079bbedb0",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:52:49Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "پایان 30 سال قضاوت با وجدان آسوده؛ روایت خداحافظی داور بینالمللی کشتی",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786158/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-30-%D8%B3%D8%A7%D9%84-%D9%82%D8%B6%D8%A7%D9%88%D8%AA-%D8%A8%D8%A7-%D9%88%D8%AC%D8%AF%D8%A7%D9%86-%D8%A2%D8%B3%D9%88%D8%AF%D9%87-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D8%AE%D8%AF%D8%A7%D8%AD%D8%A7%D9%81%D8%B8%DB%8C-%D8%AF%D8%A7%D9%88%D8%B1-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-68c6696c420730ed",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:52:34Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "روایت متفاوت هادی عامل از کشتی؛لحظاتی که تماشاگران را به هیجان میآورد",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786134/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D9%85%D8%AA%D9%81%D8%A7%D9%88%D8%AA-%D9%87%D8%A7%D8%AF%DB%8C-%D8%B9%D8%A7%D9%85%D9%84-%D8%A7%D8%B2-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA%DB%8C-%DA%A9%D9%87-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DA%AF%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%DB%8C-%D8%A2%D9%88%D8%B1%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-851a041f69509e7d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:52:16Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "سرمربی تیم ملی: آینده کشتی ایران امیدوارکنندهتر است؛زیرگیری تقویت شود",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786105/%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A7%D9%85%DB%8C%D8%AF%D9%88%D8%A7%D8%B1%DA%A9%D9%86%D9%86%D8%AF%D9%87-%D8%AA%D8%B1-%D8%A7%D8%B3%D8%AA-%D8%B2%DB%8C%D8%B1%DA%AF%DB%8C%D8%B1%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%B4%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-7c3867fcef346b5f",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:52:04Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "روایت تسنیم از لحظات طلایی مبین عظیمی؛شور قهرمانی پس از پیروزی روی تشک",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786097/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D8%AA%D8%B3%D9%86%DB%8C%D9%85-%D8%A7%D8%B2-%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D8%B7%D9%84%D8%A7%DB%8C%DB%8C-%D9%85%D8%A8%DB%8C%D9%86-%D8%B9%D8%B8%DB%8C%D9%85%DB%8C-%D8%B4%D9%88%D8%B1-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%B1%D9%88%DB%8C-%D8%AA%D8%B4%DA%A9",
+   "symbols": [
+    "مبین"
+   ]
+  },
+  {
+   "id": "news-23abcba6dd260aab",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:51:53Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "رئیس کمیته داوران کشتی: سطح مسابقات انتخابی تیم ملی بسیار بالاست",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786070/%D8%B1%D8%A6%DB%8C%D8%B3-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D8%AF%D8%A7%D9%88%D8%B1%D8%A7%D9%86-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%B3%D8%B7%D8%AD-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-eeb6a427761ffed3",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:51:41Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "شور و هیجان کمنظیر در انتخابی تیم ملی کشتی آزاد؛ جدال مدعیان روی تشک",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786066/%D8%B4%D9%88%D8%B1-%D9%88-%D9%87%DB%8C%D8%AC%D8%A7%D9%86-%DA%A9%D9%85-%D9%86%D8%B8%DB%8C%D8%B1-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF-%D8%AC%D8%AF%D8%A7%D9%84-%D9%85%D8%AF%D8%B9%DB%8C%D8%A7%D9%86-%D8%B1%D9%88%DB%8C-%D8%AA%D8%B4%DA%A9",
+   "symbols": []
+  },
+  {
+   "id": "news-c38dfd29945eb317",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:51:25Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "رازهای معبد باستانی چغازنبیل در دل خوزستان",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786057/%D8%B1%D8%A7%D8%B2%D9%87%D8%A7%DB%8C-%D9%85%D8%B9%D8%A8%D8%AF-%D8%A8%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%DA%86%D8%BA%D8%A7%D8%B2%D9%86%D8%A8%DB%8C%D9%84-%D8%AF%D8%B1-%D8%AF%D9%84-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-288a2dfe84b4e6a1",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:51:13Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "213 نوجوان لرستانی در جام استعدادیابی کشتی پهلوانکها شرکت کردند",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786022/213-%D9%86%D9%88%D8%AC%D9%88%D8%A7%D9%86-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AC%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%DB%8C%D8%A7%D8%A8%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%BE%D9%87%D9%84%D9%88%D8%A7%D9%86%DA%A9-%D9%87%D8%A7-%D8%B4%D8%B1%DA%A9%D8%AA-%DA%A9%D8%B1%D8%AF%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-c2a5a56286b04b62",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:50:55Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "سازههای آبی شوشتر؛ نبوغ ایرانی در دل تاریخ",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786055/%D8%B3%D8%A7%D8%B2%D9%87-%D9%87%D8%A7%DB%8C-%D8%A2%D8%A8%DB%8C-%D8%B4%D9%88%D8%B4%D8%AA%D8%B1-%D9%86%D8%A8%D9%88%D8%BA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AF%D9%84-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE",
+   "symbols": [
+    "آبی"
+   ]
+  },
+  {
+   "id": "news-08a15b7428bb6770",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T07:54:03Z",
+   "fetched_at_utc": "2027-01-01T07:55:44Z",
+   "title": "قیمت دلار، طلا و سکه امروز جمعه ۱۱ دی ۱۴۰۵ | دلار بازار آزاد امروز چند؟ + جدول",
+   "url": "https://www.eghtesadonline.com/fa/news/2184550/قیمت-دلار-طلا-و-سکه-امروز-جمعه-11-دی-1405-دلار-بازار-آزاد-امروز-چند-جدول",
+   "symbols": []
+  },
+  {
+   "id": "news-473a3b056717d494",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T07:45:48Z",
+   "fetched_at_utc": "2027-01-01T07:50:40Z",
+   "title": "قیمت نفت پر کشید",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318044-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D9%BE%D8%B1-%DA%A9%D8%B4%DB%8C%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-3eebf6ea0c82b242",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T07:28:26Z",
+   "fetched_at_utc": "2027-01-01T07:50:40Z",
+   "title": "سقوط تاریخی طلا در سال ۲۰۲۶؛ بدترین عملکرد در ۱۳ سال اخیر",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%B3%DA%A9%D9%87-%D8%B7%D9%84%D8%A7-139/161857-%D8%B3%D9%82%D9%88%D8%B7-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B6-%D8%A8%D8%AF%D8%AA%D8%B1%DB%8C%D9%86-%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D8%AF%D8%B1-%DB%B1%DB%B3-%D8%B3%D8%A7%D9%84-%D8%A7%D8%AE%DB%8C%D8%B1",
+   "symbols": []
+  },
+  {
+   "id": "news-d6add8c7a02caf61",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T07:19:05Z",
+   "fetched_at_utc": "2027-01-01T07:50:40Z",
+   "title": "چراغ سبز ترامپ به احتمال حمله دوباره به ایران؟",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-107/161856-%DA%86%D8%B1%D8%A7%D8%BA-%D8%B3%D8%A8%D8%B2-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%A8%D9%87-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AD%D9%85%D9%84%D9%87-%D8%AF%D9%88%D8%A8%D8%A7%D8%B1%D9%87-%D8%A8%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-9685303b19248a09",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:50:00Z",
+   "fetched_at_utc": "2027-01-01T07:50:40Z",
+   "title": "شناسایی و ساماندهی کودکان کار و خیابان در پایتخت",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786174/%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DB%8C%DB%8C-%D9%88-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D8%AF%D9%87%DB%8C-%DA%A9%D9%88%D8%AF%DA%A9%D8%A7%D9%86-%DA%A9%D8%A7%D8%B1-%D9%88-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-ab34a08ee86e9f77",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:50:00Z",
+   "fetched_at_utc": "2027-01-01T07:50:40Z",
+   "title": "70 درصد بازنشستگان تأمیناجتماعی حداقلبگیر هستند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786167/70-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%AD%D8%AF%D8%A7%D9%82%D9%84-%D8%A8%DA%AF%DB%8C%D8%B1-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-a258b439378e9762",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:46:00Z",
+   "fetched_at_utc": "2027-01-01T07:50:40Z",
+   "title": "پشت پرده جهش سه برابری مشروعیت خشونت در اعتراضات دی 1404",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3785006/%D9%BE%D8%B4%D8%AA-%D9%BE%D8%B1%D8%AF%D9%87-%D8%AC%D9%87%D8%B4-%D8%B3%D9%87-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1%DB%8C-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%DB%8C%D8%AA-%D8%AE%D8%B4%D9%88%D9%86%D8%AA-%D8%AF%D8%B1-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6%D8%A7%D8%AA-%D8%AF%DB%8C-1404",
+   "symbols": [
+    "جهش"
+   ]
+  },
+  {
+   "id": "news-238095865a945480",
+   "source": "ایرنا",
+   "published_at": "2027-01-01T07:46:53Z",
+   "fetched_at_utc": "2027-01-01T07:50:40Z",
+   "title": "ثبت ۲۵ هزار شکایت فوریتهای اداری و میانگین پاسخگویی ۳ دقیقه و ۳۲ ثانیه",
+   "url": "https://www.irna.ir/news/86365045/%D8%AB%D8%A8%D8%AA-%DB%B2%DB%B5-%D9%87%D8%B2%D8%A7%D8%B1-%D8%B4%DA%A9%D8%A7%DB%8C%D8%AA-%D9%81%D9%88%D8%B1%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D8%AF%D8%A7%D8%B1%DB%8C-%D9%88-%D9%85%DB%8C%D8%A7%D9%86%DA%AF%DB%8C%D9%86-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88%DB%8C%DB%8C-%DB%B3-%D8%AF%D9%82%DB%8C%D9%82%D9%87",
+   "symbols": []
+  },
+  {
+   "id": "news-e3a431e0279685bd",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T07:49:31Z",
+   "fetched_at_utc": "2027-01-01T07:50:40Z",
+   "title": "تصاویر هولناک از آتشسوزی گسترده در کارخانه کیک و کلوچه همدان",
+   "url": "https://www.eghtesadonline.com/fa/news/2184549/تصاویر-هولناک-از-آتش-سوزی-گسترده-در-کارخانه-کیک-و-کلوچه-همدان",
+   "symbols": []
+  },
+  {
+   "id": "news-ef6e777902354b05",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:43:27Z",
+   "fetched_at_utc": "2027-01-01T07:45:36Z",
+   "title": "سال تاریخی کارلسن در شطرنج برقآسا/ قهرمانیهای نابغه دو رقمی شد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786091/%D8%B3%D8%A7%D9%84-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%DA%A9%D8%A7%D8%B1%D9%84%D8%B3%D9%86-%D8%AF%D8%B1-%D8%B4%D8%B7%D8%B1%D9%86%D8%AC-%D8%A8%D8%B1%D9%82-%D8%A2%D8%B3%D8%A7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%87%D8%A7%DB%8C-%D9%86%D8%A7%D8%A8%D8%BA%D9%87-%D8%AF%D9%88-%D8%B1%D9%82%D9%85%DB%8C-%D8%B4%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-64064c2f64a88dda",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:40:18Z",
+   "fetched_at_utc": "2027-01-01T07:40:35Z",
+   "title": "ورود نخستین اتوبوسهای برقی به هرمزگان",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786149/%D9%88%D8%B1%D9%88%D8%AF-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%A7%D8%AA%D9%88%D8%A8%D9%88%D8%B3-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B1%D9%82%DB%8C-%D8%A8%D9%87-%D9%87%D8%B1%D9%85%D8%B2%DA%AF%D8%A7%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-651ff48fe991c7b7",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:38:20Z",
+   "fetched_at_utc": "2027-01-01T07:40:35Z",
+   "title": "طنین «ایران و مقاومت» در تجمع بزرگ شیرازیها",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786001/%D8%B7%D9%86%DB%8C%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%D8%AF%D8%B1-%D8%AA%D8%AC%D9%85%D8%B9-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C-%D9%87%D8%A7",
+   "symbols": [
+    "بزرگ"
+   ]
+  },
+  {
+   "id": "news-c8b30696a07a8e20",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:36:40Z",
+   "fetched_at_utc": "2027-01-01T07:40:35Z",
+   "title": "معجزه کریدورها-8|ابرپروژه ریلی ایران بهمن ماه به بهرهبرداری میرسد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786126/%D9%85%D8%B9%D8%AC%D8%B2%D9%87-%DA%A9%D8%B1%DB%8C%D8%AF%D9%88%D8%B1%D9%87%D8%A7-8-%D8%A7%D8%A8%D8%B1%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D8%B1%DB%8C%D9%84%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87%D9%85%D9%86-%D9%85%D8%A7%D9%87-%D8%A8%D9%87-%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF",
+   "symbols": [
+    "ماه"
+   ]
+  },
+  {
+   "id": "news-959028eba3ec0c65",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:35:44Z",
+   "fetched_at_utc": "2027-01-01T07:40:35Z",
+   "title": "ملوان دومین خرید زمستانیاش را نهایی کرد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786159/%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%AF%D9%88%D9%85%DB%8C%D9%86-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D8%A7%D8%B4-%D8%B1%D8%A7-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%DA%A9%D8%B1%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-732b67e0de9d3b8f",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:35:40Z",
+   "fetched_at_utc": "2027-01-01T07:40:35Z",
+   "title": "بودجه عمرانی 1405 در آزمون جنگ؛ بازسازی پلها و احیای ظرفیت برق",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786160/%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%B9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-1405-%D8%AF%D8%B1-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%AC%D9%86%DA%AF-%D8%A8%D8%A7%D8%B2%D8%B3%D8%A7%D8%B2%DB%8C-%D9%BE%D9%84-%D9%87%D8%A7-%D9%88-%D8%A7%D8%AD%DB%8C%D8%A7%DB%8C-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%A8%D8%B1%D9%82",
+   "symbols": []
+  },
+  {
+   "id": "news-7d02448f6defc22a",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T07:38:40Z",
+   "fetched_at_utc": "2027-01-01T07:40:35Z",
+   "title": "سال نو میلادی از فضا آغاز شد / پیام تبریک فضانورد ناسا به مردم جهان + فیلم",
+   "url": "https://www.eghtesadonline.com/fa/news/2184547/سال-نو-میلادی-از-فضا-آغاز-شد-پیام-تبریک-فضانورد-ناسا-به-مردم-جهان-فیلم",
+   "symbols": [
+    "آغاز"
+   ]
+  },
+  {
+   "id": "news-7f7304be6d8ec63e",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T07:37:55Z",
+   "fetched_at_utc": "2027-01-01T07:40:35Z",
+   "title": "صادرات نفت ایران از مسیرهای غیرجنوبی / امکان فروش روزانه ۵۰۰ هزار بشکه فراهم شد",
+   "url": "https://www.eghtesadonline.com/fa/news/2184548/صادرات-نفت-ایران-از-مسیرهای-غیرجنوبی-امکان-فروش-روزانه-500-هزار-بشکه-فراهم-شد",
+   "symbols": []
+  },
+  {
+   "id": "news-6245883174dbd5eb",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:34:46Z",
+   "fetched_at_utc": "2027-01-01T07:35:27Z",
+   "title": "تکذیب خبر توافق ملوان با دغاغله",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786155/%D8%AA%DA%A9%D8%B0%DB%8C%D8%A8-%D8%AE%D8%A8%D8%B1-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%85%D9%84%D9%88%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AF%D8%BA%D8%A7%D8%BA%D9%84%D9%87",
+   "symbols": []
+  },
+  {
+   "id": "news-21188df6090100ba",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:33:38Z",
+   "fetched_at_utc": "2027-01-01T07:35:27Z",
+   "title": "قرار عاشقی در 1:20؛ راه حاج قاسم زنده است",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786144/%D9%82%D8%B1%D8%A7%D8%B1-%D8%B9%D8%A7%D8%B4%D9%82%DB%8C-%D8%AF%D8%B1-1-20-%D8%B1%D8%A7%D9%87-%D8%AD%D8%A7%D8%AC-%D9%82%D8%A7%D8%B3%D9%85-%D8%B2%D9%86%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+   "symbols": [
+    "قاسم"
+   ]
+  },
+  {
+   "id": "news-bb39c64a6ef2643c",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:33:26Z",
+   "fetched_at_utc": "2027-01-01T07:35:27Z",
+   "title": "کشته شدن 18 نظامی پاکستانی در حمله نزدیک مرز با افغانستان",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786156/%DA%A9%D8%B4%D8%AA%D9%87-%D8%B4%D8%AF%D9%86-18-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D8%AD%D9%85%D9%84%D9%87-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D9%85%D8%B1%D8%B2-%D8%A8%D8%A7-%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-3a21e02e96eb9253",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:32:44Z",
+   "fetched_at_utc": "2027-01-01T07:35:27Z",
+   "title": "قطبی به دنبال شکار 2 پرسپولیسی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3785776/%D9%82%D8%B7%D8%A8%DB%8C-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%B4%DA%A9%D8%A7%D8%B1-2-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-c335dae648f128d0",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:32:02Z",
+   "fetched_at_utc": "2027-01-01T07:35:27Z",
+   "title": "سازماندهی نخستین تیپ «جانفدای ایران» در امامزاده صالح (ع)",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786166/%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%D8%AF%D9%87%DB%8C-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%AA%DB%8C%D9%BE-%D8%AC%D8%A7%D9%86-%D9%81%D8%AF%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A7%D9%85%D8%A7%D9%85%D8%B2%D8%A7%D8%AF%D9%87-%D8%B5%D8%A7%D9%84%D8%AD-%D8%B9",
+   "symbols": []
+  },
+  {
+   "id": "news-1689e153a8865500",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T07:30:54Z",
+   "fetched_at_utc": "2027-01-01T07:35:27Z",
+   "title": "قیمت خانه در نارمک / قیمتگذاری سلیقهای در بازار مسکن افزایش یافت + جدول",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%ae%d8%a7%d9%86%d9%87-%d8%af%d8%b1-%d9%86%d8%a7%d8%b1%d9%85%da%a9-%d9%82%db%8c%d9%85%d8%aa%da%af%d8%b0%d8%a7%d8%b1%db%8c%d9%87%d8%a7%db%8c-%d8%b3%d9%84",
+   "symbols": []
+  },
+  {
+   "id": "news-9ba8b88a9f0ad934",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T07:02:37Z",
+   "fetched_at_utc": "2027-01-01T07:30:26Z",
+   "title": "جارد کوشنر در راه تلآویو؛ محور دیدار با نخستوزیر اسرائیل چیست؟",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-107/161854-%D8%AC%D8%A7%D8%B1%D8%AF-%DA%A9%D9%88%D8%B4%D9%86%D8%B1-%D8%AF%D8%B1-%D8%B1%D8%A7%D9%87-%D8%AA%D9%84-%D8%A2%D9%88%DB%8C%D9%88-%D9%85%D8%AD%D9%88%D8%B1-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%86%D8%AE%D8%B3%D8%AA-%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%DA%86%DB%8C%D8%B3%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-7f6a4a41d182cadf",
+   "source": "اکوایران",
+   "published_at": "2027-01-01T06:50:33Z",
+   "fetched_at_utc": "2027-01-01T07:30:26Z",
+   "title": "جهش ۴۸ درصدی قیمت نفت برنت در سایه جنگ ایران و آمریکا",
+   "url": "https://ecoiran.com/%D8%A8%D8%AE%D8%B4-%D9%86%D9%81%D8%AA-%DA%AF%D8%A7%D8%B2-131/161853-%D8%AC%D9%87%D8%B4-%DB%B4%DB%B8-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D9%86%D9%81%D8%AA-%D8%A8%D8%B1%D9%86%D8%AA-%D8%AF%D8%B1-%D8%B3%D8%A7%DB%8C%D9%87-%D8%AC%D9%86%DA%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7",
+   "symbols": [
+    "جهش"
+   ]
+  },
+  {
+   "id": "news-b2059b64982b3b6d",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:29:00Z",
+   "fetched_at_utc": "2027-01-01T07:30:26Z",
+   "title": "«راهپیمایی بزرگ فلسطین» در استانبول ترکیه",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786163/%D8%B1%D8%A7%D9%87%D9%BE%DB%8C%D9%85%D8%A7%DB%8C%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D9%81%D9%84%D8%B3%D8%B7%DB%8C%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%A8%D9%88%D9%84-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87",
+   "symbols": [
+    "بزرگ"
+   ]
+  },
+  {
+   "id": "news-e60c981a9318e12b",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:29:00Z",
+   "fetched_at_utc": "2027-01-01T07:30:26Z",
+   "title": "کاهش 99 درصدی کالاهای متروکه در گمرک فرودگاه امام خمینی(ره)",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786153/%DA%A9%D8%A7%D9%87%D8%B4-99-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%DA%A9%D8%A7%D9%84%D8%A7%D9%87%D8%A7%DB%8C-%D9%85%D8%AA%D8%B1%D9%88%DA%A9%D9%87-%D8%AF%D8%B1-%DA%AF%D9%85%D8%B1%DA%A9-%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-%D8%A7%D9%85%D8%A7%D9%85-%D8%AE%D9%85%DB%8C%D9%86%DB%8C-%D8%B1%D9%87",
+   "symbols": []
+  },
+  {
+   "id": "news-2b8a38a06817bbe4",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:27:14Z",
+   "fetched_at_utc": "2027-01-01T07:30:26Z",
+   "title": "گلرو: آمریکا در حال جایگزین کردن زور بهجای قواعد بینالمللی است",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786064/%DA%AF%D9%84%D8%B1%D9%88-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%AF%D8%B1-%D8%AD%D8%A7%D9%84-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86-%DA%A9%D8%B1%D8%AF%D9%86-%D8%B2%D9%88%D8%B1-%D8%A8%D9%87-%D8%AC%D8%A7%DB%8C-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A7%D8%B3%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-355a1fe76b05236f",
+   "source": "ایسنا",
+   "published_at": "2027-01-01T07:30:00Z",
+   "fetched_at_utc": "2027-01-01T07:30:26Z",
+   "title": "خدمات آنلاین شرکت فناوری بانکی ایتالیا متوقف شد",
+   "url": "https://www.isna.ir/news/1405101106560/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A2%D9%86%D9%84%D8%A7%DB%8C%D9%86-%D8%B4%D8%B1%DA%A9%D8%AA-%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C-%D8%A8%D8%A7%D9%86%DA%A9%DB%8C-%D8%A7%DB%8C%D8%AA%D8%A7%D9%84%DB%8C%D8%A7-%D9%85%D8%AA%D9%88%D9%82%D9%81-%D8%B4%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-dfac2713cf4c77ce",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T07:27:28Z",
+   "fetched_at_utc": "2027-01-01T07:30:26Z",
+   "title": "رونمایی کیم جونگ اون از برگ برنده نظامی جدیدش / ماجرای سامانه پدافندی کره شمالی چیست؟",
+   "url": "https://www.eghtesadonline.com/fa/news/2184546/رونمایی-کیم-جونگ-اون-از-برگ-برنده-نظامی-جدیدش-ماجرای-سامانه-پدافندی-کره-شمالی-چیست",
+   "symbols": []
+  },
+  {
+   "id": "news-9b1c0d5ebae1550a",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:24:40Z",
+   "fetched_at_utc": "2027-01-01T07:25:23Z",
+   "title": "حماس: کابینه آیزنکوت نیز سیاست نسلکشی در غزه را ادامه میدهد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786152/%D8%AD%D9%85%D8%A7%D8%B3-%DA%A9%D8%A7%D8%A8%DB%8C%D9%86%D9%87-%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D9%86%DB%8C%D8%B2-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%D9%86%D8%B3%D9%84-%DA%A9%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%BA%D8%B2%D9%87-%D8%B1%D8%A7-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D9%85%DB%8C-%D8%AF%D9%87%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-7d55d05455ed4e76",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:24:35Z",
+   "fetched_at_utc": "2027-01-01T07:25:23Z",
+   "title": "گرامیداشت حماسه ماندگار 9 دی در حسینیه ایران در اراک",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3784840/%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%D8%AF%D8%A7%D8%B4%D8%AA-%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-9-%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%AD%D8%B3%DB%8C%D9%86%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A7%D8%B1%D8%A7%DA%A9",
+   "symbols": []
+  },
+  {
+   "id": "news-9b9af32fd16dedb2",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:23:44Z",
+   "fetched_at_utc": "2027-01-01T07:25:23Z",
+   "title": "پیگیری طرح بارورسازی ابرها و جهش تولید در دیمزارها در دانشگاه آزاد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786016/%D9%BE%DB%8C%DA%AF%DB%8C%D8%B1%DB%8C-%D8%B7%D8%B1%D8%AD-%D8%A8%D8%A7%D8%B1%D9%88%D8%B1%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A7%D8%A8%D8%B1%D9%87%D8%A7-%D9%88-%D8%AC%D9%87%D8%B4-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%AF%DB%8C%D9%85-%D8%B2%D8%A7%D8%B1%D9%87%D8%A7-%D8%AF%D8%B1-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%A2%D8%B2%D8%A7%D8%AF",
+   "symbols": [
+    "جهش"
+   ]
+  },
+  {
+   "id": "news-c7a2fdd39d3cd7ae",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:23:25Z",
+   "fetched_at_utc": "2027-01-01T07:25:23Z",
+   "title": "اختتامیه نخستین رویداد برترین های محله محوری دیار آفتاب در ساوه",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786035/%D8%A7%D8%AE%D8%AA%D8%AA%D8%A7%D9%85%DB%8C%D9%87-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%B1%D9%88%DB%8C%D8%AF%D8%A7%D8%AF-%D8%A8%D8%B1%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D9%85%D8%AD%D9%84%D9%87-%D9%85%D8%AD%D9%88%D8%B1%DB%8C-%D8%AF%DB%8C%D8%A7%D8%B1-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%88%D9%87",
+   "symbols": [
+    "ساوه",
+    "دیار"
+   ]
+  },
+  {
+   "id": "news-c15ce8c5d1278ed5",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:21:17Z",
+   "fetched_at_utc": "2027-01-01T07:25:23Z",
+   "title": "افتتاح روستابازار ساوه با حضور مشاور اجتماعی رئیس جمهور",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786034/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%B3%D8%A7%D9%88%D9%87-%D8%A8%D8%A7-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%B4%D8%A7%D9%88%D8%B1-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1",
+   "symbols": [
+    "ساوه"
+   ]
+  },
+  {
+   "id": "news-aa08fc5348e92d99",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:20:35Z",
+   "fetched_at_utc": "2027-01-01T07:25:23Z",
+   "title": "آمادهباش نیروهای راهداری در محورهای زاهدان، تفتان و خاش برای بارندگی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786154/%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%A8%D8%A7%D8%B4-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%B1%D8%A7%D9%87%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%B2%D8%A7%D9%87%D8%AF%D8%A7%D9%86-%D8%AA%D9%81%D8%AA%D8%A7%D9%86-%D9%88-%D8%AE%D8%A7%D8%B4-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A8%D8%A7%D8%B1%D9%86%D8%AF%DA%AF%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-a2d71da63cdc59d4",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T07:23:31Z",
+   "fetched_at_utc": "2027-01-01T07:25:23Z",
+   "title": "مدل جدید تأمین مالی افزایش حقوق کارمندان باداراییهای خارجی بانک مرکزی",
+   "url": "https://tejaratnews.com/%d9%85%d8%af%d9%84-%d8%ac%d8%af%db%8c%d8%af-%d8%aa%d8%a3%d9%85%db%8c%d9%86-%d9%85%d8%a7%d9%84%db%8c-%d8%a7%d9%81%d8%b2%d8%a7%db%8c%d8%b4-%d8%ad%d9%82%d9%88%d9%82-%da%a9%d8%a7%d8%b1%d9%85%d9%86%d8%af",
+   "symbols": []
+  },
+  {
+   "id": "news-62909281dcd0a7bf",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T07:05:11Z",
+   "fetched_at_utc": "2027-01-01T07:20:22Z",
+   "title": "رشد 5 میلیون تومانی سکه امامی در ۱۰ روز/ پیش بینی قیمت طلا و سکه در هفته آینده",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318042-%D8%B1%D8%B4%D8%AF-5-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1-%DB%B1%DB%B0-%D8%B1%D9%88%D8%B2-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%B7%D9%84%D8%A7-%D9%88-%D8%B3%DA%A9%D9%87-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D8%A2%DB%8C%D9%86%D8%AF%D9%87",
+   "symbols": []
+  },
+  {
+   "id": "news-2ac03729069c7ddf",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:15:51Z",
+   "fetched_at_utc": "2027-01-01T07:20:22Z",
+   "title": "پرونده برای قطع درختان جنگلی کلاردشت تشکیل شد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786150/%D9%BE%D8%B1%D9%88%D9%86%D8%AF%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%82%D8%B7%D8%B9-%D8%AF%D8%B1%D8%AE%D8%AA%D8%A7%D9%86-%D8%AC%D9%86%DA%AF%D9%84%DB%8C-%DA%A9%D9%84%D8%A7%D8%B1%D8%AF%D8%B4%D8%AA-%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%D8%B4%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-122ff0798cbbca2c",
+   "source": "ایرنا",
+   "published_at": "2026-12-31T14:25:26Z",
+   "fetched_at_utc": "2027-01-01T07:20:22Z",
+   "title": "فیلم| وعده وزیر راه برای تکمیل راهآهن شرق کشور تا پایان دولت چهاردهم",
+   "url": "https://www.irna.ir/news/86364701/%D9%81%DB%8C%D9%84%D9%85-%D9%88%D8%B9%D8%AF%D9%87-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%DA%A9%D9%85%DB%8C%D9%84-%D8%B1%D8%A7%D9%87-%D8%A2%D9%87%D9%86-%D8%B4%D8%B1%D9%82-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AF%D9%88%D9%84%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-f42c44818be6e9dd",
+   "source": "ایرنا",
+   "published_at": "2026-12-31T14:24:41Z",
+   "fetched_at_utc": "2027-01-01T07:20:22Z",
+   "title": "وعده وزیر راه برای پیشبرد کریدور ریلی شرق کشور تا پایان دولت چهاردهم",
+   "url": "https://www.irna.ir/news/86364627/%D9%88%D8%B9%D8%AF%D9%87-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B1%D8%A7%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%DB%8C%D8%B4%D8%A8%D8%B1%D8%AF-%DA%A9%D8%B1%DB%8C%D8%AF%D9%88%D8%B1-%D8%B1%DB%8C%D9%84%DB%8C-%D8%B4%D8%B1%D9%82-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AA%D8%A7-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D8%AF%D9%88%D9%84%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-152dfaa8ef94e560",
+   "source": "ایرنا",
+   "published_at": "2026-12-31T10:01:59Z",
+   "fetched_at_utc": "2027-01-01T07:20:22Z",
+   "title": "افتتاح ۱۵ هزار و ۴۹۴ واحد مسکن و واگذاری زمین در خراسان جنوبی با حضور وزیر راه و شهرسازی",
+   "url": "https://www.irna.ir/news/86364238/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%DB%B1%DB%B5-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88-%DB%B4%DB%B9%DB%B4-%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D8%B3%DA%A9%D9%86-%D9%88-%D9%88%D8%A7%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B2%D9%85%DB%8C%D9%86-%D8%AF%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C",
+   "symbols": [
+    "خراسان"
+   ]
+  },
+  {
+   "id": "news-cd8a940e8f6dccbc",
+   "source": "ایسنا",
+   "published_at": "2027-01-01T07:20:00Z",
+   "fetched_at_utc": "2027-01-01T07:20:22Z",
+   "title": "پاسخ تلافیجویانه پکن به تحریم خودرویی واشنگتن",
+   "url": "https://www.isna.ir/news/1405101106556/%D9%BE%D8%A7%D8%B3%D8%AE-%D8%AA%D9%84%D8%A7%D9%81%DB%8C-%D8%AC%D9%88%DB%8C%D8%A7%D9%86%D9%87-%D9%BE%DA%A9%D9%86-%D8%A8%D9%87-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C%DB%8C-%D9%88%D8%A7%D8%B4%D9%86%DA%AF%D8%AA%D9%86",
+   "symbols": []
+  },
+  {
+   "id": "news-d7afd3de6f5ef71b",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T07:17:17Z",
+   "fetched_at_utc": "2027-01-01T07:20:22Z",
+   "title": "آلودگی هوا به حومه تهران رسید / ۱۱ ایستگاه استان در وضعیت نارنجی",
+   "url": "https://www.eghtesadonline.com/fa/news/2184545/آلودگی-هوا-به-حومه-تهران-رسید-11-ایستگاه-استان-در-وضعیت-نارنجی",
+   "symbols": []
+  },
+  {
+   "id": "news-eb743f8b2d2cd7f9",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T07:18:33Z",
+   "fetched_at_utc": "2027-01-01T07:20:22Z",
+   "title": "جهش قیمت نفت و مس در آخرین روز 2026؛ دلار در مسیر قویترین رشد از 2015",
+   "url": "https://tejaratnews.com/%d8%ac%d9%87%d8%b4-%d9%82%db%8c%d9%85%d8%aa-%d9%86%d9%81%d8%aa-%d9%88-%d9%85%d8%b3-%d8%af%d8%b1-%d8%a2%d8%ae%d8%b1%db%8c%d9%86-%d8%b1%d9%88%d8%b2-2026%d8%9b-%d8%af%d9%84%d8%a7%d8%b1-%d8%af%d8%b1",
+   "symbols": [
+    "جهش"
+   ]
+  },
+  {
+   "id": "news-c80873b9169167ff",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T07:15:44Z",
+   "fetched_at_utc": "2027-01-01T07:20:22Z",
+   "title": "قیمت تضمینی چغندرقند بهاره 199 و پاییزه 189 هزار ریال اعلام شد",
+   "url": "https://tejaratnews.com/%d9%82%db%8c%d9%85%d8%aa-%d8%aa%d8%b6%d9%85%db%8c%d9%86%db%8c-%da%86%d8%ba%d9%86%d8%af%d8%b1%d9%82%d9%86%d8%af-%d8%a8%d9%87%d8%a7%d8%b1%d9%87-199-%d9%88-%d9%be%d8%a7%db%8c%db%8c%d8%b2%d9%87-189-%d9%87",
+   "symbols": []
+  },
+  {
+   "id": "news-ba9945efa3728f81",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:14:10Z",
+   "fetched_at_utc": "2027-01-01T07:15:22Z",
+   "title": "سقوط 17 درصدی قیمت جهانی طلا در سال 2026",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786143/%D8%B3%D9%82%D9%88%D8%B7-17-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D9%82%DB%8C%D9%85%D8%AA-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%B7%D9%84%D8%A7-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-2026",
+   "symbols": []
+  },
+  {
+   "id": "news-20921bc7241f8d6e",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:12:14Z",
+   "fetched_at_utc": "2027-01-01T07:15:22Z",
+   "title": "هشدار محیط زیست درباره احتمال خروج گاندوها از زیستگاههای طبیعی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786151/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%85%D8%AD%DB%8C%D8%B7-%D8%B2%DB%8C%D8%B3%D8%AA-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AE%D8%B1%D9%88%D8%AC-%DA%AF%D8%A7%D9%86%D8%AF%D9%88%D9%87%D8%A7-%D8%A7%D8%B2-%D8%B2%DB%8C%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%B7%D8%A8%DB%8C%D8%B9%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-a5dfb680f83944c4",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:11:57Z",
+   "fetched_at_utc": "2027-01-01T07:15:22Z",
+   "title": "برنامه دولت برای تبدیل روزانه یک میلیون بشکه نفت به فرآورده طی 18 ماه",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786146/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%AF%D9%88%D9%84%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D9%87-%DB%8C%DA%A9-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%A8%D8%B4%DA%A9%D9%87-%D9%86%D9%81%D8%AA-%D8%A8%D9%87-%D9%81%D8%B1%D8%A2%D9%88%D8%B1%D8%AF%D9%87-%D8%B7%DB%8C-18-%D9%85%D8%A7%D9%87",
+   "symbols": [
+    "ماه"
+   ]
+  },
+  {
+   "id": "news-ff456526808e7ec1",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:10:30Z",
+   "fetched_at_utc": "2027-01-01T07:15:22Z",
+   "title": "برقراری جریان گاز در تمام مدارس خراسان رضوی",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786148/%D8%A8%D8%B1%D9%82%D8%B1%D8%A7%D8%B1%DB%8C-%D8%AC%D8%B1%DB%8C%D8%A7%D9%86-%DA%AF%D8%A7%D8%B2-%D8%AF%D8%B1-%D8%AA%D9%85%D8%A7%D9%85-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C",
+   "symbols": [
+    "خراسان"
+   ]
+  },
+  {
+   "id": "news-adec24e2fa773e2d",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T07:11:28Z",
+   "fetched_at_utc": "2027-01-01T07:15:22Z",
+   "title": "ممنوعیت تردد در محور چالوس و آزادراه تهران ـ شمال",
+   "url": "https://tejaratnews.com/%d9%85%d9%85%d9%86%d9%88%d8%b9%db%8c%d8%aa-%d8%aa%d8%b1%d8%af%d8%af-%d8%af%d8%b1-%d9%85%d8%ad%d9%88%d8%b1-%da%86%d8%a7%d9%84%d9%88%d8%b3-%d9%88-%d8%a2%d8%b2%d8%a7%d8%af%d8%b1%d8%a7%d9%87-%d8%aa-4",
+   "symbols": []
+  },
+  {
+   "id": "news-acb0eb78fd60fca3",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:09:15Z",
+   "fetched_at_utc": "2027-01-01T07:10:15Z",
+   "title": "مشهدالرضا(ع)؛ نماد تمدن وهویت جهان اسلام در مسیر تجلی نشانهای ارزشمند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786139/%D9%85%D8%B4%D9%87%D8%AF%D8%A7%D9%84%D8%B1%D8%B6%D8%A7-%D8%B9-%D9%86%D9%85%D8%A7%D8%AF-%D8%AA%D9%85%D8%AF%D9%86-%D9%88%D9%87%D9%88%DB%8C%D8%AA-%D8%AC%D9%87%D8%A7%D9%86-%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AA%D8%AC%D9%84%DB%8C-%D9%86%D8%B4%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%A7%D8%B1%D8%B2%D8%B4%D9%85%D9%86%D8%AF",
+   "symbols": [
+    "نماد",
+    "تجلی"
+   ]
+  },
+  {
+   "id": "news-47e17bc49cc28f15",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:08:31Z",
+   "fetched_at_utc": "2027-01-01T07:10:15Z",
+   "title": "جیجی گابریل پس از پیوستن به رئال مادرید؛ رؤیایم محقق شد",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786137/%D8%AC%DB%8C-%D8%AC%DB%8C-%DA%AF%D8%A7%D8%A8%D8%B1%DB%8C%D9%84-%D9%BE%D8%B3-%D8%A7%D8%B2-%D9%BE%DB%8C%D9%88%D8%B3%D8%AA%D9%86-%D8%A8%D9%87-%D8%B1%D8%A6%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D8%B1%DB%8C%D8%AF-%D8%B1%D8%A4%DB%8C%D8%A7%DB%8C%D9%85-%D9%85%D8%AD%D9%82%D9%82-%D8%B4%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-fa4037a7aeb3452d",
+   "source": "ایرنا",
+   "published_at": "2027-01-01T03:50:48Z",
+   "fetched_at_utc": "2027-01-01T07:10:15Z",
+   "title": "وزیر اقتصاد در کرمان از تغییر ساختار و تشکیل سازمان سرمایهگذاری ایران خبر داد",
+   "url": "https://www.irna.ir/news/86364867/%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D8%B2-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%B3%D8%A7%D8%AE%D8%AA%D8%A7%D8%B1-%D9%88-%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C",
+   "symbols": [
+    "کرمان"
+   ]
+  },
+  {
+   "id": "news-f5a6e373cee34595",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T07:07:35Z",
+   "fetched_at_utc": "2027-01-01T07:10:15Z",
+   "title": "قیمت جهانی طلا امروز جمعه ۱۱ دی ۱۴۰۵ / شوک فدرال رزرو به بازار طلا",
+   "url": "https://www.eghtesadonline.com/fa/news/2184544/قیمت-جهانی-طلا-امروز-جمعه-11-دی-1405-شوک-فدرال-رزرو-به-بازار-طلا",
+   "symbols": []
+  },
+  {
+   "id": "news-c00eb06104f51e9e",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T07:05:49Z",
+   "fetched_at_utc": "2027-01-01T07:10:15Z",
+   "title": "کالابرگ ویژه مادران فردا شارژ میشود",
+   "url": "https://tejaratnews.com/%da%a9%d8%a7%d9%84%d8%a7%d8%a8%d8%b1%da%af-%d9%88%db%8c%da%98%d9%87-%d9%85%d8%a7%d8%af%d8%b1%d8%a7%d9%86-%d9%81%d8%b1%d8%af%d8%a7-%d8%b4%d8%a7%d8%b1%da%98-%d9%85%db%8c%d8%b4%d9%88%d8%af",
+   "symbols": [
+    "فردا"
+   ]
+  },
+  {
+   "id": "news-53ce73e9cf81e6b1",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:04:40Z",
+   "fetched_at_utc": "2027-01-01T07:05:11Z",
+   "title": "تولید مجموعه رئیسعلی دلواری در استان بوشهر",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3785777/%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D9%87-%D8%B1%D8%A6%DB%8C%D8%B3%D8%B9%D9%84%DB%8C-%D8%AF%D9%84%D9%88%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%88%D8%B4%D9%87%D8%B1",
+   "symbols": []
+  },
+  {
+   "id": "news-01dd13d5dd33be9a",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:03:48Z",
+   "fetched_at_utc": "2027-01-01T07:05:11Z",
+   "title": "بازدید وزیر صمت از فازهای آسیبدیده عسلویه و روند پیشرفت پروژههای کلیدی",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3785794/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B5%D9%85%D8%AA-%D8%A7%D8%B2-%D9%81%D8%A7%D8%B2%D9%87%D8%A7%DB%8C-%D8%A2%D8%B3%DB%8C%D8%A8-%D8%AF%DB%8C%D8%AF%D9%87-%D8%B9%D8%B3%D9%84%D9%88%DB%8C%D9%87-%D9%88-%D8%B1%D9%88%D9%86%D8%AF-%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D9%84%DB%8C%D8%AF%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-4239561be9cb48e2",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:02:54Z",
+   "fetched_at_utc": "2027-01-01T07:05:11Z",
+   "title": "حال و هوای این روزهای کربلی معلی",
+   "url": "https://www.tasnimnews.ir/fa/media/1405/10/11/3786141/%D8%AD%D8%A7%D9%84-%D9%88-%D9%87%D9%88%D8%A7%DB%8C-%D8%A7%DB%8C%D9%86-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%DA%A9%D8%B1%D8%A8%D9%84%DB%8C-%D9%85%D8%B9%D9%84%DB%8C",
+   "symbols": []
+  },
+  {
+   "id": "news-3e81aede2accf80a",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:02:12Z",
+   "fetched_at_utc": "2027-01-01T07:05:11Z",
+   "title": "حریق گسترده در انبار کیک و کلوچه؛ آتشنشانان همدان 10 ساعت جنگیدند",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786133/%D8%AD%D8%B1%DB%8C%D9%82-%DA%AF%D8%B3%D8%AA%D8%B1%D8%AF%D9%87-%D8%AF%D8%B1-%D8%A7%D9%86%D8%A8%D8%A7%D8%B1-%DA%A9%DB%8C%DA%A9-%D9%88-%DA%A9%D9%84%D9%88%DA%86%D9%87-%D8%A2%D8%AA%D8%B4-%D9%86%D8%B4%D8%A7%D9%86%D8%A7%D9%86-%D9%87%D9%85%D8%AF%D8%A7%D9%86-10-%D8%B3%D8%A7%D8%B9%D8%AA-%D8%AC%D9%86%DA%AF%DB%8C%D8%AF%D9%86%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-f272dc3bdffac1fa",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:02:00Z",
+   "fetched_at_utc": "2027-01-01T07:05:11Z",
+   "title": "تجملگرایی در جامعه فقیر؛ چرا نمایش ثروت اهمیت پیدا کرده است؟",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3785140/%D8%AA%D8%AC%D9%85%D9%84-%DA%AF%D8%B1%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AC%D8%A7%D9%85%D8%B9%D9%87-%D9%81%D9%82%DB%8C%D8%B1-%DA%86%D8%B1%D8%A7-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D8%AB%D8%B1%D9%88%D8%AA-%D8%A7%D9%87%D9%85%DB%8C%D8%AA-%D9%BE%DB%8C%D8%AF%D8%A7-%DA%A9%D8%B1%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-b2a3320e385ef81f",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:01:51Z",
+   "fetched_at_utc": "2027-01-01T07:05:11Z",
+   "title": "رئیس رسانه ملی: ضبط سریال رئیسعلی دلواری سال آینده تمام میشود",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786138/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D9%85%D9%84%DB%8C-%D8%B6%D8%A8%D8%B7-%D8%B3%D8%B1%DB%8C%D8%A7%D9%84-%D8%B1%D8%A6%DB%8C%D8%B3%D8%B9%D9%84%DB%8C-%D8%AF%D9%84%D9%88%D8%A7%D8%B1%DB%8C-%D8%B3%D8%A7%D9%84-%D8%A2%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D9%85%D8%A7%D9%85-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-220ca905936d89c5",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T07:00:08Z",
+   "fetched_at_utc": "2027-01-01T07:05:11Z",
+   "title": "جبلی: حوزه فضای مجازی و انفورماتیک در استانها تقویت میشود",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786123/%D8%AC%D8%A8%D9%84%DB%8C-%D8%AD%D9%88%D8%B2%D9%87-%D9%81%D8%B6%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D9%88-%D8%A7%D9%86%D9%81%D9%88%D8%B1%D9%85%D8%A7%D8%AA%DB%8C%DA%A9-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D8%A7-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-617886e5020be077",
+   "source": "ایسنا",
+   "published_at": "2027-01-01T07:01:22Z",
+   "fetched_at_utc": "2027-01-01T07:05:11Z",
+   "title": "بیتکوین برای دومین سال متوالی با افت سالانه روبهرو شد",
+   "url": "https://www.isna.ir/news/1405101106548/%D8%A8%DB%8C%D8%AA-%DA%A9%D9%88%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%88%D9%85%DB%8C%D9%86-%D8%B3%D8%A7%D9%84-%D9%85%D8%AA%D9%88%D8%A7%D9%84%DB%8C-%D8%A8%D8%A7-%D8%A7%D9%81%D8%AA-%D8%B3%D8%A7%D9%84%D8%A7%D9%86%D9%87-%D8%B1%D9%88%D8%A8%D9%87-%D8%B1%D9%88-%D8%B4%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-a7ff73510ddf7da0",
+   "source": "تجارت‌نیوز",
+   "published_at": "2027-01-01T07:04:17Z",
+   "fetched_at_utc": "2027-01-01T07:05:11Z",
+   "title": "چرا پشتیبانی از قابلیتهای کاربردی در جیمیل متوقف میشود؟",
+   "url": "https://tejaratnews.com/%da%86%d8%b1%d8%a7-%d9%be%d8%b4%d8%aa%db%8c%d8%a8%d8%a7%d9%86%db%8c-%d8%a7%d8%b2-%d9%82%d8%a7%d8%a8%d9%84%db%8c%d8%aa%d9%87%d8%a7%db%8c-%da%a9%d8%a7%d8%b1%d8%a8%d8%b1%d8%af%db%8c-%d8%af%d8%b1",
+   "symbols": []
+  },
+  {
+   "id": "news-400dff44c6019bf0",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T06:59:00Z",
+   "fetched_at_utc": "2027-01-01T07:00:10Z",
+   "title": "مقدمفر: شهید نصیرزاده نمونهای از زندگی به سبک شهدا بود",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786005/%D9%85%D9%82%D8%AF%D9%85-%D9%81%D8%B1-%D8%B4%D9%87%DB%8C%D8%AF-%D9%86%D8%B5%DB%8C%D8%B1%D8%B2%D8%A7%D8%AF%D9%87-%D9%86%D9%85%D9%88%D9%86%D9%87-%D8%A7%DB%8C-%D8%A7%D8%B2-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%A8%D9%87-%D8%B3%D8%A8%DA%A9-%D8%B4%D9%87%D8%AF%D8%A7-%D8%A8%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-24b4958f61abad94",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T06:58:27Z",
+   "fetched_at_utc": "2027-01-01T07:00:10Z",
+   "title": "خروش 306 شب پایمردی؛ یاسوج سنگر بیعت و انتقام ماند+تصاویر",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786127/%D8%AE%D8%B1%D9%88%D8%B4-306-%D8%B4%D8%A8-%D9%BE%D8%A7%DB%8C%D9%85%D8%B1%D8%AF%DB%8C-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D8%B3%D9%86%DA%AF%D8%B1-%D8%A8%DB%8C%D8%B9%D8%AA-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D9%85%D8%A7%D9%86%D8%AF-%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1",
+   "symbols": []
+  },
+  {
+   "id": "news-25eb6271f190de03",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T06:57:09Z",
+   "fetched_at_utc": "2027-01-01T07:00:10Z",
+   "title": "تکریم خادمان علم و فرهنگ پاسداشت سرمایههای انسانی کشور است",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786128/%D8%AA%DA%A9%D8%B1%DB%8C%D9%85-%D8%AE%D8%A7%D8%AF%D9%85%D8%A7%D9%86-%D8%B9%D9%84%D9%85-%D9%88-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B4%D8%AA-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%D8%B3%D8%AA",
+   "symbols": []
+  },
+  {
+   "id": "news-29e94f1b19caf2c5",
+   "source": "تسنیم",
+   "published_at": "2027-01-01T06:55:47Z",
+   "fetched_at_utc": "2027-01-01T07:00:10Z",
+   "title": "بودجه 12 هزار میلیارد تومانی شهرداری اردبیل تقدیم شورا میشود",
+   "url": "https://www.tasnimnews.ir/fa/news/1405/10/11/3786108/%D8%A8%D9%88%D8%AF%D8%AC%D9%87-12-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86%DB%8C-%D8%B4%D9%87%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B1%D8%AF%D8%A8%DB%8C%D9%84-%D8%AA%D9%82%D8%AF%DB%8C%D9%85-%D8%B4%D9%88%D8%B1%D8%A7-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+   "symbols": []
+  },
+  {
+   "id": "news-6c5378b7a048c23a",
+   "source": "اقتصادآنلاین",
+   "published_at": "2027-01-01T06:57:30Z",
+   "fetched_at_utc": "2027-01-01T07:00:10Z",
+   "title": "ماجرای صدای انفجار در جنوب ایران چه بود؟ / توضیحات سنتکام درباره حمله به پایگاه هوایی بندرعباس",
+   "url": "https://www.eghtesadonline.com/fa/news/2184543/ماجرای-صدای-انفجار-در-جنوب-ایران-چه-بود-توضیحات-سنتکام-درباره-حمله-به-پایگاه-هوایی-بندرعباس",
+   "symbols": []
+  },
+  {
+   "id": "news-acefc8c0f3cd61f8",
+   "source": "دنیای اقتصاد",
+   "published_at": "2027-01-01T06:53:36Z",
+   "fetched_at_utc": "2027-01-01T06:55:06Z",
+   "title": "کوشنر به اراضی اشغالی می رود/ پشت پرده چه خبر است؟",
+   "url": "https://donya-e-eqtesad.com/%D8%A8%D8%AE%D8%B4-%D8%B3%D8%A7%DB%8C%D8%AA-%D8%AE%D9%88%D8%A7%D9%86-62/4318041-%DA%A9%D9%88%D8%B4%D9%86%D8%B1-%D8%A8%D9%87-%D8%A7%D8%B1%D8%A7%D8%B6%DB%8C-%D8%A7%D8%B4%D8%BA%D8%A7%D9%84%DB%8C-%D9%85%DB%8C-%D8%B1%D9%88%D8%AF-%D9%BE%D8%B4%D8%AA-%D9%BE%D8%B1%D8%AF%D9%87-%DA%86%D9%87-%D8%AE%D8%A8%D8%B1-%D8%A7%D8%B3%D8%AA",
+   "symbols": []
+  }
+ ]
+}
